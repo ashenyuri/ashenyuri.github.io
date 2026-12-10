@@ -47,6 +47,7 @@ IV — If you control four or more creatures with power 4 or greater, you win th
 				<coloridentity>W</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Giant ZMM</related>
 		</card>
 		<card>
 			<name>New Wave Bossa Nova</name>
@@ -67,6 +68,7 @@ IV — If you control seven or more Merfolk creatures, take an extra turn after 
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="2">Merfolk ZMM</related>
 		</card>
 		<card>
 			<name>Igos Du Ikana</name>
@@ -105,6 +107,7 @@ IV — Venture X times, where X is the number of tokens you control.</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Copy ZMM</related>
 		</card>
 		<card>
 			<name>Goron&apos;s Lullaby</name>
@@ -124,6 +127,7 @@ III — Tap each creature your opponents control, then put a stun counter on eac
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Goron ZMM</related>
 		</card>
 		<card>
 			<name>Sonata of Awakening</name>
@@ -145,6 +149,7 @@ IV — Search your library for a nonbasic land, reveal it and put that card onto
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Deku Scrub ZMM</related>
 		</card>
 		<card>
 			<name>Effigy of Emptiness</name>
@@ -187,7 +192,7 @@ III — Return target nonland permanent to its owner&apos;s hand. Then each oppo
 			<text>Flying
 {T}: Gain control of target nonland permanent an opponent controls.
 Sacrifice a permanent you control but don&apos;t own: Search your library for a card, put that card into your hand, then shuffle.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/9.jpg" num="147">ZMM</set>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/9.jpg" num="146">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -217,6 +222,7 @@ Venture X times, where X is the mana spent to cast this spell. If X is 4 or more
 				<coloridentity>BG</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Map ZMM</related>
 		</card>
 		<card>
 			<name>Fire Arrow</name>
@@ -289,6 +295,7 @@ When the last time counter is removed from a permanent or spell in exile, destro
 				<pt>2/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Copy ZMM</related>
 		</card>
 		<card>
 			<name>The Bomber&apos;s Notebook</name>
@@ -306,6 +313,7 @@ Whenever you cast a spell from exile and at the beginning of your end step, inve
 				<cmc>3</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Clue ZMM</related>
 		</card>
 		<card>
 			<name>Majora&apos;s Mask</name>
@@ -595,6 +603,7 @@ At the beginning of each end step, if you control seven or more Merfolk and/or E
 				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Zora Egg ZMM</related>
 		</card>
 		<card>
 			<name>Zora Egg ZMM</name>
@@ -724,6 +733,7 @@ At the beginning of your end step, if there are three or more creatures in your 
 				<pt>0/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Gibdo Mask</name>
@@ -781,6 +791,7 @@ Sacrifice two Treasures: Transform Zubora.
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 			<related attach="transform">Gabora, Lunatic Smith</related>
 		</card>
 		<card>
@@ -803,6 +814,7 @@ At the beginning of your upkeep, you may unattach an Equipment from Gabora. If y
 				<pt>3/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 			<related attach="transform">Zubora, Bored Shopkeep</related>
 		</card>
 		<card>
@@ -839,6 +851,7 @@ Equip {1}</text>
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Great Fairy of Courage</name>
@@ -877,6 +890,7 @@ Whenever you cast an Equipment spell, create a Map token and venture.</text>
 				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Map ZMM</related>
 		</card>
 		<card>
 			<name>Deku King, Fearsome Ruler</name>
@@ -896,6 +910,8 @@ Sacrifice an artifact token: Create a Deku Scrub token.</text>
 				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Food ZMM</related>
+			<related count="1">Deku Scrub ZMM</related>
 		</card>
 		<card>
 			<name>Mask of Scents</name>
@@ -934,6 +950,8 @@ Whenever you cast an Instant, Sorcery, or Song spell, create a Gibdo token and r
 				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Gibdo ZMM</related>
+			<related count="1">Gibdo ZMM</related>
 			<related attach="transform">Pamela&apos;s Father</related>
 		</card>
 		<card>
@@ -955,6 +973,8 @@ Zombies you control with Defender have Vigilance and can attack as though they d
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Gibdo ZMM</related>
+			<related count="1">Gibdo ZMM</related>
 			<related attach="transform">Deranged Gibdo</related>
 		</card>
 		<card>
@@ -980,7 +1000,7 @@ Zombies you control with Defender have Vigilance and can attack as though they d
 			<text>You may look at the top card of your library at any time.
 You may look at face-down permanents and cards in exile.
 {T}: Scry 3.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/50.jpg" num="141">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/50.jpg" num="140">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1010,6 +1030,7 @@ At the beginning of your upkeep, if you control a permanent you don&apos;t own, 
 				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Gerudo Patrol Boat</name>
@@ -1030,6 +1051,7 @@ Whenever this creature attacks, create two tapped Treasure tokens.
 				<pt>4/4</pt>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="2">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Insect ZMM</name>
@@ -1069,6 +1091,8 @@ Sacrifice a Treasure: Choose one—
 				<pt>0/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Bomb ZMM</name>
@@ -1142,6 +1166,8 @@ Whenever you complete a dungeon, return Twinmold transformed from your graveyard
 				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Copy ZMM</related>
+			<related count="1">Copy ZMM</related>
 			<related attach="transform">Twinmold&apos;s Remains</related>
 		</card>
 		<card>
@@ -1162,6 +1188,8 @@ Whenever you complete a dungeon, return Twinmold transformed from your graveyard
 				<coloridentity>WB</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Copy ZMM</related>
+			<related count="1">Copy ZMM</related>
 			<related attach="transform">Twinmold, Masked Insect</related>
 		</card>
 		<card>
@@ -1225,6 +1253,8 @@ Sacrifice four Bombs: Create a Goron token.</text>
 				<coloridentity>WR</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Bomb ZMM</related>
+			<related count="1">Goron ZMM</related>
 		</card>
 		<card>
 			<name>Odolwa, Jungle Warrior</name>
@@ -1234,7 +1264,7 @@ Whenever a creature with deathtouch deals damage to a player, create a Key token
 Whenever you complete a dungeon, return Odolwa from your graveyard to the battlefield transformed.
 ---
 (Back): Odolwa&apos;s Remains</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63_front.jpg" num="143a">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63_front.jpg" num="142a">ZMM</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -1247,6 +1277,7 @@ Whenever you complete a dungeon, return Odolwa from your graveyard to the battle
 				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Insect ZMM</related>
 			<related attach="transform">Odolwa&apos;s Remains</related>
 		</card>
 		<card>
@@ -1255,7 +1286,7 @@ Whenever you complete a dungeon, return Odolwa from your graveyard to the battle
 Creatures you control have Wither.
 ---
 (Front): Odolwa, Jungle Warrior</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63_back.jpg" num="143b">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63_back.jpg" num="142b">ZMM</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -1267,6 +1298,7 @@ Creatures you control have Wither.
 				<coloridentity>BG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Insect ZMM</related>
 			<related attach="transform">Odolwa, Jungle Warrior</related>
 		</card>
 		<card>
@@ -1275,7 +1307,7 @@ Creatures you control have Wither.
 Whenever equipped creature attacks, venture.
 At the beginning of your end step, equipped creature phases out.
 Equip {3}</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/65.jpg" num="149">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/65.jpg" num="148">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1309,6 +1341,8 @@ Whenever you complete a dungeon, return Gyorg transformed from your graveyard to
 				<pt>3/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Fish ZMM</related>
+			<related count="1">Fish ZMM</related>
 			<related attach="transform">Gyorg&apos;s Remains</related>
 		</card>
 		<card>
@@ -1330,6 +1364,8 @@ At the beginning of your upkeep, create a 1/1 blue Fish creature token with Isla
 				<coloridentity>UG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Fish ZMM</related>
+			<related count="1">Fish ZMM</related>
 			<related attach="transform">Gyorg, Gargantuan Fish</related>
 		</card>
 		<card>
@@ -1397,6 +1433,7 @@ Sacrifice three Treasures: Return this creature from your graveyard to the battl
 				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Stray Fairy</name>
@@ -1414,6 +1451,7 @@ Sacrifice three Faeries: Venture. (Enter the first room or advance to the next r
 				<pt>0/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Fairy ZMM</related>
 		</card>
 		<card>
 			<name>Fairy ZMM</name>
@@ -1451,6 +1489,7 @@ Equip {1}
 				<cmc>1</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Treasure ZMM</related>
 			<related attach="transform">Gilded Sword</related>
 		</card>
 		<card>
@@ -1470,6 +1509,7 @@ Equip {1}
 				<cmc>0</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Treasure ZMM</related>
 			<related attach="transform">Razor Sword</related>
 		</card>
 		<card>
@@ -1490,6 +1530,7 @@ Whenever a Map enters under your control, scry 1.</text>
 				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Map ZMM</related>
 		</card>
 		<card>
 			<name>Jim, Bomber Captain</name>
@@ -1526,6 +1567,8 @@ Saddle 2</text>
 				<pt>1/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Key ZMM</related>
+			<related count="1">Clue ZMM</related>
 		</card>
 		<card>
 			<name>Anju, Seeking</name>
@@ -1597,6 +1640,7 @@ Partner with Anju, Seeking (When this creature enters, target player may put Anj
 				<pt>2/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Clue ZMM</related>
 		</card>
 		<card>
 			<name>Seahorse</name>
@@ -1615,6 +1659,7 @@ When this creature leaves the battlefield, create a tapped Treasure token.</text
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Big Octo</name>
@@ -1686,6 +1731,7 @@ Equip {1}</text>
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Clue ZMM</related>
 		</card>
 		<card>
 			<name>Blue Rupee</name>
@@ -1721,6 +1767,7 @@ Whenever a Bomb token is sacrificed, you may exile this creature from your grave
 				<pt>4/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Garo</name>
@@ -1739,6 +1786,7 @@ When this creature dies, create a Bomb token.</text>
 				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Ikana Stalchild</name>
@@ -1774,6 +1822,7 @@ Activated abilities of artifacts you control cost {1} less to activate. This eff
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="2">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>All-Night Mask</name>
@@ -1810,6 +1859,7 @@ Equip {2}</text>
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Snowhead Biggoron</name>
@@ -1847,6 +1897,8 @@ Create a Deku Scrub token.</text>
 			</prop>
 			<tablerow>1</tablerow>
 			<token>1</token>
+			<related count="1">Deku Scrub ZMM</related>
+			<related count="1">Key ZMM</related>
 		</card>
 		<card>
 			<name>Snowhead Temple ZMM</name>
@@ -1865,6 +1917,9 @@ Put a stun counter on target creature.</text>
 			</prop>
 			<tablerow>1</tablerow>
 			<token>1</token>
+			<related count="1">Key ZMM</related>
+			<related count="1">Clue ZMM</related>
+			<related count="2">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Great Bay Temple ZMM</name>
@@ -1883,6 +1938,9 @@ Put an islandwalk counter and a +1/+1 counter on target creature.</text>
 			</prop>
 			<tablerow>1</tablerow>
 			<token>1</token>
+			<related count="1">Map ZMM</related>
+			<related count="1">Key ZMM</related>
+			<related count="2">Island ZMM</related>
 		</card>
 		<card>
 			<name>Inside the Moon ZMM</name>
@@ -1899,6 +1957,7 @@ Put a flying counter on target creature.</text>
 			</prop>
 			<tablerow>1</tablerow>
 			<token>1</token>
+			<related count="1">Iron Knuckle ZMM</related>
 		</card>
 		<card>
 			<name>Stone Tower Temple ZMM</name>
@@ -1917,6 +1976,11 @@ You may tap an untapped land you control. If you do, draw a card.</text>
 			</prop>
 			<tablerow>1</tablerow>
 			<token>1</token>
+			<related count="1">Gibdo ZMM</related>
+			<related count="1">Key ZMM</related>
+			<related count="2">Key ZMM</related>
+			<related count="1">Bomb ZMM</related>
+			<related count="1">Mountain ZMM</related>
 		</card>
 		<card>
 			<name>Key ZMM</name>
@@ -1988,6 +2052,7 @@ At the beginning of your end step, untap target creature.</text>
 				<pt>2/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Powder Keg</name>
@@ -2042,6 +2107,7 @@ Sacrifice four Clues: Search your library for a Plant creature, put it onto the 
 				<pt>0/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Clue ZMM</related>
 		</card>
 		<card>
 			<name>Swamp Bean Seller</name>
@@ -2060,6 +2126,9 @@ Whenever you venture, create a tapped Treasure token.</text>
 				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Deku Scrub ZMM</related>
+			<related count="1">Food ZMM</related>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Swamp Monkey</name>
@@ -2134,12 +2203,13 @@ Equip {2}</text>
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Key ZMM</related>
 		</card>
 		<card>
-			<name>Iron Knuckle</name>
+			<name>Termina Iron Knuckle</name>
 			<text>If this creature is not equipped, it has haste and first strike.
 When this creature enters, create an Iron Knuckle Axe token. Attach it to this creature.</text>
-			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/113.jpg" num="140">ZMM</set>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/113.jpg" num="151">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2152,6 +2222,7 @@ When this creature enters, create an Iron Knuckle Axe token. Attach it to this c
 				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Iron Knuckle Axe ZMM</related>
 		</card>
 		<card>
 			<name>Iron Knuckle Axe ZMM</name>
@@ -2176,7 +2247,7 @@ Equip {3}</text>
 			<text>Skulk
 Whenever Sakon deals damage to a player, gain control of target artifact that player controls. If you target an Equipment this way, scry 1.
 At the beginning of your end step, if you control three permanents you don&apos;t own, create a tapped Treasure token.</text>
-			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/115.jpg" num="145">ZMM</set>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/115.jpg" num="144">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2189,6 +2260,7 @@ At the beginning of your end step, if you control three permanents you don&apos;
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Troupe Leader&apos;s Mask</name>
@@ -2226,13 +2298,14 @@ When this creature dies, create a tapped Treasure token.</text>
 				<pt>2/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Termina Beamos</name>
 			<text>Defender
 {T}: This creature fights target creature an opponent controls.
 When this creature dies, create a Bomb token.</text>
-			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/118.jpg" num="151">ZMM</set>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/118.jpg" num="150">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2245,6 +2318,7 @@ When this creature dies, create a Bomb token.</text>
 				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Blue Potion // Red Potion</name>
@@ -2274,7 +2348,7 @@ Fuse (You may cast one or both halves of this card from your hand.)</text>
 			<name>Like Like</name>
 			<text>You may choose not to untap this creature during your untap step.
 {T}: For as long as this creature remains tapped, exile target nonland permanent with mana value 4 or less.</text>
-			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/120.jpg" num="142">ZMM</set>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/120.jpg" num="141">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2353,6 +2427,7 @@ Fuse (You may cast one or both halves of this card from your hand.)</text>
 				<coloridentity>BG</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Spider ZMM</related>
 		</card>
 		<card>
 			<name>Spider ZMM</name>
@@ -2404,6 +2479,7 @@ If you were attacked last turn, this creature can attack as though it didn&apos;
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Copy ZMM</related>
 		</card>
 		<card>
 			<name>Dinolfos</name>
@@ -2423,6 +2499,7 @@ When this creature dies, create a Key token.</text>
 				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Key ZMM</related>
 		</card>
 		<card>
 			<name>Hookshot</name>
@@ -2461,6 +2538,7 @@ Whenever this creature attacks, create a Zora Egg token.</text>
 				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Zora Egg ZMM</related>
 		</card>
 		<card>
 			<name>Gekko // Call for Snapper</name>
@@ -2483,6 +2561,7 @@ Create a 0/3 blue Turtle creature token.</text>
 				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Turtle ZMM</related>
 		</card>
 		<card>
 			<name>Turtle ZMM</name>
@@ -2524,6 +2603,8 @@ Fuse (You may cast one or both halves of this card from your hand.)</text>
 				<coloridentity>UG</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Zora Egg ZMM</related>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Flying Pot</name>
@@ -2605,6 +2686,8 @@ Whenever you venture or activate the ability of a Map or Key, you may sacrifice 
 				<cmc>3</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Key ZMM</related>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Romani Cow</name>
@@ -2624,6 +2707,7 @@ When this creature dies, create a Food token.</text>
 				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Food ZMM</related>
 		</card>
 		<card>
 			<name>Clock Town Soldier</name>
@@ -2677,6 +2761,7 @@ Whenever Angry Cucco takes damage, you lose 1 life. Then you may create a tapped
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Copy ZMM</related>
 		</card>
 		<card>
 			<name>Swamp Shooting Gallery Man</name>
@@ -2695,6 +2780,7 @@ When this creature dies, create a tapped Treasure token.</text>
 				<pt>3/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Shiro, Invisible Soldier</name>
@@ -2867,6 +2953,7 @@ Create a Zora Egg token.</text>
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Zora Egg ZMM</related>
 		</card>
 		<card>
 			<name>Spring Water</name>
@@ -2903,6 +2990,8 @@ III — Shuffle your graveyard into your library.</text>
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Clue ZMM</related>
+			<related count="1">Map ZMM</related>
 		</card>
 		<card>
 			<name>Bad Bat</name>
@@ -2969,13 +3058,14 @@ When this creature dies, create a tapped Bomb token.</text>
 				<side>front</side>
 				<type>Creature — Mouse Villain Bomb</type>
 				<maintype>Creature</maintype>
-				<manacost>B</manacost>
-				<cmc>1</cmc>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
 			<name>Wallmaster</name>
@@ -3010,6 +3100,7 @@ At the beginning of your end step, this creature may fight target creature an op
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Spirit ZMM</related>
 		</card>
 		<card>
 			<name>Spirit ZMM</name>
@@ -3044,6 +3135,7 @@ At the beginning of your end step, this creature may fight target creature an op
 				<coloridentity>B</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="2">Spirit ZMM</related>
 		</card>
 		<card>
 			<name>Spiketrap</name>
@@ -3201,6 +3293,7 @@ When one or more creatures you control deal combat damage to a player this turn,
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Red Rupee</name>
@@ -3402,6 +3495,7 @@ Sacrifice a Spirit creature: Draw a card.</text>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Spirit ZMM</related>
 		</card>
 		<card>
 			<name>Invisible Path</name>
@@ -3444,7 +3538,7 @@ Defender, Deathtouch</text>
 			<name>Shell Blade</name>
 			<text>Defender
 If an opponent controls an Island, this creature can attack as though it didn&apos;t have Defender.</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/185.jpg" num="146">ZMM</set>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/185.jpg" num="145">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3464,7 +3558,7 @@ If an opponent controls an Island, this creature can attack as though it didn&ap
 I — Put a haste counter on target creature.
 II — You may remove a counter from a nonenchantment permanent you control. If you do, scry 3.
 III — You may shuffle three cards from your graveyard into your library. If you do, draw a card.</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/186.jpg" num="148">ZMM</set>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/186.jpg" num="147">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3482,7 +3576,7 @@ III — You may shuffle three cards from your graveyard into your library. If yo
 			<text>This artifact enters tapped.
 When this artifact enters, add one mana of any color.
 {T}, Sacrifice this artifact: Add one mana of any color.</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/187.jpg" num="144">ZMM</set>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/187.jpg" num="143">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3499,7 +3593,7 @@ When this artifact enters, add one mana of any color.
 		<card>
 			<name>Swamp Skulltula</name>
 			<text>Reach, Vigilance</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/188.jpg" num="150">ZMM</set>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/188.jpg" num="149">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3585,6 +3679,8 @@ When this creature dies, create a 1/1 white Bird creature token with flying and 
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bird ZMM</related>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Bird ZMM</name>
@@ -3691,6 +3787,7 @@ Draw a card.</text>
 				<coloridentity>UG</coloridentity>
 			</prop>
 			<tablerow>3</tablerow>
+			<related count="1">Deku Scrub ZMM</related>
 		</card>
 		<card>
 			<name>Keaton</name>
@@ -3783,6 +3880,8 @@ Draw a card.</text>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Bomb ZMM</related>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Moon Child</name>
@@ -3812,6 +3911,7 @@ Draw a card.</text>
 				<cmc>2</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
 			<name>Mask of Truth</name>
@@ -3827,6 +3927,7 @@ Equip {2}</text>
 				<cmc>1</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Clue ZMM</related>
 		</card>
 		<card>
 			<name>Great Bay</name>
@@ -4086,6 +4187,8 @@ Whenever you sacrifice a Clue, venture.
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Clue ZMM</related>
+			<related count="1">Clue ZMM</related>
 			<related attach="transform">Tael, Lost Brother</related>
 		</card>
 		<card>
@@ -4109,6 +4212,8 @@ Whenever you sacrifice a clue, each opponent loses 1 life.
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related count="1">Clue ZMM</related>
+			<related count="1">Clue ZMM</related>
 			<related attach="transform">Tatl, New Friend</related>
 		</card>
 		<card>

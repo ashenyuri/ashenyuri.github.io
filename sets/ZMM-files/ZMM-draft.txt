@@ -95,7 +95,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Legendary Creature — Imp Rogue",
-			"collector_number": "147",
+			"collector_number": "146",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/9.jpg"
 			}
@@ -484,7 +484,7 @@
 			"rarity": "rare",
 			"mana_cost": "{W}{B}",
 			"type": "Artifact",
-			"collector_number": "141",
+			"collector_number": "140",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/50.jpg"
 			}
@@ -608,7 +608,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{B}{G}",
 			"type": "Legendary Creature — Warrior Villain",
-			"collector_number": "143",
+			"collector_number": "142",
 			"back": {
 				"name": "",
 				"type": "",
@@ -625,7 +625,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Artifact — Equipment",
-			"collector_number": "149",
+			"collector_number": "148",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/65.jpg"
 			}
@@ -1095,11 +1095,11 @@
 			}
 		},
 		{
-			"name": "Iron Knuckle",
+			"name": "Termina Iron Knuckle",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}{B}",
 			"type": "Creature — Soldier Villain",
-			"collector_number": "140",
+			"collector_number": "151",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/113.jpg"
 			}
@@ -1119,7 +1119,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{B}",
 			"type": "Legendary Creature — Elf Rogue",
-			"collector_number": "145",
+			"collector_number": "144",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/115.jpg"
 			}
@@ -1149,7 +1149,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}{R}",
 			"type": "Artifact Creature — Construct Villain",
-			"collector_number": "151",
+			"collector_number": "150",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/118.jpg"
 			}
@@ -1169,7 +1169,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Creature — Ooze Villain",
-			"collector_number": "142",
+			"collector_number": "141",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/120.jpg"
 			}
@@ -1544,7 +1544,7 @@
 		{
 			"name": "Real Bombchu",
 			"rarity": "common",
-			"mana_cost": "{B}",
+			"mana_cost": "{1}{B}",
 			"type": "Creature — Mouse Villain Bomb",
 			"collector_number": "70",
 			"image_uris": {
@@ -1813,7 +1813,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Creature — Fish",
-			"collector_number": "146",
+			"collector_number": "145",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/185.jpg"
 			}
@@ -1823,7 +1823,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Enchantment — Song",
-			"collector_number": "148",
+			"collector_number": "147",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/186.jpg"
 			}
@@ -1833,7 +1833,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}{R}",
 			"type": "Artifact — Treasure",
-			"collector_number": "144",
+			"collector_number": "143",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/187.jpg"
 			}
@@ -1843,7 +1843,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Creature — Spider Villain",
-			"collector_number": "150",
+			"collector_number": "149",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/188.jpg"
 			}
@@ -2368,7 +2368,7 @@
 	4 Romani, Observant Protector
 	4 Dancing Scarecrow
 	4 Large Quiver
-	4 Iron Knuckle
+	4 Termina Iron Knuckle
 	4 Sakon, Immoral Thief
 	4 Troupe Leader's Mask
 	4 Wizzrobe
@@ -2614,7 +2614,7 @@
 	6 Romani, Observant Protector
 	6 Dancing Scarecrow
 	6 Large Quiver
-	6 Iron Knuckle
+	6 Termina Iron Knuckle
 	6 Sakon, Immoral Thief
 	6 Troupe Leader's Mask
 	6 Wizzrobe
@@ -2792,7 +2792,7 @@
 	15 Romani, Observant Protector
 	15 Dancing Scarecrow
 	15 Large Quiver
-	15 Iron Knuckle
+	15 Termina Iron Knuckle
 	15 Sakon, Immoral Thief
 	15 Troupe Leader's Mask
 	15 Wizzrobe

@@ -872,7 +872,7 @@
     },
     {
         "card_name": "Skull Kid, Insidious Imp",
-        "number": 147,
+        "number": 146,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -952,7 +952,7 @@
     },
     {
         "card_name": "Odolwa, Jungle Warrior",
-        "number": 143,
+        "number": 142,
         "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
@@ -976,7 +976,7 @@
     },
     {
         "card_name": "Lens of Truth",
-        "number": 141,
+        "number": 140,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -984,7 +984,7 @@
     },
     {
         "card_name": "Termina Beamos",
-        "number": 151,
+        "number": 150,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -992,7 +992,7 @@
     },
     {
         "card_name": "Stone Mask",
-        "number": 149,
+        "number": 148,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -1015,12 +1015,12 @@
         "position": "130"
     },
     {
-        "card_name": "Iron Knuckle",
-        "number": 140,
+        "card_name": "Sakon, Immoral Thief",
+        "number": 144,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "113"
+        "position": "115"
     },
     {
         "card_name": "Wizzrobe",
@@ -1055,12 +1055,12 @@
         "position": "129"
     },
     {
-        "card_name": "Sakon, Immoral Thief",
-        "number": 145,
+        "card_name": "Termina Iron Knuckle",
+        "number": 151,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "115"
+        "position": "113"
     },
     {
         "card_name": "Blue Potion",
@@ -1072,7 +1072,7 @@
     },
     {
         "card_name": "Like Like",
-        "number": 142,
+        "number": 141,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -1144,7 +1144,7 @@
     },
     {
         "card_name": "Purple Rupee",
-        "number": 144,
+        "number": 143,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -1184,7 +1184,7 @@
     },
     {
         "card_name": "Shell Blade",
-        "number": 146,
+        "number": 145,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -1192,7 +1192,7 @@
     },
     {
         "card_name": "Swamp Skulltula",
-        "number": 150,
+        "number": 149,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -1224,7 +1224,7 @@
     },
     {
         "card_name": "Song of Double Time",
-        "number": 148,
+        "number": 147,
         "shape": "saga",
         "set": "ZMM",
         "rotated": false,

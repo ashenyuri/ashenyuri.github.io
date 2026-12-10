@@ -42,7 +42,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Giant ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -65,7 +65,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Merfolk ZMM<2>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -111,7 +111,7 @@
             "alias": "",
             "position": "4",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Copy ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -134,7 +134,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Goron ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -157,7 +157,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Deku Scrub ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -212,7 +212,7 @@
             "color": "BG",
             "rarity": "mythic",
             "type": "Legendary Creature \u2013 Imp Rogue",
-            "number": 147,
+            "number": 146,
             "color_identity": "BG",
             "cost": "{1}{B}{G}",
             "rules_text": "Flying\n{T}: Gain control of target nonland permanent an opponent controls.\nSacrifice a permanent you control but don't own: Search your library for a card, put that card into your hand, then shuffle.",
@@ -249,7 +249,7 @@
             "alias": "",
             "position": "10",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Map ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -341,7 +341,7 @@
             "alias": "",
             "position": "14",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Copy ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -364,7 +364,7 @@
             "alias": "",
             "position": "15",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -631,7 +631,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Zora Egg ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -792,7 +792,7 @@
             "alias": "",
             "position": "36",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -873,7 +873,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "!tokens Treasure ZMM<1>\n",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -919,7 +919,7 @@
             "alias": "",
             "position": "42",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -965,7 +965,7 @@
             "alias": "",
             "position": "44",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Map ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -988,7 +988,7 @@
             "alias": "",
             "position": "45",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Food ZMM<1>;Deku Scrub ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1046,7 +1046,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "!tokens Gibdo ZMM<1>\n!tokens Gibdo ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1078,7 +1078,7 @@
             "color": "WB",
             "rarity": "rare",
             "type": "Artifact",
-            "number": 141,
+            "number": 140,
             "color_identity": "WB",
             "cost": "{W}{B}",
             "rules_text": "You may look at the top card of your library at any time.\nYou may look at face-down permanents and cards in exile.\n{T}: Scry 3.",
@@ -1115,7 +1115,7 @@
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1138,7 +1138,7 @@
             "alias": "",
             "position": "52",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<2>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1184,7 +1184,7 @@
             "alias": "",
             "position": "54",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>;Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1288,7 +1288,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "!tokens Copy ZMM<1>\n!tokens Copy ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1346,7 +1346,7 @@
             "alias": "",
             "position": "62",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>;Goron ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1355,7 +1355,7 @@
             "color": "BG",
             "rarity": "rare",
             "type": "Legendary Creature \u2013 Warrior Villain",
-            "number": 143,
+            "number": 142,
             "color_identity": "BG",
             "cost": "{3}{B}{G}",
             "rules_text": "Reach, First strike\n{B}{G}: Create a 1/1 green Insect creature token with Flying and Deathtouch.\nWhenever a creature with deathtouch deals damage to a player, create a Key token.\nWhenever you complete a dungeon, return Odolwa from your graveyard to the battlefield transformed.",
@@ -1381,7 +1381,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "!tokens Insect ZMM<1>\n",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1390,7 +1390,7 @@
             "color": "BG",
             "rarity": "rare",
             "type": "Artifact \u2013 Equipment",
-            "number": 149,
+            "number": 148,
             "color_identity": "BG",
             "cost": "{1}{B}{G}",
             "rules_text": "Equipped creature has hexproof and can't be blocked.\nWhenever equipped creature attacks, venture.\nAt the beginning of your end step, equipped creature phases out.\nEquip {3}",
@@ -1439,7 +1439,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "!tokens Fish ZMM<1>\n!tokens Fish ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1531,7 +1531,7 @@
             "alias": "",
             "position": "71",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1554,7 +1554,7 @@
             "alias": "",
             "position": "72",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Fairy ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1612,7 +1612,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "\n!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1635,7 +1635,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Map ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1681,7 +1681,7 @@
             "alias": "",
             "position": "78",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Key ZMM<1>;Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1773,7 +1773,7 @@
             "alias": "",
             "position": "82",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1796,7 +1796,7 @@
             "alias": "",
             "position": "83",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1888,7 +1888,7 @@
             "alias": "",
             "position": "87",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1934,7 +1934,7 @@
             "alias": "",
             "position": "89",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1957,7 +1957,7 @@
             "alias": "",
             "position": "90",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2003,7 +2003,7 @@
             "alias": "",
             "position": "92",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<2>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2049,7 +2049,7 @@
             "alias": "",
             "position": "94",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2095,7 +2095,7 @@
             "alias": "",
             "position": "96",
             "rotated": false,
-            "notes": "",
+            "notes": "!token\n!tokens Deku Scrub ZMM<1>;Key ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2118,7 +2118,7 @@
             "alias": "",
             "position": "97",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Key ZMM<1>;Clue ZMM<1>;Treasure ZMM<2>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2141,7 +2141,7 @@
             "alias": "",
             "position": "98",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Map ZMM<1>;Key ZMM<1>;Island ZMM<2>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2164,7 +2164,7 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Iron Knuckle ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2187,7 +2187,7 @@
             "alias": "",
             "position": "100",
             "rotated": false,
-            "notes": "",
+            "notes": "!token\n!tokens Gibdo ZMM<1>;Key ZMM<1>;Key ZMM<2>;Bomb ZMM<1>;Mountain ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2279,7 +2279,7 @@
             "alias": "",
             "position": "104",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2348,7 +2348,7 @@
             "alias": "",
             "position": "107",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2371,7 +2371,7 @@
             "alias": "",
             "position": "108",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Deku Scrub ZMM<1>;Food ZMM<1>;Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2463,16 +2463,16 @@
             "alias": "",
             "position": "112",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Key ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Iron Knuckle",
+            "card_name": "Termina Iron Knuckle",
             "color": "WB",
             "rarity": "uncommon",
             "type": "Creature \u2013 Soldier Villain",
-            "number": 140,
+            "number": 151,
             "color_identity": "WB",
             "cost": "{2}{W}{B}",
             "rules_text": "If this creature is not equipped, it has haste and first strike.\nWhen this creature enters, create an Iron Knuckle Axe token. Attach it to this creature.",
@@ -2486,7 +2486,7 @@
             "alias": "",
             "position": "113",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Iron Knuckle Axe ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2518,7 +2518,7 @@
             "color": "WB",
             "rarity": "uncommon",
             "type": "Legendary Creature \u2013 Elf Rogue",
-            "number": 145,
+            "number": 144,
             "color_identity": "WB",
             "cost": "{W}{B}",
             "rules_text": "Skulk\nWhenever Sakon deals damage to a player, gain control of target artifact that player controls. If you target an Equipment this way, scry 1.\nAt the beginning of your end step, if you control three permanents you don't own, create a tapped Treasure token.",
@@ -2532,7 +2532,7 @@
             "alias": "",
             "position": "115",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2578,7 +2578,7 @@
             "alias": "",
             "position": "117",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2587,7 +2587,7 @@
             "color": "UR",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2013 Construct Villain",
-            "number": 151,
+            "number": 150,
             "color_identity": "UR",
             "cost": "{U}{R}",
             "rules_text": "Defender\n{T}: This creature fights target creature an opponent controls.\nWhen this creature dies, create a Bomb token.",
@@ -2601,7 +2601,7 @@
             "alias": "",
             "position": "118",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2645,7 +2645,7 @@
             "color": "BG",
             "rarity": "uncommon",
             "type": "Creature \u2013 Ooze Villain",
-            "number": 142,
+            "number": 141,
             "color_identity": "BG",
             "cost": "{1}{B}{G}",
             "rules_text": "You may choose not to untap this creature during your untap step.\n{T}: For as long as this creature remains tapped, exile target nonland permanent with mana value 4 or less.",
@@ -2729,7 +2729,7 @@
             "alias2": "",
             "rules_text3": "Fuse [i](You may cast one or both halves of this card from your hand.)[/i]",
             "rotated": true,
-            "notes": "",
+            "notes": "!tokens Spider ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2798,7 +2798,7 @@
             "alias": "",
             "position": "126",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Copy ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2821,7 +2821,7 @@
             "alias": "",
             "position": "127",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Key ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2867,7 +2867,7 @@
             "alias": "",
             "position": "129",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Zora Egg ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2902,7 +2902,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Turtle ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2960,7 +2960,7 @@
             "alias2": "",
             "rules_text3": "Fuse [i](You may cast one or both halves of this card from your hand.)[/i]",
             "rotated": true,
-            "notes": "",
+            "notes": "!tokens Zora Egg ZMM<1>;Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3087,7 +3087,7 @@
             "alias": "",
             "position": "137",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Key ZMM<1>;Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3110,7 +3110,7 @@
             "alias": "",
             "position": "138",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Food ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3179,7 +3179,7 @@
             "alias": "",
             "position": "141",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Copy ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3202,7 +3202,7 @@
             "alias": "",
             "position": "142",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3432,7 +3432,7 @@
             "alias": "",
             "position": "152",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Zora Egg ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3478,7 +3478,7 @@
             "alias": "",
             "position": "154",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Clue ZMM<1>;Map ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3558,7 +3558,7 @@
             "type": "Creature \u2013 Mouse Villain Bomb",
             "number": 70,
             "color_identity": "B",
-            "cost": "{B}",
+            "cost": "{1}{B}",
             "rules_text": "Haste\n{2}, {T}, Sacrifice this creature: This creature deals 1 damage to target creature.\nWhen this creature dies, create a tapped Bomb token.",
             "flavor_text": "[i][/i]",
             "pt": "1/1",
@@ -3570,7 +3570,7 @@
             "alias": "",
             "position": "158",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3616,7 +3616,7 @@
             "alias": "",
             "position": "160",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Spirit ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3662,7 +3662,7 @@
             "alias": "",
             "position": "162",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Spirit ZMM<2>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3869,7 +3869,7 @@
             "alias": "",
             "position": "171",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4111,7 +4111,7 @@
             "alias": "",
             "position": "182",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Spirit ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4166,7 +4166,7 @@
             "color": "UR",
             "rarity": "common",
             "type": "Creature \u2013 Fish",
-            "number": 146,
+            "number": 145,
             "color_identity": "UR",
             "cost": "{1}{U}{R}",
             "rules_text": "Defender\nIf an opponent controls an Island, this creature can attack as though it didn't have Defender.",
@@ -4189,7 +4189,7 @@
             "color": "UR",
             "rarity": "common",
             "type": "Enchantment \u2013 Song",
-            "number": 148,
+            "number": 147,
             "color_identity": "UR",
             "cost": "{1}{U}{R}",
             "rules_text": "[i](As this Song enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2013 Put a haste counter on target creature.\nII \u2013 You may remove a counter from a nonenchantment permanent you control. If you do, scry 3.\nIII \u2013 You may shuffle three cards from your graveyard into your library. If you do, draw a card.",
@@ -4212,7 +4212,7 @@
             "color": "UR",
             "rarity": "common",
             "type": "Artifact \u2013 Treasure",
-            "number": 144,
+            "number": 143,
             "color_identity": "UR",
             "cost": "{U}{R}",
             "rules_text": "This artifact enters tapped.\nWhen this artifact enters, add one mana of any color.\n{T}, Sacrifice this artifact: Add one mana of any color.",
@@ -4235,7 +4235,7 @@
             "color": "BG",
             "rarity": "common",
             "type": "Creature \u2013 Spider Villain",
-            "number": 150,
+            "number": 149,
             "color_identity": "BG",
             "cost": "{1}{B}{G}",
             "rules_text": "Reach, Vigilance",
@@ -4341,7 +4341,7 @@
             "alias": "",
             "position": "192",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bird ZMM<1>;Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4479,7 +4479,7 @@
             "alias": "",
             "position": "198",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Deku Scrub ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4617,7 +4617,7 @@
             "alias": "",
             "position": "204",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Bomb ZMM<1>;Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4663,7 +4663,7 @@
             "alias": "",
             "position": "206",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Treasure ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4686,7 +4686,7 @@
             "alias": "",
             "position": "207",
             "rotated": false,
-            "notes": "",
+            "notes": "!tokens Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -5043,7 +5043,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "\n",
+            "notes": "!tokens Clue ZMM<1>\n!tokens Clue ZMM<1>",
             "image_type": "jpg",
             "v_mana": ""
         },

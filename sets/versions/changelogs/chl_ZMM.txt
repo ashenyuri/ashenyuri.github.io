@@ -1,4 +1,158 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 6 CHANGELOG
+====================
+
+Termina Iron Knuckle added.
+
+Iron Knuckle removed.
+
+Oath to Order
+
+New Wave Bossa Nova
+
+Elegy of Emptiness
+
+Goron's Lullaby
+
+Sonata of Awakening
+
+Venture into the Moon
+
+The Happy Mask Salesman
+
+The Bomber's Notebook
+
+Lulu, Siren Singer
+
+Dampé, Fearful Gravetender
+
+Zubora, Bored Shopkeep
+
+Postman's Hat
+
+Link, Seeking a Friend
+
+Deku King, Fearsome Ruler
+
+Deranged Gibdo
+
+Gerudo Pirate
+
+Gerudo Patrol Boat
+
+Honey and Darling, Couple
+
+Twinmold, Masked Insect
+
+Big Bomb Bag
+
+Odolwa, Jungle Warrior
+
+Gyorg, Gargantuan Fish
+
+Banker
+
+Stray Fairy
+
+Razor Sword
+
+Tingle, False Fairy Child
+
+Kaepora Gaebora, Guide
+
+Kafei, Warped Groom
+
+Seahorse
+
+Kafei's Mask
+
+Garo Master
+
+Garo
+
+Bomb Bag
+
+Garo's Mask
+
+Woodfall Temple
+
+Snowhead Temple
+
+Great Bay Temple
+
+Inside the Moon
+
+Stone Tower Temple
+
+Powder Keg Salesman
+
+Deku Butler
+
+Swamp Bean Seller
+
+Large Quiver
+
+Sakon, Immoral Thief
+
+Wizzrobe
+
+Termina Beamos
+
+Bug in a Bottle
+
+White Boe
+
+Dinolfos
+
+Wart
+
+Gekko
+
+Fish in a Bottle
+
+Small Chest
+
+Romani Cow
+
+Angry Cucco
+
+Swamp Shooting Gallery Man
+
+Zora Egg in a Bottle
+
+Song of Time, Revised
+
+Real Bombchu
+cost: {B} => {1}{B}
+
+Poe Soul in a Bottle
+
+Big Poe Soul in a Bottle
+
+Goron Race
+
+Termina Poe Collector
+
+Guay
+
+Deku Princess in a Bottle
+
+Yellow Chuchu
+
+Wallet
+
+Mask of Truth
+
+Tatl, New Friend
+
+Iron Knuckle
+type: Creature — Soldier Villain => Token Creature — Soldier Villain
+cost: {2}{W}{B} => 
+rules_text: If this creature is not equipped, it has haste and first strike.
+When this creature enters, create an Iron Knuckle Axe token. Attach it to this creature. => Trample
+pt: 2/2 => 3/3
+
+
+VERSION 5 CHANGELOG
 ====================
 
 
