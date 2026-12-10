@@ -320,10 +320,12 @@ Whenever you cast a spell from exile and at the beginning of your end step, inve
 			<text>When Majora&apos;s Mask enters, attach it to target creature an opponent controls.
 You control equipped creature.
 {W}{U}{B}{R}{G}: Transform Majora&apos;s Mask. Activate only if this artifact is unattached.
-Majora&apos;s Mask can be your commander.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/16.jpg" num="172">ZMM</set>
+Majora&apos;s Mask can be your commander.
+---
+(Back): Majora&apos;s Wrath</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/16_front.jpg" num="172a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
@@ -332,16 +334,20 @@ Majora&apos;s Mask can be your commander.</text>
 				<coloridentity>WUBRG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Majora&apos;s Wrath</related>
 			<reverse-related>Majora&apos;s Wrath</reverse-related>
+			<reverse-related>Majora&apos;s Mask</reverse-related>
 		</card>
 		<card>
 			<name>Majora&apos;s Wrath</name>
 			<text>Vigilance, Double strike, Trample
-When Majora&apos;s Wrath dies or is exiled, return it to the battlefield transformed under its owners control.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/17.jpg" num="172">ZMM</set>
+When Majora&apos;s Wrath dies or is exiled, return it to the battlefield transformed under its owners control.
+---
+(Front): Majora&apos;s Mask</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/16_back.jpg" num="172b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Creature — Nightmare Avatar</type>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
@@ -351,16 +357,20 @@ When Majora&apos;s Wrath dies or is exiled, return it to the battlefield transfo
 				<pt>6/6</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Majora&apos;s Mask</related>
+			<reverse-related>Majora&apos;s Wrath</reverse-related>
 			<reverse-related>Majora&apos;s Mask</reverse-related>
 		</card>
 		<card>
 			<name>Mikau, Indigo-Go Legend</name>
 			<text>Other Merfolk you control get +1/+1 and have hexproof.
 {1}{U}, Sacrifice Mikau: Search your library for a Merfolk, instant, sorcery, or Song card, reveal it and put that card into your hand, then shuffle.
-When Mikau dies, return it to the battlefield transformed under its owner&apos;s control.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/18.jpg" num="46">ZMM</set>
+When Mikau dies, return it to the battlefield transformed under its owner&apos;s control.
+---
+(Back): Zora Mask</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/18_front.jpg" num="46a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Merfolk Bard Hero</type>
 				<maintype>Creature</maintype>
@@ -371,17 +381,21 @@ When Mikau dies, return it to the battlefield transformed under its owner&apos;s
 				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Zora Mask</related>
 			<reverse-related>Zora Mask</reverse-related>
+			<reverse-related>Mikau, Indigo-Go Legend</reverse-related>
 		</card>
 		<card>
 			<name>Zora Mask</name>
 			<text>Equipped creature gets +1/+1 and has Hexproof.
 Whenever equipped creature attacks, you scry 1, then you may reveal the top card of your library. If it is a Merfolk, instant, sorcery, or Song card, draw a card.
-Equip {1}</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/19.jpg" num="46">ZMM</set>
+Equip {1}
+---
+(Front): Mikau, Indigo-Go Legend</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/18_back.jpg" num="46b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -390,15 +404,19 @@ Equip {1}</text>
 				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Mikau, Indigo-Go Legend</related>
+			<reverse-related>Zora Mask</reverse-related>
 			<reverse-related>Mikau, Indigo-Go Legend</reverse-related>
 		</card>
 		<card>
 			<name>Darmani, Goron Hero</name>
 			<text>Haste, trample
-Whenever Darmani attacks, put a number of +1/+1 counters on him equal to the number of +1/+1 counters on him plus one.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/20.jpg" num="77">ZMM</set>
+Whenever Darmani attacks, put a number of +1/+1 counters on him equal to the number of +1/+1 counters on him plus one.
+---
+(Back): Goron Mask</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/20_front.jpg" num="77a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Golem Hero</type>
 				<maintype>Creature</maintype>
@@ -409,16 +427,20 @@ Whenever Darmani attacks, put a number of +1/+1 counters on him equal to the num
 				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Goron Mask</related>
 			<reverse-related>Goron Mask</reverse-related>
+			<reverse-related>Darmani, Goron Hero</reverse-related>
 		</card>
 		<card>
 			<name>Goron Mask</name>
 			<text>Equipped creature gets +1/+1 and has haste.
-Equip {0}</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/21.jpg" num="77">ZMM</set>
+Equip {0}
+---
+(Front): Darmani, Goron Hero</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/20_back.jpg" num="77b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -427,6 +449,8 @@ Equip {0}</text>
 				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Darmani, Goron Hero</related>
+			<reverse-related>Goron Mask</reverse-related>
 			<reverse-related>Darmani, Goron Hero</reverse-related>
 		</card>
 		<card>
@@ -434,10 +458,12 @@ Equip {0}</text>
 			<text>{G}: The Lonely Deku Scrub gains flying until end of turn.
 Whenever The Lonely Deku Scrub attacks, if it has flying, put a +1/+1 counter on it.
 Remove two +1/+1 counters from The Lonely Deku Scrub: This creature phases out.
-Remove three +1/+1 counters from The Lonely Deku Scrub: Transform him.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/22.jpg" num="105">ZMM</set>
+Remove three +1/+1 counters from The Lonely Deku Scrub: Transform him.
+---
+(Back): Deku Mask</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/22_front.jpg" num="105a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Plant</type>
 				<maintype>Creature</maintype>
@@ -448,17 +474,21 @@ Remove three +1/+1 counters from The Lonely Deku Scrub: Transform him.</text>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Deku Mask</related>
 			<reverse-related>Deku Mask</reverse-related>
+			<reverse-related>The Lonely Deku Scrub</reverse-related>
 		</card>
 		<card>
 			<name>Deku Mask</name>
 			<text>Equipped creature has flying.
 Whenever equipped creature attacks, put a +1/+1 counter on it.
-Equip {2}</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/23.jpg" num="105">ZMM</set>
+Equip {2}
+---
+(Front): The Lonely Deku Scrub</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/22_back.jpg" num="105b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -467,16 +497,20 @@ Equip {2}</text>
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">The Lonely Deku Scrub</related>
+			<reverse-related>Deku Mask</reverse-related>
 			<reverse-related>The Lonely Deku Scrub</reverse-related>
 		</card>
 		<card>
 			<name>The Fierce Deity</name>
 			<text>Double strike, lifelink
 Whenever a Villain enters or dies, put a +1/+1 counter on this creature and venture. (Enter the first room or advance to the next room.)
-Whenever The Fierce Deity attacks, it deals damage equal to its power to target creature.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/24.jpg" num="125">ZMM</set>
+Whenever The Fierce Deity attacks, it deals damage equal to its power to target creature.
+---
+(Back): Fierce Deity Mask</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/24_front.jpg" num="125a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Elf Avatar Hero</type>
 				<maintype>Creature</maintype>
@@ -487,17 +521,21 @@ Whenever The Fierce Deity attacks, it deals damage equal to its power to target 
 				<pt>5/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Fierce Deity Mask</related>
 			<reverse-related>Fierce Deity Mask</reverse-related>
+			<reverse-related>The Fierce Deity</reverse-related>
 		</card>
 		<card>
 			<name>Fierce Deity Mask</name>
 			<text>Equipped creature has double strike and lifelink.
 Equip—Pay 5 life
-Pay 20 life: Exile target creature. Transform this artifact. Activate only if this artifact is unattached.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/25.jpg" num="125">ZMM</set>
+Pay 20 life: Exile target creature. Transform this artifact. Activate only if this artifact is unattached.
+---
+(Front): The Fierce Deity</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/24_back.jpg" num="125b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -506,6 +544,8 @@ Pay 20 life: Exile target creature. Transform this artifact. Activate only if th
 				<coloridentity>WUBRG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">The Fierce Deity</related>
+			<reverse-related>Fierce Deity Mask</reverse-related>
 			<reverse-related>The Fierce Deity</reverse-related>
 		</card>
 		<card>
@@ -770,25 +810,6 @@ Sacrifice two Treasures: Transform Zubora.</text>
 			<tablerow>2</tablerow>
 			<token>1</token>
 			<reverse-related>Gabora, Lunatic Smith</reverse-related>
-		</card>
-		<card>
-			<name>Gabora, Lunatic Smith</name>
-			<text>Trample
-Equip abilities you activate cost {2} less to activate. This effect can&apos;t reduce the mana in that cost to less than one.
-At the beginning of your upkeep, you may unattach an Equipment from Gabora. If you do, transform Gabora.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/40.jpg" num="95">ZMM</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Legendary Creature — Human</type>
-				<maintype>Creature</maintype>
-				<manacost>3R</manacost>
-				<cmc>4</cmc>
-				<colors>R</colors>
-				<coloridentity>R</coloridentity>
-				<pt>3/4</pt>
-			</prop>
-			<tablerow>2</tablerow>
 			<reverse-related>Zubora, Bored Shopkeep</reverse-related>
 		</card>
 		<card>
@@ -924,25 +945,6 @@ Whenever you cast an Instant, Sorcery, or Song spell, create a Gibdo token and r
 			<tablerow>2</tablerow>
 			<token>1</token>
 			<reverse-related>Pamela&apos;s Father</reverse-related>
-		</card>
-		<card>
-			<name>Pamela&apos;s Father ZMM</name>
-			<text>At the beginning of each upkeep, create a Gibdo token.
-Zombies you control with Defender have Vigilance and can attack as though they didn&apos;t have Defender.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/48.jpg" num="120">ZMM</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Legendary Creature — Human</type>
-				<maintype>Creature</maintype>
-				<manacost></manacost>
-				<cmc>0</cmc>
-				<colors>W</colors>
-				<coloridentity>W</coloridentity>
-				<pt>1/1</pt>
-			</prop>
-			<tablerow>2</tablerow>
-			<token>1</token>
 			<reverse-related>Deranged Gibdo</reverse-related>
 		</card>
 		<card>
@@ -1118,10 +1120,12 @@ Sacrifice a Treasure: Choose one—
 			<text>Flying, Trample
 When Twinmold enters, create a token copy of it, except it isn&apos;t legendary.
 Whenever a creature you control dies, put a +1/+1 counter on each creature you control.
-Whenever you complete a dungeon, return Twinmold transformed from your graveyard to the battlefield.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/58.jpg" num="157">ZMM</set>
+Whenever you complete a dungeon, return Twinmold transformed from your graveyard to the battlefield.
+---
+(Back): Twinmold&apos;s Remains</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/58_front.jpg" num="157a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Wurm Villain</type>
 				<maintype>Creature</maintype>
@@ -1132,16 +1136,20 @@ Whenever you complete a dungeon, return Twinmold transformed from your graveyard
 				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Twinmold&apos;s Remains</related>
 			<reverse-related>Twinmold&apos;s Remains</reverse-related>
+			<reverse-related>Twinmold, Masked Insect</reverse-related>
 		</card>
 		<card>
 			<name>Twinmold&apos;s Remains</name>
 			<text>At the beginning of your precombat main phase, add {W} or {B}.
-{T}: Create a token copy of a creature that died this turn, except it&apos;s a 1/1. Sacrifice that token at the beginning of the next end step.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/59.jpg" num="157">ZMM</set>
+{T}: Create a token copy of a creature that died this turn, except it&apos;s a 1/1. Sacrifice that token at the beginning of the next end step.
+---
+(Front): Twinmold, Masked Insect</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/58_back.jpg" num="157b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Artifact</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -1150,16 +1158,20 @@ Whenever you complete a dungeon, return Twinmold transformed from your graveyard
 				<coloridentity>WB</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Twinmold, Masked Insect</related>
+			<reverse-related>Twinmold&apos;s Remains</reverse-related>
 			<reverse-related>Twinmold, Masked Insect</reverse-related>
 		</card>
 		<card>
 			<name>Goht, Frozen Menace</name>
 			<text>Goht enters tapped.
 Trample
-Whenever Goht attacks, you may tap an untapped nonbasic land you control. If you do, it deals 4 damage to target creature.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/60.jpg" num="132">ZMM</set>
+Whenever Goht attacks, you may tap an untapped nonbasic land you control. If you do, it deals 4 damage to target creature.
+---
+(Back): Goht&apos;s Remains</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/60_front.jpg" num="132a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Artifact Creature — Construct Villain</type>
 				<maintype>Creature</maintype>
@@ -1170,17 +1182,21 @@ Whenever Goht attacks, you may tap an untapped nonbasic land you control. If you
 				<pt>5/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Goht&apos;s Remains</related>
+			<reverse-related>Goht, Frozen Menace</reverse-related>
 			<reverse-related>Goht, Frozen Menace</reverse-related>
 			<cipt>1</cipt>
 		</card>
 		<card>
 			<name>Goht&apos;s Remains</name>
 			<text>At the beginning of your precombat main phase, add {W} or {R}.
-At the beginning of your combat, you may tap each untapped nonbasic lands you control. If you do, creatures you control get +X/+0 and have haste and trample until end of turn, where X is the number of lands tapped this way.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/61.jpg" num="132">ZMM</set>
+At the beginning of your combat, you may tap each untapped nonbasic lands you control. If you do, creatures you control get +X/+0 and have haste and trample until end of turn, where X is the number of lands tapped this way.
+---
+(Front): Goht, Frozen Menace</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/60_back.jpg" num="132b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Artifact</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -1189,7 +1205,10 @@ At the beginning of your combat, you may tap each untapped nonbasic lands you co
 				<coloridentity>WR</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Goht, Frozen Menace</related>
 			<reverse-related>Goht, Frozen Menace</reverse-related>
+			<reverse-related>Goht, Frozen Menace</reverse-related>
+			<cipt>1</cipt>
 		</card>
 		<card>
 			<name>Big Bomb Bag</name>
@@ -1216,10 +1235,12 @@ Sacrifice four Bombs: Create a Goron token.</text>
 			<text>Reach, First strike
 {B}{G}: Create a 1/1 green Insect creature token with Flying and Deathtouch.
 Whenever a creature with deathtouch deals damage to a player, create a Key token.
-Whenever you complete a dungeon, return Odolwa from your graveyard to the battlefield transformed.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63.jpg" num="143">ZMM</set>
+Whenever you complete a dungeon, return Odolwa from your graveyard to the battlefield transformed.
+---
+(Back): Odolwa&apos;s Remains</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63_front.jpg" num="143a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Warrior Villain</type>
 				<maintype>Creature</maintype>
@@ -1232,16 +1253,20 @@ Whenever you complete a dungeon, return Odolwa from your graveyard to the battle
 			<tablerow>2</tablerow>
 			<related count="1">Insect ZMM</related>
 			<related count="1">Key ZMM</related>
+			<related attach="transform">Odolwa&apos;s Remains</related>
 			<reverse-related>Odolwa&apos;s Remains</reverse-related>
+			<reverse-related>Odolwa, Jungle Warrior</reverse-related>
 		</card>
 		<card>
 			<name>Odolwa&apos;s Remains</name>
 			<text>At the beginning of your precombat main phase, add {B} or {G}.
-Creatures you control have Wither.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/64.jpg" num="143">ZMM</set>
+Creatures you control have Wither.
+---
+(Front): Odolwa, Jungle Warrior</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/63_back.jpg" num="143b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Artifact</type>
 				<maintype>Artifact</maintype>
 				<manacost>BG</manacost>
@@ -1250,6 +1275,10 @@ Creatures you control have Wither.</text>
 				<coloridentity>BG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Insect ZMM</related>
+			<related count="1">Key ZMM</related>
+			<related attach="transform">Odolwa, Jungle Warrior</related>
+			<reverse-related>Odolwa&apos;s Remains</reverse-related>
 			<reverse-related>Odolwa, Jungle Warrior</reverse-related>
 		</card>
 		<card>
@@ -1276,10 +1305,12 @@ Equip {3}</text>
 			<text>{G}{U}: Choose one—
 • Create a 1/1 blue Fish creature token with islandwalk.
 • Venture, then put a flood counter on target land. It&apos;s an Island in addition to its other types for as long as it has a flood counter on it.
-Whenever you complete a dungeon, return Gyorg transformed from your graveyard to the battlefield.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/66.jpg" num="135">ZMM</set>
+Whenever you complete a dungeon, return Gyorg transformed from your graveyard to the battlefield.
+---
+(Back): Gyorg&apos;s Remains</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/66_front.jpg" num="135a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Fish Villain</type>
 				<maintype>Creature</maintype>
@@ -1291,17 +1322,22 @@ Whenever you complete a dungeon, return Gyorg transformed from your graveyard to
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Fish ZMM</related>
+			<related count="1">Fish ZMM</related>
+			<related attach="transform">Gyorg&apos;s Remains</related>
 			<reverse-related>Gyorg&apos;s Remains</reverse-related>
+			<reverse-related>Gyorg, Gargantuan Fish</reverse-related>
 		</card>
 		<card>
 			<name>Gyorg&apos;s Remains</name>
 			<text>At the beginning of your precombat main phase, add {U} or {G}.
 Fish creatures you control get +1/+1 and are Merfolk in addition to their other types.
-At the beginning of your upkeep, create a 1/1 blue Fish creature token with Islandwalk.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/67.jpg" num="135">ZMM</set>
+At the beginning of your upkeep, create a 1/1 blue Fish creature token with Islandwalk.
+---
+(Front): Gyorg, Gargantuan Fish</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/66_back.jpg" num="135b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Artifact</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -1311,6 +1347,9 @@ At the beginning of your upkeep, create a 1/1 blue Fish creature token with Isla
 			</prop>
 			<tablerow>1</tablerow>
 			<related count="1">Fish ZMM</related>
+			<related count="1">Fish ZMM</related>
+			<related attach="transform">Gyorg, Gargantuan Fish</related>
+			<reverse-related>Gyorg&apos;s Remains</reverse-related>
 			<reverse-related>Gyorg, Gargantuan Fish</reverse-related>
 		</card>
 		<card>
@@ -1421,10 +1460,12 @@ Sacrifice three Faeries: Venture. (Enter the first room or advance to the next r
 			<text>Equipped creature gets +1/+0 and has first strike.
 Vanishing 3
 When you sacrifice this artifact, return it to the battlefield under your control transformed.
-Equip {1}</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/74.jpg" num="175">ZMM</set>
+Equip {1}
+---
+(Back): Gilded Sword</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/74_front.jpg" num="175a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
@@ -1432,17 +1473,22 @@ Equip {1}</text>
 				<cmc>1</cmc>
 			</prop>
 			<tablerow>1</tablerow>
+			<related count="1">Treasure ZMM</related>
+			<related attach="transform">Gilded Sword</related>
 			<reverse-related>Gilded Sword</reverse-related>
+			<reverse-related>Razor Sword</reverse-related>
 		</card>
 		<card>
 			<name>Gilded Sword</name>
 			<text>Equipped creature gets +2/+2 and has first strike.
 Whenever equipped creature attacks, create a tapped Treasure token.
-Equip {1}</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/75.jpg" num="175">ZMM</set>
+Equip {1}
+---
+(Front): Razor Sword</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/74_back.jpg" num="175b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -1450,6 +1496,8 @@ Equip {1}</text>
 			</prop>
 			<tablerow>1</tablerow>
 			<related count="1">Treasure ZMM</related>
+			<related attach="transform">Razor Sword</related>
+			<reverse-related>Gilded Sword</reverse-related>
 			<reverse-related>Razor Sword</reverse-related>
 		</card>
 		<card>
@@ -2306,10 +2354,12 @@ Fuse (You may cast one or both halves of this card from your hand.)</text>
 		<card>
 			<name>Deku Baba</name>
 			<text>Reach, Wither
-When this creature dies, return it to the battlefield under its owners control transformed.</text>
-			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/121.jpg" num="118">ZMM</set>
+When this creature dies, return it to the battlefield under its owners control transformed.
+---
+(Back): Deku Stick</text>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/121_front.jpg" num="118a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Creature — Plant Villain</type>
 				<maintype>Creature</maintype>
@@ -2320,17 +2370,21 @@ When this creature dies, return it to the battlefield under its owners control t
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Deku Stick</related>
 			<reverse-related>Deku Stick</reverse-related>
+			<reverse-related>Deku Baba</reverse-related>
 		</card>
 		<card>
 			<name>Deku Stick</name>
 			<text>Equipped creature has reach.
 If you sacrificed a token this turn, equipped creature gets +3/+0.
-Equip {1}</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/122.jpg" num="118">ZMM</set>
+Equip {1}
+---
+(Front): Deku Baba</text>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/121_back.jpg" num="118b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Artifact — Equipment</type>
 				<maintype>Artifact</maintype>
 				<manacost></manacost>
@@ -2339,6 +2393,8 @@ Equip {1}</text>
 				<coloridentity>BG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
+			<related attach="transform">Deku Baba</related>
+			<reverse-related>Deku Stick</reverse-related>
 			<reverse-related>Deku Baba</reverse-related>
 		</card>
 		<card>
@@ -3287,10 +3343,12 @@ When one or more creatures you control deal combat damage to a player this turn,
 		<card>
 			<name>Kotake</name>
 			<text>Flying
-The first instant or sorcery spell you cast each turn costs {1} less to cast.</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/175.jpg" num="101">ZMM</set>
+The first instant or sorcery spell you cast each turn costs {1} less to cast.
+---
+(Back): Koume</text>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/175_front.jpg" num="101a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Shaman Artificer</type>
 				<maintype>Creature</maintype>
@@ -3301,16 +3359,20 @@ The first instant or sorcery spell you cast each turn costs {1} less to cast.</t
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Koume</related>
 			<reverse-related>Koume</reverse-related>
+			<reverse-related>Kotake</reverse-related>
 		</card>
 		<card>
 			<name>Koume</name>
 			<text>This creature saddles Mounts and crews Vehicles as though its power were 1 greater.
-This first Vehicle spell you cast each turn costs {1} less to cast.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/176.jpg" num="101">ZMM</set>
+This first Vehicle spell you cast each turn costs {1} less to cast.
+---
+(Front): Kotake</text>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/175_back.jpg" num="101b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Creature — Shaman Pilot</type>
 				<maintype>Creature</maintype>
 				<manacost>1G</manacost>
@@ -3320,6 +3382,8 @@ This first Vehicle spell you cast each turn costs {1} less to cast.</text>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Kotake</related>
+			<reverse-related>Koume</reverse-related>
 			<reverse-related>Kotake</reverse-related>
 		</card>
 		<card>
@@ -4103,10 +4167,12 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<name>Tatl, New Friend</name>
 			<text>Flying
 At the beginning of your upkeep, investigate.
-Whenever you sacrifice a Clue, venture.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/222.jpg" num="32">ZMM</set>
+Whenever you sacrifice a Clue, venture.
+---
+(Back): Tael, Lost Brother</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/222_front.jpg" num="32a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Faerie</type>
 				<maintype>Creature</maintype>
@@ -4118,28 +4184,36 @@ Whenever you sacrifice a Clue, venture.</text>
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Clue ZMM</related>
+			<related count="1">Clue ZMM</related>
+			<related attach="transform">Tael, Lost Brother</related>
 			<reverse-related>Tael, Lost Brother</reverse-related>
+			<reverse-related>Tatl, New Friend</reverse-related>
 		</card>
 		<card>
 			<name>Tael, Lost Brother</name>
 			<text>Tael enters tapped.
 Flying
 At the beginning of your upkeep, investigate or venture.
-Whenever you sacrifice a clue, each opponent loses 1 life.</text>
-			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/223.jpg" num="32">ZMM</set>
+Whenever you sacrifice a clue, each opponent loses 1 life.
+---
+(Front): Tatl, New Friend</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/222_back.jpg" num="32b">ZMM</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Legendary Creature — Faerie</type>
 				<maintype>Creature</maintype>
 				<manacost>B</manacost>
 				<cmc>1</cmc>
 				<colors>B</colors>
-				<coloridentity>B</coloridentity>
+				<coloridentity>WB</coloridentity>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Clue ZMM</related>
+			<related count="1">Clue ZMM</related>
+			<related attach="transform">Tatl, New Friend</related>
+			<reverse-related>Tael, Lost Brother</reverse-related>
 			<reverse-related>Tatl, New Friend</reverse-related>
 		</card>
 		<card>

@@ -166,18 +166,15 @@
 			"mana_cost": "{3}",
 			"type": "Legendary Artifact — Equipment",
 			"collector_number": "172",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/16_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/16.jpg"
-			}
-		},
-		{
-			"name": "Majora's Wrath",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Creature — Nightmare Avatar",
-			"collector_number": "172",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/17.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/16_front.jpg"
 			}
 		},
 		{
@@ -186,18 +183,15 @@
 			"mana_cost": "{2}{U}",
 			"type": "Legendary Creature — Merfolk Bard Hero",
 			"collector_number": "46",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/18_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/18.jpg"
-			}
-		},
-		{
-			"name": "Zora Mask",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Artifact — Equipment",
-			"collector_number": "46",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/19.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/18_front.jpg"
 			}
 		},
 		{
@@ -206,18 +200,15 @@
 			"mana_cost": "{2}{R}{R}",
 			"type": "Legendary Creature — Golem Hero",
 			"collector_number": "77",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/20_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/20.jpg"
-			}
-		},
-		{
-			"name": "Goron Mask",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Artifact — Equipment",
-			"collector_number": "77",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/21.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/20_front.jpg"
 			}
 		},
 		{
@@ -226,18 +217,15 @@
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Plant",
 			"collector_number": "105",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/22_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/22.jpg"
-			}
-		},
-		{
-			"name": "Deku Mask",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Artifact — Equipment",
-			"collector_number": "105",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/23.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/22_front.jpg"
 			}
 		},
 		{
@@ -246,18 +234,15 @@
 			"mana_cost": "{W}{U}{B}{R}{G}",
 			"type": "Legendary Creature — Elf Avatar Hero",
 			"collector_number": "125",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/24_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/24.jpg"
-			}
-		},
-		{
-			"name": "Fierce Deity Mask",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Artifact — Equipment",
-			"collector_number": "125",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/25.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/24_front.jpg"
 			}
 		},
 		{
@@ -401,16 +386,6 @@
 			}
 		},
 		{
-			"name": "Gabora, Lunatic Smith",
-			"rarity": "special",
-			"mana_cost": "{3}{R}",
-			"type": "Legendary Creature — Human",
-			"collector_number": "95",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/40.jpg"
-			}
-		},
-		{
 			"name": "Link, Mistaken Identity",
 			"rarity": "rare",
 			"mana_cost": "{2}{R}",
@@ -478,16 +453,6 @@
 			"collector_number": "120",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/47.jpg"
-			}
-		},
-		{
-			"name": "Pamela's Father",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Creature — Human",
-			"collector_number": "120",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/48.jpg"
 			}
 		},
 		{
@@ -586,18 +551,15 @@
 			"mana_cost": "{3}{W}{B}",
 			"type": "Legendary Creature — Wurm Villain",
 			"collector_number": "157",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/58_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/58.jpg"
-			}
-		},
-		{
-			"name": "Twinmold's Remains",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Artifact",
-			"collector_number": "157",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/59.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/58_front.jpg"
 			}
 		},
 		{
@@ -606,18 +568,15 @@
 			"mana_cost": "{3}{R}{W}",
 			"type": "Legendary Artifact Creature — Construct Villain",
 			"collector_number": "132",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/60_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/60.jpg"
-			}
-		},
-		{
-			"name": "Goht's Remains",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Artifact",
-			"collector_number": "132",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/61.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/60_front.jpg"
 			}
 		},
 		{
@@ -636,18 +595,15 @@
 			"mana_cost": "{3}{B}{G}",
 			"type": "Legendary Creature — Warrior Villain",
 			"collector_number": "143",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/63_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/63.jpg"
-			}
-		},
-		{
-			"name": "Odolwa's Remains",
-			"rarity": "special",
-			"mana_cost": "{B}{G}",
-			"type": "Legendary Artifact",
-			"collector_number": "143",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/64.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/63_front.jpg"
 			}
 		},
 		{
@@ -666,18 +622,15 @@
 			"mana_cost": "{2}{G}{U}",
 			"type": "Legendary Creature — Fish Villain",
 			"collector_number": "135",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/66_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/66.jpg"
-			}
-		},
-		{
-			"name": "Gyorg's Remains",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Artifact",
-			"collector_number": "135",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/67.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/66_front.jpg"
 			}
 		},
 		{
@@ -746,18 +699,15 @@
 			"mana_cost": "{1}",
 			"type": "Artifact — Equipment",
 			"collector_number": "175",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/74_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/74.jpg"
-			}
-		},
-		{
-			"name": "Gilded Sword",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Artifact — Equipment",
-			"collector_number": "175",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/75.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/74_front.jpg"
 			}
 		},
 		{
@@ -1216,18 +1166,15 @@
 			"mana_cost": "{B}{G}",
 			"type": "Creature — Plant Villain",
 			"collector_number": "118",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/121_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/121.jpg"
-			}
-		},
-		{
-			"name": "Deku Stick",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Artifact — Equipment",
-			"collector_number": "118",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/122.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/121_front.jpg"
 			}
 		},
 		{
@@ -1756,18 +1703,15 @@
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Shaman Artificer",
 			"collector_number": "101",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/175_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/175.jpg"
-			}
-		},
-		{
-			"name": "Koume",
-			"rarity": "special",
-			"mana_cost": "{1}{G}",
-			"type": "Legendary Creature — Shaman Pilot",
-			"collector_number": "101",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/176.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/175_front.jpg"
 			}
 		},
 		{
@@ -2226,18 +2170,15 @@
 			"mana_cost": "{W}",
 			"type": "Legendary Creature — Faerie",
 			"collector_number": "32",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/222_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/222.jpg"
-			}
-		},
-		{
-			"name": "Tael, Lost Brother",
-			"rarity": "special",
-			"mana_cost": "{B}",
-			"type": "Legendary Creature — Faerie",
-			"collector_number": "32",
-			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/223.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/222_front.jpg"
 			}
 		},
 		{

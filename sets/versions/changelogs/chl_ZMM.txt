@@ -1,4 +1,55 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+
+Majora's Wrath removed.
+Zora Mask removed.
+Goron Mask removed.
+Deku Mask removed.
+Fierce Deity Mask removed.
+Gabora, Lunatic Smith removed.
+Pamela's Father removed.
+Twinmold's Remains removed.
+Goht's Remains removed.
+Odolwa's Remains removed.
+Gyorg's Remains removed.
+Gilded Sword removed.
+Deku Stick removed.
+Koume removed.
+Tael, Lost Brother removed.
+
+Majora's Mask
+
+Mikau, Indigo-Go Legend
+
+Darmani, Goron Hero
+
+The Lonely Deku Scrub
+
+The Fierce Deity
+
+Zubora, Bored Shopkeep
+
+Deranged Gibdo
+
+Twinmold, Masked Insect
+
+Goht, Frozen Menace
+
+Odolwa, Jungle Warrior
+
+Gyorg, Gargantuan Fish
+
+Razor Sword
+
+Deku Baba
+
+Kotake
+
+Tatl, New Friend
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Mountain added.

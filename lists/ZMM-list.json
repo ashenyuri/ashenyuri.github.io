@@ -10,7 +10,7 @@
     {
         "card_name": "Mikau, Indigo-Go Legend",
         "number": 46,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "18"
@@ -26,7 +26,7 @@
     {
         "card_name": "Darmani, Goron Hero",
         "number": 77,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "20"
@@ -34,7 +34,7 @@
     {
         "card_name": "The Lonely Deku Scrub",
         "number": 105,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "22"
@@ -202,7 +202,7 @@
     {
         "card_name": "Tatl, New Friend",
         "number": 32,
-        "shape": "normal",
+        "shape": "modal double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "222"
@@ -554,7 +554,7 @@
     {
         "card_name": "Kotake",
         "number": 101,
-        "shape": "normal",
+        "shape": "modal double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "175"
@@ -784,20 +784,10 @@
         "position": "157"
     },
     {
-        "card_name": "Goron Mask",
-        "number": 77,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "21"
+        "card_name": "e"
     },
     {
-        "card_name": "Koume",
-        "number": 101,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "176"
+        "card_name": "e"
     },
     {
         "card_name": "Swamp Shooting Gallery Man",
@@ -808,12 +798,7 @@
         "position": "142"
     },
     {
-        "card_name": "Zora Mask",
-        "number": 46,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "19"
+        "card_name": "e"
     },
     {
         "card_name": "Wallmaster",
@@ -824,20 +809,10 @@
         "position": "159"
     },
     {
-        "card_name": "Gabora, Lunatic Smith",
-        "number": 95,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "40"
+        "card_name": "e"
     },
     {
-        "card_name": "Deku Mask",
-        "number": 105,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "23"
+        "card_name": "e"
     },
     {
         "card_name": "Termina Milk",
@@ -851,12 +826,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "Tael, Lost Brother",
-        "number": 32,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "223"
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -922,7 +892,7 @@
     {
         "card_name": "Twinmold, Masked Insect",
         "number": 157,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "58"
@@ -946,7 +916,7 @@
     {
         "card_name": "Goht, Frozen Menace",
         "number": 132,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "60"
@@ -978,7 +948,7 @@
     {
         "card_name": "Odolwa, Jungle Warrior",
         "number": 143,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "63"
@@ -994,7 +964,7 @@
     {
         "card_name": "Gyorg, Gargantuan Fish",
         "number": 135,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "66"
@@ -1058,7 +1028,7 @@
     {
         "card_name": "Deku Baba",
         "number": 118,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "121"
@@ -1240,12 +1210,7 @@
         "position": "196"
     },
     {
-        "card_name": "Twinmold's Remains",
-        "number": 157,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "59"
+        "card_name": "e"
     },
     {
         "card_name": "Song of Double Time",
@@ -1280,56 +1245,6 @@
         "position": "197"
     },
     {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Deku Stick",
-        "number": 118,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "122"
-    },
-    {
-        "card_name": "Goht's Remains",
-        "number": 132,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "61"
-    },
-    {
-        "card_name": "Gyorg's Remains",
-        "number": 135,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "67"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Odolwa's Remains",
-        "number": 143,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "64"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
         "card_name": "er"
     },
     {
@@ -1347,26 +1262,16 @@
     {
         "card_name": "The Fierce Deity",
         "number": 125,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "24"
     },
     {
-        "card_name": "Fierce Deity Mask",
-        "number": 125,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "25"
+        "card_name": "e"
     },
     {
-        "card_name": "Majora's Wrath",
-        "number": 172,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "17"
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -1414,7 +1319,7 @@
     {
         "card_name": "Majora's Mask",
         "number": 172,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "16"
@@ -1454,7 +1359,7 @@
     {
         "card_name": "Razor Sword",
         "number": 175,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
         "position": "74"
@@ -1580,12 +1485,7 @@
         "position": "206"
     },
     {
-        "card_name": "Gilded Sword",
-        "number": 175,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "75"
+        "card_name": "e"
     },
     {
         "card_name": "er"
@@ -1966,14 +1866,6 @@
         "position": "124"
     },
     {
-        "card_name": "Pamela's Father",
-        "number": 120,
-        "shape": "token",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "48"
-    },
-    {
         "card_name": "Deranged Gibdo",
         "number": 120,
         "shape": "token",
@@ -2028,6 +1920,9 @@
         "set": "ZMM",
         "rotated": false,
         "position": "96"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"
