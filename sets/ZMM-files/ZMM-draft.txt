@@ -55,7 +55,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{R}",
 			"type": "Enchantment — Song",
-			"collector_number": "82",
+			"collector_number": "83",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/5.jpg"
 			}
@@ -370,7 +370,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Creature — Faerie",
-			"collector_number": "83",
+			"collector_number": "84",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/38.jpg"
 			}
@@ -397,7 +397,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}",
 			"type": "Legendary Creature — Golem",
-			"collector_number": "84",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/41.jpg"
 			}
@@ -407,7 +407,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}",
 			"type": "Artifact — Equipment",
-			"collector_number": "86",
+			"collector_number": "87",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/42.jpg"
 			}
@@ -1015,11 +1015,11 @@
 			}
 		},
 		{
-			"name": "Powder Keg",
+			"name": "Goron Powder Keg",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Artifact — Bomb",
-			"collector_number": "87",
+			"collector_number": "81",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/105.jpg"
 			}
@@ -1646,7 +1646,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Golem Villain Bomb",
-			"collector_number": "85",
+			"collector_number": "86",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/168.jpg"
 			}
@@ -1676,7 +1676,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "81",
+			"collector_number": "82",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/171.jpg"
 			}
@@ -2360,7 +2360,7 @@
 	4 Fire Keese
 	4 Goron Elder
 	4 Powder Keg Salesman
-	4 Powder Keg
+	4 Goron Powder Keg
 	4 Bunny Hood
 	4 Deku Butler
 	4 Swamp Bean Seller
@@ -2606,7 +2606,7 @@
 	6 Fire Keese
 	6 Goron Elder
 	6 Powder Keg Salesman
-	6 Powder Keg
+	6 Goron Powder Keg
 	6 Bunny Hood
 	6 Deku Butler
 	6 Swamp Bean Seller
@@ -2784,7 +2784,7 @@
 	15 Fire Keese
 	15 Goron Elder
 	15 Powder Keg Salesman
-	15 Powder Keg
+	15 Goron Powder Keg
 	15 Bunny Hood
 	15 Deku Butler
 	15 Swamp Bean Seller

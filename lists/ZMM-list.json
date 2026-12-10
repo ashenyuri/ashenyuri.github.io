@@ -65,7 +65,7 @@
     },
     {
         "card_name": "Goron's Lullaby",
-        "number": 82,
+        "number": 83,
         "shape": "saga",
         "set": "ZMM",
         "rotated": false,
@@ -105,7 +105,7 @@
     },
     {
         "card_name": "Great Fairy of Power",
-        "number": 83,
+        "number": 84,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -145,7 +145,7 @@
     },
     {
         "card_name": "Link, Mistaken Identity",
-        "number": 84,
+        "number": 85,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -185,7 +185,7 @@
     },
     {
         "card_name": "Postman's Hat",
-        "number": 86,
+        "number": 87,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -384,8 +384,8 @@
         "position": "89"
     },
     {
-        "card_name": "Powder Keg",
-        "number": 87,
+        "card_name": "Goron Powder Keg",
+        "number": 81,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -545,7 +545,7 @@
     },
     {
         "card_name": "Goron Race",
-        "number": 81,
+        "number": 82,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
@@ -585,7 +585,7 @@
     },
     {
         "card_name": "Nejiron",
-        "number": 85,
+        "number": 86,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,

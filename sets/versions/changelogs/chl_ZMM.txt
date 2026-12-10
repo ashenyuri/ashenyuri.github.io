@@ -1,4 +1,12 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Goron Powder Keg added.
+
+Powder Keg removed.
+
+
+VERSION 6 CHANGELOG
 ====================
 
 Termina Iron Knuckle added.

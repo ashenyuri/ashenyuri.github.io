@@ -115,7 +115,7 @@ IV — Venture X times, where X is the number of tokens you control.</text>
 I — Search your library for a red creature card, reveal it, then shuffle and put that card into your hand.
 II — Create a Goron token, then creatures you control get +2/+0 and gain trample until end of turn.
 III — Tap each creature your opponents control, then put a stun counter on each of those creatures.</text>
-			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/5.jpg" num="82">ZMM</set>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/5.jpg" num="83">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -757,7 +757,7 @@ Pay 3 life: Attach this artifact to target creature an opponent controls. Activa
 			<text>Ward {2}
 Flying
 Other creatures you control get +1/+1.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/38.jpg" num="83">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/38.jpg" num="84">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -820,7 +820,7 @@ At the beginning of your upkeep, you may unattach an Equipment from Gabora. If y
 		<card>
 			<name>Link, Mistaken Identity</name>
 			<text>Link enters as a copy of any other creature on the battlefield with mana value 4 or less, except it&apos;s a 3/2 red Golem with trample.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/41.jpg" num="84">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/41.jpg" num="85">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -839,7 +839,7 @@ At the beginning of your upkeep, you may unattach an Equipment from Gabora. If y
 			<text>Equipped creature has haste and first strike.
 At the beginning of your end step, if this artifact is attached to a creature and you control a nonbasic land, create a Treasure token.
 Equip {1}</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/42.jpg" num="86">ZMM</set>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/42.jpg" num="87">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2055,10 +2055,10 @@ At the beginning of your end step, untap target creature.</text>
 			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
-			<name>Powder Keg</name>
+			<name>Goron Powder Keg</name>
 			<text>{2}, Sacrifice this artifact, {T}: This artifact deals 4 damage to any target.
 {3}, Sacrifice this artifact, {T}: Destroy target nonbasic land.</text>
-			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/105.jpg" num="87">ZMM</set>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/105.jpg" num="81">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3228,7 +3228,7 @@ Trample</text>
 			<name>Nejiron</name>
 			<text>Haste
 When this creature dies, it deals 1 damage to target creature.</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/168.jpg" num="85">ZMM</set>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/168.jpg" num="86">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3281,7 +3281,7 @@ Tap target creature and put a stun counter on it.</text>
 			<name>Goron Race</name>
 			<text>Creatures you control gain haste until end of turn.
 When one or more creatures you control deal combat damage to a player this turn, create a tapped Treasure token.</text>
-			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/171.jpg" num="81">ZMM</set>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/171.jpg" num="82">ZMM</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
