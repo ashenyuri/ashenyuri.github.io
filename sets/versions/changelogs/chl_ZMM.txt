@@ -1,4 +1,52 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+Zora Egg added.
+Gibdo added.
+Insect added.
+Bomb added.
+Goron added.
+Deku Scrub added.
+Fairy added.
+Key added.
+Iron Knuckle Axe added.
+Spider added.
+Turtle added.
+Spirit added.
+Bird added.
+Giant added.
+Merfolk added.
+Fish added.
+Food added.
+Treasure added.
+Map added.
+Clue added.
+Iron Knuckle added.
+
+0/1 Zora Egg Token removed.
+2/2 Gibdo Token removed.
+1/1 Insect Token removed.
+Bomb Token removed.
+3/3 Goron Token removed.
+1/1 Deku Scrub Token removed.
+0/1 Fairy Token removed.
+Key Token removed.
+Iron Knuckle Axe Token removed.
+1/1 Spider Token removed.
+0/3 Turtle Token removed.
+1/1 Spirit Token removed.
+1/1 Bird Token removed.
+4/4 Giant Token removed.
+1/1 Merfolk Token removed.
+1/1 Fish Token removed.
+Food Token removed.
+Treasure Token removed.
+Map Token removed.
+Clue Token removed.
+3/3 Iron Knuckle Token removed.
+
+
+VERSION 8 CHANGELOG
 ====================
 
 0/1 Zora Egg Token added.

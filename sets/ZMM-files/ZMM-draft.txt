@@ -286,7 +286,7 @@
 			}
 		},
 		{
-			"name": "0/1 Zora Egg Token",
+			"name": "Zora Egg",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Merfolk Egg",
@@ -470,7 +470,7 @@
 			}
 		},
 		{
-			"name": "2/2 Gibdo Token",
+			"name": "Gibdo",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Zombie Villain",
@@ -510,7 +510,7 @@
 			}
 		},
 		{
-			"name": "1/1 Insect Token",
+			"name": "Insect",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Insect",
@@ -530,7 +530,7 @@
 			}
 		},
 		{
-			"name": "Bomb Token",
+			"name": "Bomb",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Bomb",
@@ -540,7 +540,7 @@
 			}
 		},
 		{
-			"name": "3/3 Goron Token",
+			"name": "Goron",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Golem",
@@ -550,7 +550,7 @@
 			}
 		},
 		{
-			"name": "1/1 Deku Scrub Token",
+			"name": "Deku Scrub",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Plant",
@@ -698,7 +698,7 @@
 			}
 		},
 		{
-			"name": "0/1 Fairy Token",
+			"name": "Fairy",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Faerie",
@@ -975,7 +975,7 @@
 			}
 		},
 		{
-			"name": "Key Token",
+			"name": "Key",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Key",
@@ -1105,11 +1105,11 @@
 			}
 		},
 		{
-			"name": "Iron Knuckle Axe Token",
+			"name": "Iron Knuckle Axe",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Equipment",
-			"collector_number": "18",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/114.jpg"
 			}
@@ -1202,7 +1202,7 @@
 			}
 		},
 		{
-			"name": "1/1 Spider Token",
+			"name": "Spider",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Spider",
@@ -1272,7 +1272,7 @@
 			}
 		},
 		{
-			"name": "0/3 Turtle Token",
+			"name": "Turtle",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Turtle",
@@ -1572,7 +1572,7 @@
 			}
 		},
 		{
-			"name": "1/1 Spirit Token",
+			"name": "Spirit",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Spirit",
@@ -1889,7 +1889,7 @@
 			}
 		},
 		{
-			"name": "1/1 Bird Token",
+			"name": "Bird",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Bird",
@@ -2109,7 +2109,7 @@
 			}
 		},
 		{
-			"name": "4/4 Giant Token",
+			"name": "Giant",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Giant",
@@ -2119,7 +2119,7 @@
 			}
 		},
 		{
-			"name": "1/1 Merfolk Token",
+			"name": "Merfolk",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Merfolk",
@@ -2129,7 +2129,7 @@
 			}
 		},
 		{
-			"name": "1/1 Fish Token",
+			"name": "Fish",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Fish",
@@ -2139,7 +2139,7 @@
 			}
 		},
 		{
-			"name": "Food Token",
+			"name": "Food",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Food",
@@ -2149,7 +2149,7 @@
 			}
 		},
 		{
-			"name": "Treasure Token",
+			"name": "Treasure",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Treasure",
@@ -2159,7 +2159,7 @@
 			}
 		},
 		{
-			"name": "Map Token",
+			"name": "Map",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Map",
@@ -2169,7 +2169,7 @@
 			}
 		},
 		{
-			"name": "Clue Token",
+			"name": "Clue",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Clue",
@@ -2266,11 +2266,11 @@
 			}
 		},
 		{
-			"name": "3/3 Iron Knuckle Token",
+			"name": "Iron Knuckle",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Soldier Villain",
-			"collector_number": "17",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/231.jpg"
 			}

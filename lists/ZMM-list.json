@@ -1670,7 +1670,7 @@
         "position": "99"
     },
     {
-        "card_name": "Bomb Token",
+        "card_name": "Bomb",
         "number": 22,
         "shape": "token",
         "set": "ZMM",
@@ -1678,7 +1678,7 @@
         "position": "55"
     },
     {
-        "card_name": "Clue Token",
+        "card_name": "Clue",
         "number": 23,
         "shape": "token",
         "set": "ZMM",
@@ -1686,7 +1686,7 @@
         "position": "221"
     },
     {
-        "card_name": "Food Token",
+        "card_name": "Food",
         "number": 24,
         "shape": "token",
         "set": "ZMM",
@@ -1694,7 +1694,7 @@
         "position": "218"
     },
     {
-        "card_name": "Key Token",
+        "card_name": "Key",
         "number": 25,
         "shape": "token",
         "set": "ZMM",
@@ -1702,7 +1702,7 @@
         "position": "101"
     },
     {
-        "card_name": "Map Token",
+        "card_name": "Map",
         "number": 26,
         "shape": "token",
         "set": "ZMM",
@@ -1710,7 +1710,7 @@
         "position": "220"
     },
     {
-        "card_name": "Treasure Token",
+        "card_name": "Treasure",
         "number": 27,
         "shape": "token",
         "set": "ZMM",
@@ -1734,7 +1734,7 @@
         "position": "229"
     },
     {
-        "card_name": "1/1 Bird Token",
+        "card_name": "Bird",
         "number": 2,
         "shape": "token",
         "set": "ZMM",
@@ -1742,7 +1742,7 @@
         "position": "193"
     },
     {
-        "card_name": "0/1 Fairy Token",
+        "card_name": "Fairy",
         "number": 3,
         "shape": "token",
         "set": "ZMM",
@@ -1750,7 +1750,7 @@
         "position": "73"
     },
     {
-        "card_name": "4/4 Giant Token",
+        "card_name": "Giant",
         "number": 4,
         "shape": "token",
         "set": "ZMM",
@@ -1758,7 +1758,7 @@
         "position": "215"
     },
     {
-        "card_name": "2/2 Gibdo Token",
+        "card_name": "Gibdo",
         "number": 5,
         "shape": "token",
         "set": "ZMM",
@@ -1766,7 +1766,7 @@
         "position": "49"
     },
     {
-        "card_name": "1/1 Fish Token",
+        "card_name": "Fish",
         "number": 6,
         "shape": "token",
         "set": "ZMM",
@@ -1774,7 +1774,7 @@
         "position": "217"
     },
     {
-        "card_name": "1/1 Merfolk Token",
+        "card_name": "Merfolk",
         "number": 7,
         "shape": "token",
         "set": "ZMM",
@@ -1782,7 +1782,7 @@
         "position": "216"
     },
     {
-        "card_name": "0/3 Turtle Token",
+        "card_name": "Turtle",
         "number": 8,
         "shape": "token",
         "set": "ZMM",
@@ -1790,7 +1790,7 @@
         "position": "131"
     },
     {
-        "card_name": "0/1 Zora Egg Token",
+        "card_name": "Zora Egg",
         "number": 9,
         "shape": "token",
         "set": "ZMM",
@@ -1798,7 +1798,7 @@
         "position": "30"
     },
     {
-        "card_name": "1/1 Spirit Token",
+        "card_name": "Spirit",
         "number": 10,
         "shape": "token",
         "set": "ZMM",
@@ -1806,7 +1806,7 @@
         "position": "161"
     },
     {
-        "card_name": "3/3 Goron Token",
+        "card_name": "Goron",
         "number": 11,
         "shape": "token",
         "set": "ZMM",
@@ -1814,7 +1814,7 @@
         "position": "56"
     },
     {
-        "card_name": "1/1 Deku Scrub Token",
+        "card_name": "Deku Scrub",
         "number": 12,
         "shape": "token",
         "set": "ZMM",
@@ -1822,7 +1822,7 @@
         "position": "57"
     },
     {
-        "card_name": "1/1 Insect Token",
+        "card_name": "Insect",
         "number": 13,
         "shape": "token",
         "set": "ZMM",
@@ -1830,7 +1830,7 @@
         "position": "53"
     },
     {
-        "card_name": "1/1 Spider Token",
+        "card_name": "Spider",
         "number": 14,
         "shape": "token",
         "set": "ZMM",
@@ -1846,20 +1846,20 @@
         "position": "98"
     },
     {
-        "card_name": "3/3 Iron Knuckle Token",
+        "card_name": "Iron Knuckle Axe",
         "number": 17,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
-        "position": "231"
+        "position": "114"
     },
     {
-        "card_name": "Iron Knuckle Axe Token",
+        "card_name": "Iron Knuckle",
         "number": 18,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
-        "position": "114"
+        "position": "231"
     },
     {
         "card_name": "Snowhead Temple",
