@@ -1791,7 +1791,7 @@
     },
     {
         "card_name": "Bomb",
-        "number": 21,
+        "number": 22,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1799,7 +1799,7 @@
     },
     {
         "card_name": "Clue",
-        "number": 22,
+        "number": 23,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1807,7 +1807,7 @@
     },
     {
         "card_name": "Food",
-        "number": 23,
+        "number": 24,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1815,7 +1815,7 @@
     },
     {
         "card_name": "Key",
-        "number": 24,
+        "number": 25,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1823,7 +1823,7 @@
     },
     {
         "card_name": "Map",
-        "number": 25,
+        "number": 26,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1831,11 +1831,27 @@
     },
     {
         "card_name": "Treasure",
-        "number": 26,
+        "number": 27,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
         "position": "219"
+    },
+    {
+        "card_name": "Island",
+        "number": 28,
+        "shape": "token",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "230"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 29,
+        "shape": "token",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "229"
     },
     {
         "card_name": "Zubora, Bored Shopkeep",
@@ -1974,8 +1990,16 @@
         "position": "98"
     },
     {
-        "card_name": "Iron Knuckle Axe",
+        "card_name": "Iron Knuckle",
         "number": 17,
+        "shape": "token",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "231"
+    },
+    {
+        "card_name": "Iron Knuckle Axe",
+        "number": 18,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1983,7 +2007,7 @@
     },
     {
         "card_name": "Snowhead Temple",
-        "number": 18,
+        "number": 19,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1991,7 +2015,7 @@
     },
     {
         "card_name": "Stone Tower Temple",
-        "number": 19,
+        "number": 20,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
@@ -1999,11 +2023,17 @@
     },
     {
         "card_name": "Woodfall Temple",
-        "number": 20,
+        "number": 21,
         "shape": "token",
         "set": "ZMM",
         "rotated": false,
         "position": "96"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"

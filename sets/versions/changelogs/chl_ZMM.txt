@@ -1,4 +1,155 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Mountain added.
+Island added.
+Iron Knuckle added.
+
+
+Oath to Order
+
+New Wave Bossa Nova
+
+Elegy of Emptiness
+
+Goron's Lullaby
+
+Sonata of Awakening
+
+Venture into the Moon
+
+The Happy Mask Salesman
+
+The Bomber's Notebook
+
+Lulu, Siren Singer
+
+Dampé, Fearful Gravetender
+
+Zubora, Bored Shopkeep
+
+Postman's Hat
+
+Link, Seeking a Friend
+
+Deku King, Fearsome Ruler
+
+Deranged Gibdo
+
+Pamela's Father
+
+Gerudo Pirate
+
+Gerudo Patrol Boat
+
+Honey and Darling, Couple
+
+Big Bomb Bag
+
+Odolwa, Jungle Warrior
+
+Gyorg, Gargantuan Fish
+
+Gyorg's Remains
+
+Banker
+
+Stray Fairy
+
+Gilded Sword
+
+Tingle, False Fairy Child
+
+Kaepora Gaebora, Guide
+
+Kafei, Warped Groom
+
+Seahorse
+
+Kafei's Mask
+
+Garo Master
+
+Garo
+
+Bomb Bag
+
+Garo's Mask
+
+Woodfall Temple
+
+Snowhead Temple
+
+Great Bay Temple
+
+Inside the Moon
+
+Stone Tower Temple
+
+Powder Keg Salesman
+
+Deku Butler
+
+Swamp Bean Seller
+
+Large Quiver
+
+Iron Knuckle
+
+Sakon, Immoral Thief
+
+Wizzrobe
+
+Termina Beamos
+
+Bug in a Bottle
+
+White Boe
+
+Dinolfos
+
+Wart
+
+Gekko
+
+Fish in a Bottle
+
+Small Chest
+
+Romani Cow
+
+Angry Cucco
+
+Swamp Shooting Gallery Man
+
+Zora Egg in a Bottle
+
+Song of Time, Revised
+
+Real Bombchu
+
+Poe Soul in a Bottle
+
+Big Poe Soul in a Bottle
+
+Goron Race
+
+Termina Poe Collector
+
+Guay
+
+Deku Princess in a Bottle
+
+Yellow Chuchu
+
+Wallet
+
+Tatl, New Friend
+
+Tael, Lost Brother
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

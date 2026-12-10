@@ -555,7 +555,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Bomb",
-			"collector_number": "21",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/55.jpg"
 			}
@@ -965,7 +965,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Dungeon",
-			"collector_number": "20",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/96.jpg"
 			}
@@ -975,7 +975,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Dungeon",
-			"collector_number": "18",
+			"collector_number": "19",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/97.jpg"
 			}
@@ -1005,7 +1005,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Dungeon",
-			"collector_number": "19",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/100.jpg"
 			}
@@ -1015,7 +1015,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Key",
-			"collector_number": "24",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/101.jpg"
 			}
@@ -1145,7 +1145,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Equipment",
-			"collector_number": "17",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/114.jpg"
 			}
@@ -2185,7 +2185,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Food",
-			"collector_number": "23",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/218.jpg"
 			}
@@ -2195,7 +2195,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Treasure",
-			"collector_number": "26",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/219.jpg"
 			}
@@ -2205,7 +2205,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Map",
-			"collector_number": "25",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/220.jpg"
 			}
@@ -2215,7 +2215,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Clue",
-			"collector_number": "22",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/221.jpg"
 			}
@@ -2288,6 +2288,36 @@
 			"collector_number": "182",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/228.jpg"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Land — Mountain",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/229.jpg"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Land — Island",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/230.jpg"
+			}
+		},
+		{
+			"name": "Iron Knuckle",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Soldier Villain",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/231.jpg"
 			}
 		}
 	]
