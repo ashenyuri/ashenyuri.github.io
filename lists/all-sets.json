@@ -4,6 +4,11 @@
             "set_code": "TEST",
             "set_name": "Test Set",
             "formats": "Custom, Standard, Modern, Commander"
+        },
+        {
+            "set_code": "ZMM",
+            "set_name": "The Legend of Zelda: Majora\u2019s Mask",
+            "formats": "Custom, Standard, Modern, Commander, Limited"
         }
     ]
 }
