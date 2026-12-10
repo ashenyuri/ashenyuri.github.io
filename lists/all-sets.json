@@ -1,0 +1,9 @@
+﻿{
+    "sets": [
+        {
+            "set_code": "TEST",
+            "set_name": "Test Set",
+            "formats": "Custom, Standard, Modern, Commander"
+        }
+    ]
+}

@@ -1,0 +1,164 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Test Creature 01",
+			"rarity": "common",
+			"mana_cost": "{0}",
+			"type": "Creature — Goblin",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/0.jpg"
+			}
+		},
+		{
+			"name": "Test Creature 02",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Zombie Soldier",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/1.jpg"
+			}
+		},
+		{
+			"name": "Test Instant 01",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/2.jpg"
+			}
+		},
+		{
+			"name": "Test Planeswalker 01",
+			"rarity": "common",
+			"mana_cost": "{G}{W}",
+			"type": "Legendary Planeswalker",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/3.jpg"
+			}
+		},
+		{
+			"name": "Saproling",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Saproling",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/4.jpg"
+			}
+		},
+		{
+			"name": "Front Face Test 01",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Enchantment",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Back Face Test 01",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Basic Land Test 01",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/TEST-files/img/12.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+[uncommon(3)]
+[common(6)]
+	8 Test Creature 01
+	8 Test Creature 02
+	8 Test Instant 01
+	8 Test Planeswalker 01
+	8 Front Face Test 01
+	8 Back Face Test 01
+[common | masterpiece(1)]
+	8 Test Creature 01
+	8 Test Creature 02
+	8 Test Instant 01
+	8 Test Planeswalker 01
+	8 Front Face Test 01
+	8 Back Face Test 01
+[foil(1)]
+	12 Test Creature 01
+	12 Test Creature 02
+	12 Test Instant 01
+	12 Test Planeswalker 01
+	12 Front Face Test 01
+	12 Back Face Test 01
+[wildcard(1)]
+	6 Test Creature 01
+	6 Test Creature 02
+	6 Test Instant 01
+	6 Test Planeswalker 01
+	6 Front Face Test 01
+	6 Back Face Test 01
