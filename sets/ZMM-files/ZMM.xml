@@ -606,7 +606,7 @@ At the beginning of each end step, if you control seven or more Merfolk and/or E
 			<related count="1">Zora Egg ZMM</related>
 		</card>
 		<card>
-			<name>Zora Egg ZMM</name>
+			<name>0/1 Zora Egg Token ZMM</name>
 			<text>This creature can&apos;t block.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/30.jpg" num="9">ZMM</set>
 			<prop>
@@ -978,7 +978,7 @@ Zombies you control with Defender have Vigilance and can attack as though they d
 			<related attach="transform">Deranged Gibdo</related>
 		</card>
 		<card>
-			<name>Gibdo ZMM</name>
+			<name>2/2 Gibdo Token ZMM</name>
 			<text>Defender</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/49.jpg" num="5">ZMM</set>
 			<prop>
@@ -1054,7 +1054,7 @@ Whenever this creature attacks, create two tapped Treasure tokens.
 			<related count="2">Treasure ZMM</related>
 		</card>
 		<card>
-			<name>Insect ZMM</name>
+			<name>1/1 Insect Token ZMM</name>
 			<text>Flying, Deathtouch</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/53.jpg" num="13">ZMM</set>
 			<prop>
@@ -1095,7 +1095,7 @@ Sacrifice a Treasure: Choose one—
 			<related count="1">Bomb ZMM</related>
 		</card>
 		<card>
-			<name>Bomb ZMM</name>
+			<name>Bomb Token ZMM</name>
 			<text>{2}, {T}, Sacrifice this token: Deal 1 damage to target creature.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/55.jpg" num="22">ZMM</set>
 			<prop>
@@ -1110,7 +1110,7 @@ Sacrifice a Treasure: Choose one—
 			<token>1</token>
 		</card>
 		<card>
-			<name>Goron ZMM</name>
+			<name>3/3 Goron Token ZMM</name>
 			<text>Trample</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/56.jpg" num="11">ZMM</set>
 			<prop>
@@ -1128,7 +1128,7 @@ Sacrifice a Treasure: Choose one—
 			<token>1</token>
 		</card>
 		<card>
-			<name>Deku Scrub ZMM</name>
+			<name>1/1 Deku Scrub Token ZMM</name>
 			<text></text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/57.jpg" num="12">ZMM</set>
 			<prop>
@@ -1454,7 +1454,7 @@ Sacrifice three Faeries: Venture. (Enter the first room or advance to the next r
 			<related count="1">Fairy ZMM</related>
 		</card>
 		<card>
-			<name>Fairy ZMM</name>
+			<name>0/1 Fairy Token ZMM</name>
 			<text>Flying, Lifelink</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/73.jpg" num="3">ZMM</set>
 			<prop>
@@ -1983,7 +1983,7 @@ You may tap an untapped land you control. If you do, draw a card.</text>
 			<related count="1">Mountain ZMM</related>
 		</card>
 		<card>
-			<name>Key ZMM</name>
+			<name>Key Token ZMM</name>
 			<text>{2}, Sacrifice this artifact: Venture.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/101.jpg" num="25">ZMM</set>
 			<prop>
@@ -2225,7 +2225,7 @@ When this creature enters, create an Iron Knuckle Axe token. Attach it to this c
 			<related count="1">Iron Knuckle Axe ZMM</related>
 		</card>
 		<card>
-			<name>Iron Knuckle Axe ZMM</name>
+			<name>Iron Knuckle Axe Token ZMM</name>
 			<text>Equipped creature gets +1/+1 and has exalted and trample. (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)
 Equip {3}</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/114.jpg" num="18">ZMM</set>
@@ -2430,7 +2430,7 @@ Fuse (You may cast one or both halves of this card from your hand.)</text>
 			<related count="1">Spider ZMM</related>
 		</card>
 		<card>
-			<name>Spider ZMM</name>
+			<name>1/1 Spider Token ZMM</name>
 			<text>Reach</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/124.jpg" num="14">ZMM</set>
 			<prop>
@@ -2564,7 +2564,7 @@ Create a 0/3 blue Turtle creature token.</text>
 			<related count="1">Turtle ZMM</related>
 		</card>
 		<card>
-			<name>Turtle ZMM</name>
+			<name>0/3 Turtle Token ZMM</name>
 			<text></text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/131.jpg" num="8">ZMM</set>
 			<prop>
@@ -3103,7 +3103,7 @@ At the beginning of your end step, this creature may fight target creature an op
 			<related count="1">Spirit ZMM</related>
 		</card>
 		<card>
-			<name>Spirit ZMM</name>
+			<name>1/1 Spirit Token ZMM</name>
 			<text></text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/161.jpg" num="10">ZMM</set>
 			<prop>
@@ -3683,7 +3683,7 @@ When this creature dies, create a 1/1 white Bird creature token with flying and 
 			<related count="1">Treasure ZMM</related>
 		</card>
 		<card>
-			<name>Bird ZMM</name>
+			<name>1/1 Bird Token ZMM</name>
 			<text>Flying</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/193.jpg" num="2">ZMM</set>
 			<prop>
@@ -4039,7 +4039,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<cipt>1</cipt>
 		</card>
 		<card>
-			<name>Copy ZMM</name>
+			<name>Copy Token ZMM</name>
 			<text></text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/214.jpg" num="1">ZMM</set>
 			<prop>
@@ -4054,7 +4054,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Giant ZMM</name>
+			<name>4/4 Giant Token ZMM</name>
 			<text>Reach</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/215.jpg" num="4">ZMM</set>
 			<prop>
@@ -4072,7 +4072,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Merfolk ZMM</name>
+			<name>1/1 Merfolk Token ZMM</name>
 			<text></text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/216.jpg" num="7">ZMM</set>
 			<prop>
@@ -4090,7 +4090,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Fish ZMM</name>
+			<name>1/1 Fish Token ZMM</name>
 			<text>Islandwalk</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/217.jpg" num="6">ZMM</set>
 			<prop>
@@ -4108,7 +4108,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Food ZMM</name>
+			<name>Food Token ZMM</name>
 			<text>{2}, {T}, Sacrifice this artifact: You gain 3 life.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/218.jpg" num="24">ZMM</set>
 			<prop>
@@ -4123,7 +4123,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Treasure ZMM</name>
+			<name>Treasure Token ZMM</name>
 			<text>{T}, Sacrifice this artifact: Add one mana of any color.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/219.jpg" num="27">ZMM</set>
 			<prop>
@@ -4138,7 +4138,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Map ZMM</name>
+			<name>Map Token ZMM</name>
 			<text>{1}, {T}, Sacrifice this artifact: Target creature you control explores. Activate only as a sorcery. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it&apos;s a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/220.jpg" num="26">ZMM</set>
 			<prop>
@@ -4153,7 +4153,7 @@ Ikana Canyon enters tapped unless you control another Plains.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Clue ZMM</name>
+			<name>Clue Token ZMM</name>
 			<text>{2}, Sacrifice this artifact: Draw a card.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/221.jpg" num="23">ZMM</set>
 			<prop>
@@ -4324,7 +4324,7 @@ Whenever you sacrifice a clue, each opponent loses 1 life.
 			<token>1</token>
 		</card>
 		<card>
-			<name>Iron Knuckle ZMM</name>
+			<name>3/3 Iron Knuckle Token ZMM</name>
 			<text>Trample</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/231.jpg" num="17">ZMM</set>
 			<prop>

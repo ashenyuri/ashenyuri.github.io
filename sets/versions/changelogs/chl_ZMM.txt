@@ -1,4 +1,54 @@
-﻿VERSION 7 CHANGELOG
+﻿VERSION 8 CHANGELOG
+====================
+
+0/1 Zora Egg Token added.
+2/2 Gibdo Token added.
+1/1 Insect Token added.
+Bomb Token added.
+3/3 Goron Token added.
+1/1 Deku Scrub Token added.
+0/1 Fairy Token added.
+Key Token added.
+Iron Knuckle Axe Token added.
+1/1 Spider Token added.
+0/3 Turtle Token added.
+1/1 Spirit Token added.
+1/1 Bird Token added.
+Copy Token added.
+4/4 Giant Token added.
+1/1 Merfolk Token added.
+1/1 Fish Token added.
+Food Token added.
+Treasure Token added.
+Map Token added.
+Clue Token added.
+3/3 Iron Knuckle Token added.
+
+Zora Egg removed.
+Gibdo removed.
+Insect removed.
+Bomb removed.
+Goron removed.
+Deku Scrub removed.
+Fairy removed.
+Key removed.
+Iron Knuckle Axe removed.
+Spider removed.
+Turtle removed.
+Spirit removed.
+Bird removed.
+Copy removed.
+Giant removed.
+Merfolk removed.
+Fish removed.
+Food removed.
+Treasure removed.
+Map removed.
+Clue removed.
+Iron Knuckle removed.
+
+
+VERSION 7 CHANGELOG
 ====================
 
 Goron Powder Keg added.

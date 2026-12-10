@@ -636,7 +636,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Zora Egg",
+            "card_name": "0/1 Zora Egg Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2013 Merfolk Egg",
@@ -654,7 +654,7 @@
             "alias": "",
             "position": "30",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 0/1 Zora Egg Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1051,7 +1051,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Gibdo",
+            "card_name": "2/2 Gibdo Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2013 Zombie Villain",
@@ -1069,7 +1069,7 @@
             "alias": "",
             "position": "49",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 2/2 Gibdo Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1143,7 +1143,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Insect",
+            "card_name": "1/1 Insect Token",
             "color": "G",
             "rarity": "special",
             "type": "Token Creature \u2013 Insect",
@@ -1161,7 +1161,7 @@
             "alias": "",
             "position": "53",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Insect Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1189,7 +1189,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Bomb",
+            "card_name": "Bomb Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2013 Bomb",
@@ -1207,12 +1207,12 @@
             "alias": "",
             "position": "55",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Bomb Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Goron",
+            "card_name": "3/3 Goron Token",
             "color": "R",
             "rarity": "special",
             "type": "Token Creature \u2013 Golem",
@@ -1230,12 +1230,12 @@
             "alias": "",
             "position": "56",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 3/3 Goron Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Deku Scrub",
+            "card_name": "1/1 Deku Scrub Token",
             "color": "G",
             "rarity": "special",
             "type": "Token Creature \u2013 Plant",
@@ -1253,7 +1253,7 @@
             "alias": "",
             "position": "57",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Deku Scrub Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -1559,7 +1559,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Fairy",
+            "card_name": "0/1 Fairy Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2013 Faerie",
@@ -1577,7 +1577,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 0/1 Fairy Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2192,7 +2192,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Key",
+            "card_name": "Key Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2013 Key",
@@ -2210,7 +2210,7 @@
             "alias": "",
             "position": "101",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Key Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2491,7 +2491,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Iron Knuckle Axe",
+            "card_name": "Iron Knuckle Axe Token",
             "color": "WB",
             "rarity": "special",
             "type": "Token Artifact \u2013 Equipment",
@@ -2509,7 +2509,7 @@
             "alias": "",
             "position": "114",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Iron Knuckle Axe Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2734,7 +2734,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Spider",
+            "card_name": "1/1 Spider Token",
             "color": "G",
             "rarity": "special",
             "type": "Token Creature \u2013 Spider",
@@ -2752,7 +2752,7 @@
             "alias": "",
             "position": "124",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Spider Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -2907,7 +2907,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Turtle",
+            "card_name": "0/3 Turtle Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2013 Turtle",
@@ -2925,7 +2925,7 @@
             "alias": "",
             "position": "131",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 0/3 Turtle Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -3621,7 +3621,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Spirit",
+            "card_name": "1/1 Spirit Token",
             "color": "B",
             "rarity": "special",
             "type": "Token Creature \u2013 Spirit",
@@ -3639,7 +3639,7 @@
             "alias": "",
             "position": "161",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Spirit Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4346,7 +4346,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Bird",
+            "card_name": "1/1 Bird Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2013 Bird",
@@ -4364,7 +4364,7 @@
             "alias": "",
             "position": "193",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Bird Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -4829,7 +4829,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Copy",
+            "card_name": "Copy Token",
             "color": "",
             "rarity": "special",
             "type": "Token",
@@ -4847,12 +4847,12 @@
             "alias": "",
             "position": "214",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Copy Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Giant",
+            "card_name": "4/4 Giant Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2013 Giant",
@@ -4870,12 +4870,12 @@
             "alias": "",
             "position": "215",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 4/4 Giant Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Merfolk",
+            "card_name": "1/1 Merfolk Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2013 Merfolk",
@@ -4893,12 +4893,12 @@
             "alias": "",
             "position": "216",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Merfolk Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Fish",
+            "card_name": "1/1 Fish Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2013 Fish",
@@ -4916,12 +4916,12 @@
             "alias": "",
             "position": "217",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 1/1 Fish Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Food",
+            "card_name": "Food Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2013 Food",
@@ -4939,12 +4939,12 @@
             "alias": "",
             "position": "218",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Food Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Treasure",
+            "card_name": "Treasure Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2013 Treasure",
@@ -4962,12 +4962,12 @@
             "alias": "",
             "position": "219",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Treasure Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Map",
+            "card_name": "Map Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2013 Map",
@@ -4985,12 +4985,12 @@
             "alias": "",
             "position": "220",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Map Token",
             "image_type": "jpg",
             "v_mana": ""
         },
         {
-            "card_name": "Clue",
+            "card_name": "Clue Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2013 Clue",
@@ -5008,7 +5008,7 @@
             "alias": "",
             "position": "221",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname Clue Token",
             "image_type": "jpg",
             "v_mana": ""
         },
@@ -5209,7 +5209,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "Iron Knuckle",
+            "card_name": "3/3 Iron Knuckle Token",
             "color": "WB",
             "rarity": "special",
             "type": "Token Creature \u2013 Soldier Villain",
@@ -5227,7 +5227,7 @@
             "alias": "",
             "position": "231",
             "rotated": false,
-            "notes": "",
+            "notes": "!exportname 3/3 Iron Knuckle Token",
             "image_type": "jpg",
             "v_mana": ""
         }

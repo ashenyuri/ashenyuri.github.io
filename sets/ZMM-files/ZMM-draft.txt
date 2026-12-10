@@ -286,7 +286,7 @@
 			}
 		},
 		{
-			"name": "Zora Egg",
+			"name": "0/1 Zora Egg Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Merfolk Egg",
@@ -470,7 +470,7 @@
 			}
 		},
 		{
-			"name": "Gibdo",
+			"name": "2/2 Gibdo Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Zombie Villain",
@@ -510,7 +510,7 @@
 			}
 		},
 		{
-			"name": "Insect",
+			"name": "1/1 Insect Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Insect",
@@ -530,7 +530,7 @@
 			}
 		},
 		{
-			"name": "Bomb",
+			"name": "Bomb Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Bomb",
@@ -540,7 +540,7 @@
 			}
 		},
 		{
-			"name": "Goron",
+			"name": "3/3 Goron Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Golem",
@@ -550,7 +550,7 @@
 			}
 		},
 		{
-			"name": "Deku Scrub",
+			"name": "1/1 Deku Scrub Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Plant",
@@ -698,7 +698,7 @@
 			}
 		},
 		{
-			"name": "Fairy",
+			"name": "0/1 Fairy Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Faerie",
@@ -975,7 +975,7 @@
 			}
 		},
 		{
-			"name": "Key",
+			"name": "Key Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Key",
@@ -1105,7 +1105,7 @@
 			}
 		},
 		{
-			"name": "Iron Knuckle Axe",
+			"name": "Iron Knuckle Axe Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Equipment",
@@ -1202,7 +1202,7 @@
 			}
 		},
 		{
-			"name": "Spider",
+			"name": "1/1 Spider Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Spider",
@@ -1272,7 +1272,7 @@
 			}
 		},
 		{
-			"name": "Turtle",
+			"name": "0/3 Turtle Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Turtle",
@@ -1572,7 +1572,7 @@
 			}
 		},
 		{
-			"name": "Spirit",
+			"name": "1/1 Spirit Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Spirit",
@@ -1889,7 +1889,7 @@
 			}
 		},
 		{
-			"name": "Bird",
+			"name": "1/1 Bird Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Bird",
@@ -2099,7 +2099,7 @@
 			}
 		},
 		{
-			"name": "Copy",
+			"name": "Copy Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token",
@@ -2109,7 +2109,7 @@
 			}
 		},
 		{
-			"name": "Giant",
+			"name": "4/4 Giant Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Giant",
@@ -2119,7 +2119,7 @@
 			}
 		},
 		{
-			"name": "Merfolk",
+			"name": "1/1 Merfolk Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Merfolk",
@@ -2129,7 +2129,7 @@
 			}
 		},
 		{
-			"name": "Fish",
+			"name": "1/1 Fish Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Fish",
@@ -2139,7 +2139,7 @@
 			}
 		},
 		{
-			"name": "Food",
+			"name": "Food Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Food",
@@ -2149,7 +2149,7 @@
 			}
 		},
 		{
-			"name": "Treasure",
+			"name": "Treasure Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Treasure",
@@ -2159,7 +2159,7 @@
 			}
 		},
 		{
-			"name": "Map",
+			"name": "Map Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Map",
@@ -2169,7 +2169,7 @@
 			}
 		},
 		{
-			"name": "Clue",
+			"name": "Clue Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Clue",
@@ -2266,7 +2266,7 @@
 			}
 		},
 		{
-			"name": "Iron Knuckle",
+			"name": "3/3 Iron Knuckle Token",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Soldier Villain",

@@ -593,7 +593,7 @@
             "notes": "!tokens Zora Egg ZMM<1>"
         },
         {
-            "card_name": "Zora Egg",
+            "card_name": "0/1 Zora Egg Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2014 Merfolk Egg",
@@ -611,7 +611,7 @@
             "alias": "",
             "position": "30",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 0/1 Zora Egg Token"
         },
         {
             "card_name": "Great Fairy of Wisdom",
@@ -974,7 +974,7 @@
             "notes": "!tokens Gibdo ZMM<1>\n!tokens Gibdo ZMM<1>"
         },
         {
-            "card_name": "Gibdo",
+            "card_name": "2/2 Gibdo Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2014 Zombie Villain",
@@ -992,7 +992,7 @@
             "alias": "",
             "position": "49",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 2/2 Gibdo Token"
         },
         {
             "card_name": "Lens of Truth",
@@ -1058,7 +1058,7 @@
             "notes": "!tokens Treasure ZMM<2>"
         },
         {
-            "card_name": "Insect",
+            "card_name": "1/1 Insect Token",
             "color": "G",
             "rarity": "special",
             "type": "Token Creature \u2014 Insect",
@@ -1076,7 +1076,7 @@
             "alias": "",
             "position": "53",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Insect Token"
         },
         {
             "card_name": "Honey and Darling, Couple",
@@ -1100,7 +1100,7 @@
             "notes": "!tokens Treasure ZMM<1>;Bomb ZMM<1>"
         },
         {
-            "card_name": "Bomb",
+            "card_name": "Bomb Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2014 Bomb",
@@ -1118,10 +1118,10 @@
             "alias": "",
             "position": "55",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Bomb Token"
         },
         {
-            "card_name": "Goron",
+            "card_name": "3/3 Goron Token",
             "color": "R",
             "rarity": "special",
             "type": "Token Creature \u2014 Golem",
@@ -1139,10 +1139,10 @@
             "alias": "",
             "position": "56",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 3/3 Goron Token"
         },
         {
-            "card_name": "Deku Scrub",
+            "card_name": "1/1 Deku Scrub Token",
             "color": "G",
             "rarity": "special",
             "type": "Token Creature \u2014 Plant",
@@ -1160,7 +1160,7 @@
             "alias": "",
             "position": "57",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Deku Scrub Token"
         },
         {
             "card_name": "Twinmold, Masked Insect",
@@ -1442,7 +1442,7 @@
             "notes": "!tokens Fairy ZMM<1>"
         },
         {
-            "card_name": "Fairy",
+            "card_name": "0/1 Fairy Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2014 Faerie",
@@ -1460,7 +1460,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 0/1 Fairy Token"
         },
         {
             "card_name": "Razor Sword",
@@ -2021,7 +2021,7 @@
             "notes": "!token\n!tokens Gibdo ZMM<1>;Key ZMM<1>;Key ZMM<2>;Bomb ZMM<1>;Mountain ZMM<1>"
         },
         {
-            "card_name": "Key",
+            "card_name": "Key Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2014 Key",
@@ -2039,7 +2039,7 @@
             "alias": "",
             "position": "101",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Key Token"
         },
         {
             "card_name": "Fire Keese",
@@ -2294,7 +2294,7 @@
             "notes": "!tokens Iron Knuckle Axe ZMM<1>"
         },
         {
-            "card_name": "Iron Knuckle Axe",
+            "card_name": "Iron Knuckle Axe Token",
             "color": "WB",
             "rarity": "special",
             "type": "Token Artifact \u2014 Equipment",
@@ -2312,7 +2312,7 @@
             "alias": "",
             "position": "114",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Iron Knuckle Axe Token"
         },
         {
             "card_name": "Sakon, Immoral Thief",
@@ -2519,7 +2519,7 @@
             "notes": "!tokens Spider ZMM<1>"
         },
         {
-            "card_name": "Spider",
+            "card_name": "1/1 Spider Token",
             "color": "G",
             "rarity": "special",
             "type": "Token Creature \u2014 Spider",
@@ -2537,7 +2537,7 @@
             "alias": "",
             "position": "124",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Spider Token"
         },
         {
             "card_name": "Armos",
@@ -2678,7 +2678,7 @@
             "notes": "!tokens Turtle ZMM<1>"
         },
         {
-            "card_name": "Turtle",
+            "card_name": "0/3 Turtle Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2014 Turtle",
@@ -2696,7 +2696,7 @@
             "alias": "",
             "position": "131",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 0/3 Turtle Token"
         },
         {
             "card_name": "Fish in a Bottle",
@@ -3332,7 +3332,7 @@
             "notes": "!tokens Spirit ZMM<1>"
         },
         {
-            "card_name": "Spirit",
+            "card_name": "1/1 Spirit Token",
             "color": "B",
             "rarity": "special",
             "type": "Token Creature \u2014 Spirit",
@@ -3350,7 +3350,7 @@
             "alias": "",
             "position": "161",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Spirit Token"
         },
         {
             "card_name": "Big Poe Soul in a Bottle",
@@ -3995,7 +3995,7 @@
             "notes": "!tokens Bird ZMM<1>;Treasure ZMM<1>"
         },
         {
-            "card_name": "Bird",
+            "card_name": "1/1 Bird Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2014 Bird",
@@ -4013,7 +4013,7 @@
             "alias": "",
             "position": "193",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Bird Token"
         },
         {
             "card_name": "Bremen Mask",
@@ -4436,7 +4436,7 @@
             "notes": "!landslot\n!tapped"
         },
         {
-            "card_name": "Copy",
+            "card_name": "Copy Token",
             "color": "",
             "rarity": "special",
             "type": "Token",
@@ -4454,10 +4454,10 @@
             "alias": "",
             "position": "214",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Copy Token"
         },
         {
-            "card_name": "Giant",
+            "card_name": "4/4 Giant Token",
             "color": "W",
             "rarity": "special",
             "type": "Token Creature \u2014 Giant",
@@ -4475,10 +4475,10 @@
             "alias": "",
             "position": "215",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 4/4 Giant Token"
         },
         {
-            "card_name": "Merfolk",
+            "card_name": "1/1 Merfolk Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2014 Merfolk",
@@ -4496,10 +4496,10 @@
             "alias": "",
             "position": "216",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Merfolk Token"
         },
         {
-            "card_name": "Fish",
+            "card_name": "1/1 Fish Token",
             "color": "U",
             "rarity": "special",
             "type": "Token Creature \u2014 Fish",
@@ -4517,10 +4517,10 @@
             "alias": "",
             "position": "217",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 1/1 Fish Token"
         },
         {
-            "card_name": "Food",
+            "card_name": "Food Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2014 Food",
@@ -4538,10 +4538,10 @@
             "alias": "",
             "position": "218",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Food Token"
         },
         {
-            "card_name": "Treasure",
+            "card_name": "Treasure Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2014 Treasure",
@@ -4559,10 +4559,10 @@
             "alias": "",
             "position": "219",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Treasure Token"
         },
         {
-            "card_name": "Map",
+            "card_name": "Map Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2014 Map",
@@ -4580,10 +4580,10 @@
             "alias": "",
             "position": "220",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Map Token"
         },
         {
-            "card_name": "Clue",
+            "card_name": "Clue Token",
             "color": "",
             "rarity": "special",
             "type": "Token Artifact \u2014 Clue",
@@ -4601,7 +4601,7 @@
             "alias": "",
             "position": "221",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname Clue Token"
         },
         {
             "card_name": "Tatl, New Friend",
@@ -4784,7 +4784,7 @@
             "notes": ""
         },
         {
-            "card_name": "Iron Knuckle",
+            "card_name": "3/3 Iron Knuckle Token",
             "color": "WB",
             "rarity": "special",
             "type": "Token Creature \u2014 Soldier Villain",
@@ -4802,8 +4802,8 @@
             "alias": "",
             "position": "231",
             "rotated": false,
-            "notes": ""
+            "notes": "!exportname 3/3 Iron Knuckle Token"
         }
     ],
-    "version": 7
+    "version": 8
 }
