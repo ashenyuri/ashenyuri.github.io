@@ -47,7 +47,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": "!tokens Giant ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "New Wave Bossa Nova",
@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": "!tokens Merfolk ZMM<2>"
+            "notes": ""
         },
         {
             "card_name": "Igos Du Ikana",
@@ -110,7 +110,7 @@
             "alias": "",
             "position": "4",
             "rotated": false,
-            "notes": "!tokens Copy ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Goron's Lullaby",
@@ -131,7 +131,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": "!tokens Goron ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Sonata of Awakening",
@@ -152,7 +152,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": "!tokens Deku Scrub ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Effigy of Emptiness",
@@ -236,7 +236,7 @@
             "alias": "",
             "position": "10",
             "rotated": false,
-            "notes": "!tokens Map ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Fire Arrow",
@@ -320,7 +320,7 @@
             "alias": "",
             "position": "14",
             "rotated": false,
-            "notes": "!tokens Copy ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "The Bomber's Notebook",
@@ -341,7 +341,7 @@
             "alias": "",
             "position": "15",
             "rotated": false,
-            "notes": "!tokens Clue ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Majora's Mask",
@@ -374,7 +374,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Majora's Wrath\n!related Majora's Mask"
+            "notes": "\n"
         },
         {
             "card_name": "Mikau, Indigo-Go Legend",
@@ -407,7 +407,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Zora Mask\n!related Mikau, Indigo-Go Legend"
+            "notes": "\n"
         },
         {
             "card_name": "Darmani, Goron Hero",
@@ -440,7 +440,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Goron Mask\n!related Darmani, Goron Hero"
+            "notes": "\n"
         },
         {
             "card_name": "The Lonely Deku Scrub",
@@ -473,7 +473,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Deku Mask\n!related The Lonely Deku Scrub"
+            "notes": "\n"
         },
         {
             "card_name": "The Fierce Deity",
@@ -506,7 +506,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Fierce Deity Mask\n!related The Fierce Deity"
+            "notes": "\n"
         },
         {
             "card_name": "Epona, Stolen Steed",
@@ -590,7 +590,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": "!tokens Zora Egg ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Zora Egg",
@@ -737,7 +737,7 @@
             "alias": "",
             "position": "36",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Gibdo Mask",
@@ -812,7 +812,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<2>\n!related Gabora, Lunatic Smith\n!related Zubora, Bored Shopkeep"
+            "notes": "\n"
         },
         {
             "card_name": "Link, Mistaken Identity",
@@ -854,7 +854,7 @@
             "alias": "",
             "position": "42",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Great Fairy of Courage",
@@ -896,7 +896,7 @@
             "alias": "",
             "position": "44",
             "rotated": false,
-            "notes": "!tokens Map ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Deku King, Fearsome Ruler",
@@ -917,7 +917,7 @@
             "alias": "",
             "position": "45",
             "rotated": false,
-            "notes": "!tokens Food ZMM<1>;Deku Scrub ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Mask of Scents",
@@ -971,7 +971,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tokens Gibdo ZMM<1>\n!related Pamela's Father\n!token Gibdo ZMM<1>\n!related Deranged Gibdo"
+            "notes": "\n"
         },
         {
             "card_name": "Gibdo",
@@ -1034,7 +1034,7 @@
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Gerudo Patrol Boat",
@@ -1055,7 +1055,7 @@
             "alias": "",
             "position": "52",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<2>"
+            "notes": ""
         },
         {
             "card_name": "Insect",
@@ -1097,7 +1097,7 @@
             "alias": "",
             "position": "54",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>;Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Bomb",
@@ -1193,7 +1193,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Twinmold's Remains\n!related Twinmold, Masked Insect"
+            "notes": "\n"
         },
         {
             "card_name": "Goht, Frozen Menace",
@@ -1226,7 +1226,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Goht, Frozen Menace\n!tapped\n!related Goht, Frozen Menace"
+            "notes": "!tapped\n"
         },
         {
             "card_name": "Big Bomb Bag",
@@ -1247,7 +1247,7 @@
             "alias": "",
             "position": "62",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>;Goron ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Odolwa, Jungle Warrior",
@@ -1280,7 +1280,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tokens Insect ZMM<1>;Key ZMM<1>\n!related Odolwa's Remains\n!related Odolwa, Jungle Warrior"
+            "notes": "\n"
         },
         {
             "card_name": "Stone Mask",
@@ -1334,7 +1334,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tokens Fish ZMM<1>\n!related Gyorg's Remains\n!tokens Fish ZMM<1>\n!related Gyorg, Gargantuan Fish"
+            "notes": "\n"
         },
         {
             "card_name": "Don Gero's Mask",
@@ -1418,7 +1418,7 @@
             "alias": "",
             "position": "71",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Stray Fairy",
@@ -1439,7 +1439,7 @@
             "alias": "",
             "position": "72",
             "rotated": false,
-            "notes": "!tokens Fairy ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Fairy",
@@ -1493,7 +1493,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Gilded Sword\n!tokens Treasure ZMM<1>\n!related Razor Sword"
+            "notes": "\n"
         },
         {
             "card_name": "Tingle, False Fairy Child",
@@ -1514,7 +1514,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Jim, Bomber Captain",
@@ -1556,7 +1556,7 @@
             "alias": "",
             "position": "78",
             "rotated": false,
-            "notes": "!tokens Key ZMM<1>;Clue ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Anju, Seeking",
@@ -1640,7 +1640,7 @@
             "alias": "",
             "position": "82",
             "rotated": false,
-            "notes": "!tokens Clue ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Seahorse",
@@ -1661,7 +1661,7 @@
             "alias": "",
             "position": "83",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Big Octo",
@@ -1745,7 +1745,7 @@
             "alias": "",
             "position": "87",
             "rotated": false,
-            "notes": "!tokens Clue ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Blue Rupee",
@@ -1787,7 +1787,7 @@
             "alias": "",
             "position": "89",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Garo",
@@ -1808,7 +1808,7 @@
             "alias": "",
             "position": "90",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Ikana Stalchild",
@@ -1850,7 +1850,7 @@
             "alias": "",
             "position": "92",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<2>"
+            "notes": ""
         },
         {
             "card_name": "All-Night Mask",
@@ -1892,7 +1892,7 @@
             "alias": "",
             "position": "94",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Snowhead Biggoron",
@@ -1934,7 +1934,7 @@
             "alias": "",
             "position": "96",
             "rotated": false,
-            "notes": "!tokens Deku Scrub ZMM<1>;Key ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Snowhead Temple",
@@ -1955,7 +1955,7 @@
             "alias": "",
             "position": "97",
             "rotated": false,
-            "notes": "!tokens Key ZMM<1>;Clue ZMM<1>;Treasure ZMM<2>"
+            "notes": ""
         },
         {
             "card_name": "Great Bay Temple",
@@ -1976,7 +1976,7 @@
             "alias": "",
             "position": "98",
             "rotated": false,
-            "notes": "!tokens Map ZMM<1>;Key ZMM<1>;Island ZMM<1>;Island ZMM<2>"
+            "notes": ""
         },
         {
             "card_name": "Inside the Moon",
@@ -1997,7 +1997,7 @@
             "alias": "",
             "position": "99",
             "rotated": false,
-            "notes": "!tokens Iron Knuckle ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Stone Tower Temple",
@@ -2018,7 +2018,7 @@
             "alias": "",
             "position": "100",
             "rotated": false,
-            "notes": "!tokens Gibdo ZMM<1>;Key ZMM<1>;Key ZMM<2>;Mountain ZMM<1>;Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Key",
@@ -2102,7 +2102,7 @@
             "alias": "",
             "position": "104",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Powder Keg",
@@ -2165,7 +2165,7 @@
             "alias": "",
             "position": "107",
             "rotated": false,
-            "notes": "!tokens Clue ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Swamp Bean Seller",
@@ -2186,7 +2186,7 @@
             "alias": "",
             "position": "108",
             "rotated": false,
-            "notes": "!tokens Deku Scrub ZMM<1>;Food ZMM<1>;Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Swamp Monkey",
@@ -2270,7 +2270,7 @@
             "alias": "",
             "position": "112",
             "rotated": false,
-            "notes": "!tokens Key ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Iron Knuckle",
@@ -2291,7 +2291,7 @@
             "alias": "",
             "position": "113",
             "rotated": false,
-            "notes": "!tokens Iron Knuckle Axe ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Iron Knuckle Axe",
@@ -2333,7 +2333,7 @@
             "alias": "",
             "position": "115",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Troupe Leader's Mask",
@@ -2375,7 +2375,7 @@
             "alias": "",
             "position": "117",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Termina Beamos",
@@ -2396,7 +2396,7 @@
             "alias": "",
             "position": "118",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Blue Potion",
@@ -2483,7 +2483,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Deku Stick\n!related Deku Baba"
+            "notes": "\n"
         },
         {
             "card_name": "Bug in a Bottle",
@@ -2516,7 +2516,7 @@
             "alias2": "",
             "rules_text3": "Fuse [i](You may cast one or both halves of this card from your hand.)[/i]",
             "rotated": true,
-            "notes": "!tokens Spider ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Spider",
@@ -2579,7 +2579,7 @@
             "alias": "",
             "position": "126",
             "rotated": false,
-            "notes": "!tokens Copy ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Dinolfos",
@@ -2600,7 +2600,7 @@
             "alias": "",
             "position": "127",
             "rotated": false,
-            "notes": "!tokens Key ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Hookshot",
@@ -2642,7 +2642,7 @@
             "alias": "",
             "position": "129",
             "rotated": false,
-            "notes": "!tokens Zora Egg ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Gekko",
@@ -2675,7 +2675,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tokens Turtle ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Turtle",
@@ -2729,7 +2729,7 @@
             "alias2": "",
             "rules_text3": "Fuse [i](You may cast one or both halves of this card from your hand.)[/i]",
             "rotated": true,
-            "notes": "!tokens Zora Egg ZMM<1>;Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Flying Pot",
@@ -2846,7 +2846,7 @@
             "alias": "",
             "position": "137",
             "rotated": false,
-            "notes": "!tokens Key ZMM<1>;Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Romani Cow",
@@ -2867,7 +2867,7 @@
             "alias": "",
             "position": "138",
             "rotated": false,
-            "notes": "!tokens Food ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Clock Town Soldier",
@@ -2930,7 +2930,7 @@
             "alias": "",
             "position": "141",
             "rotated": false,
-            "notes": "!tokens Copy ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Swamp Shooting Gallery Man",
@@ -2951,7 +2951,7 @@
             "alias": "",
             "position": "142",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Shiro, Invisible Soldier",
@@ -3161,7 +3161,7 @@
             "alias": "",
             "position": "152",
             "rotated": false,
-            "notes": "!tokens Zora Egg ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Spring Water",
@@ -3203,7 +3203,7 @@
             "alias": "",
             "position": "154",
             "rotated": false,
-            "notes": "!tokens Clue ZMM<1>;Map ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Bad Bat",
@@ -3287,7 +3287,7 @@
             "alias": "",
             "position": "158",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Wallmaster",
@@ -3329,7 +3329,7 @@
             "alias": "",
             "position": "160",
             "rotated": false,
-            "notes": "!tokens Spirit ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Spirit",
@@ -3371,7 +3371,7 @@
             "alias": "",
             "position": "162",
             "rotated": false,
-            "notes": "!tokens Spirit ZMM<2>"
+            "notes": ""
         },
         {
             "card_name": "Spiketrap",
@@ -3560,7 +3560,7 @@
             "alias": "",
             "position": "171",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Red Rupee",
@@ -3656,7 +3656,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!related Koume\n!related Kotake"
+            "notes": "\n"
         },
         {
             "card_name": "Termina Business Scrub",
@@ -3782,7 +3782,7 @@
             "alias": "",
             "position": "182",
             "rotated": false,
-            "notes": "!tokens Spirit ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Invisible Path",
@@ -3992,7 +3992,7 @@
             "alias": "",
             "position": "192",
             "rotated": false,
-            "notes": "!tokens Bird ZMM<1>;Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Bird",
@@ -4118,7 +4118,7 @@
             "alias": "",
             "position": "198",
             "rotated": false,
-            "notes": "!tokens Deku Scrub ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Keaton",
@@ -4244,7 +4244,7 @@
             "alias": "",
             "position": "204",
             "rotated": false,
-            "notes": "!tokens Bomb ZMM<1>;Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Moon Child",
@@ -4286,7 +4286,7 @@
             "alias": "",
             "position": "206",
             "rotated": false,
-            "notes": "!tokens Treasure ZMM<1>"
+            "notes": ""
         },
         {
             "card_name": "Mask of Truth",
@@ -4634,7 +4634,7 @@
             "alias2": "",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!tokens Clue ZMM<1>\n!related Tael, Lost Brother\n!tokens Clue ZMM<1>\n!related Tatl, New Friend"
+            "notes": "\n"
         },
         {
             "card_name": "Plains",

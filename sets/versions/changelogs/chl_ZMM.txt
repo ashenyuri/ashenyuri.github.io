@@ -1,4 +1,164 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+
+
+Oath to Order
+
+New Wave Bossa Nova
+
+Elegy of Emptiness
+
+Goron's Lullaby
+
+Sonata of Awakening
+
+Venture into the Moon
+
+The Happy Mask Salesman
+
+The Bomber's Notebook
+
+Majora's Mask
+
+Mikau, Indigo-Go Legend
+
+Darmani, Goron Hero
+
+The Lonely Deku Scrub
+
+The Fierce Deity
+
+Lulu, Siren Singer
+
+Dampé, Fearful Gravetender
+
+Zubora, Bored Shopkeep
+
+Postman's Hat
+
+Link, Seeking a Friend
+
+Deku King, Fearsome Ruler
+
+Deranged Gibdo
+
+Gerudo Pirate
+
+Gerudo Patrol Boat
+
+Honey and Darling, Couple
+
+Twinmold, Masked Insect
+
+Goht, Frozen Menace
+
+Big Bomb Bag
+
+Odolwa, Jungle Warrior
+
+Gyorg, Gargantuan Fish
+
+Banker
+
+Stray Fairy
+
+Razor Sword
+
+Tingle, False Fairy Child
+
+Kaepora Gaebora, Guide
+
+Kafei, Warped Groom
+
+Seahorse
+
+Kafei's Mask
+
+Garo Master
+
+Garo
+
+Bomb Bag
+
+Garo's Mask
+
+Woodfall Temple
+
+Snowhead Temple
+
+Great Bay Temple
+
+Inside the Moon
+
+Stone Tower Temple
+
+Powder Keg Salesman
+
+Deku Butler
+
+Swamp Bean Seller
+
+Large Quiver
+
+Iron Knuckle
+
+Sakon, Immoral Thief
+
+Wizzrobe
+
+Termina Beamos
+
+Deku Baba
+
+Bug in a Bottle
+
+White Boe
+
+Dinolfos
+
+Wart
+
+Gekko
+
+Fish in a Bottle
+
+Small Chest
+
+Romani Cow
+
+Angry Cucco
+
+Swamp Shooting Gallery Man
+
+Zora Egg in a Bottle
+
+Song of Time, Revised
+
+Real Bombchu
+
+Poe Soul in a Bottle
+
+Big Poe Soul in a Bottle
+
+Goron Race
+
+Kotake
+
+Termina Poe Collector
+
+Guay
+
+Deku Princess in a Bottle
+
+Yellow Chuchu
+
+Wallet
+
+Tatl, New Friend
+
+
+VERSION 4 CHANGELOG
 ====================
 
 
