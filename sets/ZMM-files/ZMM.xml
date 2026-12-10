@@ -331,6 +331,7 @@ Majora&apos;s Mask can be your commander.
 				<maintype>Artifact</maintype>
 				<manacost>3</manacost>
 				<cmc>3</cmc>
+				<colors>WUBRG</colors>
 				<coloridentity>WUBRG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
@@ -791,13 +792,15 @@ Other creatures you control get +1/+1.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Zubora, Bored Shopkeep ZMM</name>
+			<name>Zubora, Bored Shopkeep</name>
 			<text>{T}, Sacrifice a nontoken, nonland permanent: Create two Treasure tokens.
 Sacrifice four Treasures: Search your library for an Equipment card, put it onto the battlefield under your control, then shuffle.
-Sacrifice two Treasures: Transform Zubora.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/39.jpg" num="95">ZMM</set>
+Sacrifice two Treasures: Transform Zubora.
+---
+(Back): Gabora, Lunatic Smith</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/39_front.jpg" num="95a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Human</type>
 				<maintype>Creature</maintype>
@@ -808,7 +811,33 @@ Sacrifice two Treasures: Transform Zubora.</text>
 				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<token>1</token>
+			<related count="2">Treasure ZMM</related>
+			<related attach="transform">Gabora, Lunatic Smith</related>
+			<reverse-related>Gabora, Lunatic Smith</reverse-related>
+			<reverse-related>Zubora, Bored Shopkeep</reverse-related>
+		</card>
+		<card>
+			<name>Gabora, Lunatic Smith</name>
+			<text>Trample
+Equip abilities you activate cost {2} less to activate. This effect can&apos;t reduce the mana in that cost to less than one.
+At the beginning of your upkeep, you may unattach an Equipment from Gabora. If you do, transform Gabora.
+---
+(Front): Zubora, Bored Shopkeep</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/39_back.jpg" num="95b">ZMM</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="2">Treasure ZMM</related>
+			<related attach="transform">Zubora, Bored Shopkeep</related>
 			<reverse-related>Gabora, Lunatic Smith</reverse-related>
 			<reverse-related>Zubora, Bored Shopkeep</reverse-related>
 		</card>
@@ -927,12 +956,14 @@ Equip {2}</text>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Deranged Gibdo ZMM</name>
+			<name>Deranged Gibdo</name>
 			<text>Deranged Gibdo enters with three slumber counters on it.
-Whenever you cast an Instant, Sorcery, or Song spell, create a Gibdo token and remove a counter from Deranged Gibdo. When the last slumber counter is removed this way, transform it.</text>
-			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/47.jpg" num="120">ZMM</set>
+Whenever you cast an Instant, Sorcery, or Song spell, create a Gibdo token and remove a counter from Deranged Gibdo. When the last slumber counter is removed this way, transform it.
+---
+(Back): Pamela&apos;s Father</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/47_front.jpg" num="120a">ZMM</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Legendary Creature — Human Zombie</type>
 				<maintype>Creature</maintype>
@@ -943,7 +974,32 @@ Whenever you cast an Instant, Sorcery, or Song spell, create a Gibdo token and r
 				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<token>1</token>
+			<related count="1">Gibdo ZMM</related>
+			<related attach="transform">Pamela&apos;s Father</related>
+			<reverse-related>Pamela&apos;s Father</reverse-related>
+			<reverse-related>Deranged Gibdo</reverse-related>
+		</card>
+		<card>
+			<name>Pamela&apos;s Father</name>
+			<text>At the beginning of each upkeep, create a Gibdo token.
+Zombies you control with Defender have Vigilance and can attack as though they didn&apos;t have Defender.
+---
+(Front): Deranged Gibdo</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/47_back.jpg" num="120b">ZMM</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Gibdo ZMM</related>
+			<related attach="transform">Deranged Gibdo</related>
 			<reverse-related>Pamela&apos;s Father</reverse-related>
 			<reverse-related>Deranged Gibdo</reverse-related>
 		</card>
@@ -3929,7 +3985,7 @@ Equip {2}</text>
 			<name>Great Bay</name>
 			<text>Great Bay enters tapped unless you control another Island.
 {T}: Add {U}
-{2}{GU}{GU}: This land becomes a 4/4 blue Turtle creature with islandwalk until end of turn. It&apos;s still a land.</text>
+{2}{U}{U}: This land becomes a 4/4 blue Turtle creature with islandwalk until end of turn. It&apos;s still a land.</text>
 			<set rarity="special" picurl="https://ashenyuri.github.io/sets/ZMM-files/img/208.jpg" num="183">ZMM</set>
 			<prop>
 				<layout>normal</layout>
@@ -3938,7 +3994,7 @@ Equip {2}</text>
 				<maintype>Land</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
-				<coloridentity>UG</coloridentity>
+				<coloridentity>U</coloridentity>
 			</prop>
 			<tablerow>0</tablerow>
 			<cipt>1</cipt>

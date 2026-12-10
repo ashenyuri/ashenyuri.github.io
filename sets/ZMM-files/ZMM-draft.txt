@@ -381,8 +381,15 @@
 			"mana_cost": "{R}",
 			"type": "Legendary Creature — Human",
 			"collector_number": "95",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/39_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/39.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/39_front.jpg"
 			}
 		},
 		{
@@ -451,8 +458,15 @@
 			"mana_cost": "{W}{B}",
 			"type": "Legendary Creature — Human Zombie",
 			"collector_number": "120",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/ZMM-files/img/47_back.jpg"
+				}
+			},
 			"image_uris": {
-				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/47.jpg"
+				"en": "https://ashenyuri.github.io/sets/ZMM-files/img/47_front.jpg"
 			}
 		},
 		{
@@ -2297,12 +2311,14 @@
 	2 Dampé, Fearful Gravetender
 	2 Gibdo Mask
 	2 Great Fairy of Power
+	2 Zubora, Bored Shopkeep
 	2 Link, Mistaken Identity
 	2 Postman's Hat
 	2 Great Fairy of Courage
 	2 Link, Seeking a Friend
 	2 Deku King, Fearsome Ruler
 	2 Mask of Scents
+	2 Deranged Gibdo
 	2 Lens of Truth
 	2 Gerudo Pirate
 	2 Gerudo Patrol Boat
@@ -2543,12 +2559,14 @@
 	2 Dampé, Fearful Gravetender
 	2 Gibdo Mask
 	2 Great Fairy of Power
+	2 Zubora, Bored Shopkeep
 	2 Link, Mistaken Identity
 	2 Postman's Hat
 	2 Great Fairy of Courage
 	2 Link, Seeking a Friend
 	2 Deku King, Fearsome Ruler
 	2 Mask of Scents
+	2 Deranged Gibdo
 	2 Lens of Truth
 	2 Gerudo Pirate
 	2 Gerudo Patrol Boat
@@ -2719,12 +2737,14 @@
 	7 Dampé, Fearful Gravetender
 	7 Gibdo Mask
 	7 Great Fairy of Power
+	7 Zubora, Bored Shopkeep
 	7 Link, Mistaken Identity
 	7 Postman's Hat
 	7 Great Fairy of Courage
 	7 Link, Seeking a Friend
 	7 Deku King, Fearsome Ruler
 	7 Mask of Scents
+	7 Deranged Gibdo
 	7 Lens of Truth
 	7 Gerudo Pirate
 	7 Gerudo Patrol Boat

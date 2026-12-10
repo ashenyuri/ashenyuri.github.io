@@ -224,12 +224,12 @@
         "position": "35"
     },
     {
-        "card_name": "Bunny Hood",
-        "number": 76,
-        "shape": "normal",
+        "card_name": "Zubora, Bored Shopkeep",
+        "number": 95,
+        "shape": "modal double faced",
         "set": "ZMM",
         "rotated": false,
-        "position": "106"
+        "position": "39"
     },
     {
         "card_name": "Mask of Scents",
@@ -264,12 +264,12 @@
         "position": "93"
     },
     {
-        "card_name": "Fire Keese",
-        "number": 79,
+        "card_name": "Bunny Hood",
+        "number": 76,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "102"
+        "position": "106"
     },
     {
         "card_name": "Dancing Scarecrow",
@@ -304,12 +304,12 @@
         "position": "92"
     },
     {
-        "card_name": "Goron Elder",
-        "number": 80,
+        "card_name": "Fire Keese",
+        "number": 79,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "103"
+        "position": "102"
     },
     {
         "card_name": "Deku Butler",
@@ -344,12 +344,12 @@
         "position": "90"
     },
     {
-        "card_name": "Powder Keg",
-        "number": 87,
+        "card_name": "Goron Elder",
+        "number": 80,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "105"
+        "position": "103"
     },
     {
         "card_name": "Large Quiver",
@@ -384,12 +384,12 @@
         "position": "89"
     },
     {
-        "card_name": "Powder Keg Salesman",
-        "number": 88,
+        "card_name": "Powder Keg",
+        "number": 87,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "104"
+        "position": "105"
     },
     {
         "card_name": "Romani, Observant Protector",
@@ -424,12 +424,12 @@
         "position": "94"
     },
     {
-        "card_name": "Snowhead Biggoron",
-        "number": 92,
+        "card_name": "Powder Keg Salesman",
+        "number": 88,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "95"
+        "position": "104"
     },
     {
         "card_name": "Swamp Bean Seller",
@@ -464,12 +464,12 @@
         "position": "91"
     },
     {
-        "card_name": "Deku Nut",
-        "number": 78,
+        "card_name": "Snowhead Biggoron",
+        "number": 92,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "170"
+        "position": "95"
     },
     {
         "card_name": "Swamp Monkey",
@@ -504,12 +504,12 @@
         "position": "155"
     },
     {
-        "card_name": "Goron Race",
-        "number": 81,
+        "card_name": "Deku Nut",
+        "number": 78,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "171"
+        "position": "170"
     },
     {
         "card_name": "Deku Flower",
@@ -544,12 +544,12 @@
         "position": "162"
     },
     {
-        "card_name": "Nejiron",
-        "number": 85,
+        "card_name": "Goron Race",
+        "number": 81,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "168"
+        "position": "171"
     },
     {
         "card_name": "Kotake",
@@ -584,12 +584,12 @@
         "position": "164"
     },
     {
-        "card_name": "Red Bubble",
-        "number": 89,
+        "card_name": "Nejiron",
+        "number": 85,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "166"
+        "position": "168"
     },
     {
         "card_name": "Leever",
@@ -624,12 +624,12 @@
         "position": "160"
     },
     {
-        "card_name": "Red Chuchu",
-        "number": 90,
+        "card_name": "Red Bubble",
+        "number": 89,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "167"
+        "position": "166"
     },
     {
         "card_name": "Mutoh, Committee Head",
@@ -664,12 +664,12 @@
         "position": "158"
     },
     {
-        "card_name": "Red Rupee",
-        "number": 91,
+        "card_name": "Red Chuchu",
+        "number": 90,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "172"
+        "position": "167"
     },
     {
         "card_name": "Termina Business Scrub",
@@ -704,12 +704,12 @@
         "position": "163"
     },
     {
-        "card_name": "Snowhead Goron",
-        "number": 93,
+        "card_name": "Red Rupee",
+        "number": 91,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "165"
+        "position": "172"
     },
     {
         "card_name": "Termina Mad Scrub",
@@ -744,12 +744,12 @@
         "position": "156"
     },
     {
-        "card_name": "Termina Dodongo",
-        "number": 94,
+        "card_name": "Snowhead Goron",
+        "number": 93,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "169"
+        "position": "165"
     },
     {
         "card_name": "Termina Peahat",
@@ -784,7 +784,12 @@
         "position": "157"
     },
     {
-        "card_name": "e"
+        "card_name": "Termina Dodongo",
+        "number": 94,
+        "shape": "normal",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "169"
     },
     {
         "card_name": "e"
@@ -930,12 +935,12 @@
         "position": "68"
     },
     {
-        "card_name": "Lens of Truth",
-        "number": 141,
-        "shape": "normal",
+        "card_name": "Deranged Gibdo",
+        "number": 120,
+        "shape": "transform double faced",
         "set": "ZMM",
         "rotated": false,
-        "position": "50"
+        "position": "47"
     },
     {
         "card_name": "Gerudo Pirate",
@@ -970,12 +975,12 @@
         "position": "66"
     },
     {
-        "card_name": "Iron Knuckle",
-        "number": 140,
+        "card_name": "Lens of Truth",
+        "number": 141,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "113"
+        "position": "50"
     },
     {
         "card_name": "Termina Beamos",
@@ -1010,12 +1015,12 @@
         "position": "130"
     },
     {
-        "card_name": "Sakon, Immoral Thief",
-        "number": 145,
+        "card_name": "Iron Knuckle",
+        "number": 140,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "115"
+        "position": "113"
     },
     {
         "card_name": "Wizzrobe",
@@ -1050,12 +1055,12 @@
         "position": "129"
     },
     {
-        "card_name": "Troupe Leader's Mask",
-        "number": 161,
+        "card_name": "Sakon, Immoral Thief",
+        "number": 145,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "116"
+        "position": "115"
     },
     {
         "card_name": "Blue Potion",
@@ -1090,12 +1095,12 @@
         "position": "132"
     },
     {
-        "card_name": "Invisible Path",
-        "number": 139,
+        "card_name": "Troupe Leader's Mask",
+        "number": 161,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "183"
+        "position": "116"
     },
     {
         "card_name": "Gerudo Pirate Guard",
@@ -1130,12 +1135,12 @@
         "position": "198"
     },
     {
-        "card_name": "Termina Poe Collector",
-        "number": 152,
+        "card_name": "Invisible Path",
+        "number": 139,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "182"
+        "position": "183"
     },
     {
         "card_name": "Purple Rupee",
@@ -1170,12 +1175,12 @@
         "position": "195"
     },
     {
-        "card_name": "Them",
-        "number": 156,
+        "card_name": "Termina Poe Collector",
+        "number": 152,
         "shape": "normal",
         "set": "ZMM",
         "rotated": false,
-        "position": "181"
+        "position": "182"
     },
     {
         "card_name": "Shell Blade",
@@ -1210,7 +1215,12 @@
         "position": "196"
     },
     {
-        "card_name": "e"
+        "card_name": "Them",
+        "number": 156,
+        "shape": "normal",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "181"
     },
     {
         "card_name": "Song of Double Time",
@@ -1268,7 +1278,12 @@
         "position": "24"
     },
     {
-        "card_name": "e"
+        "card_name": "Majora's Mask",
+        "number": 172,
+        "shape": "transform double faced",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "16"
     },
     {
         "card_name": "e"
@@ -1315,14 +1330,6 @@
         "set": "ZMM",
         "rotated": false,
         "position": "15"
-    },
-    {
-        "card_name": "Majora's Mask",
-        "number": 172,
-        "shape": "transform double faced",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "16"
     },
     {
         "card_name": "Banker",
@@ -1488,6 +1495,9 @@
         "card_name": "e"
     },
     {
+        "card_name": "e"
+    },
+    {
         "card_name": "er"
     },
     {
@@ -1509,7 +1519,12 @@
         "position": "212"
     },
     {
-        "card_name": "e"
+        "card_name": "Great Bay",
+        "number": 183,
+        "shape": "normal",
+        "set": "ZMM",
+        "rotated": false,
+        "position": "208"
     },
     {
         "card_name": "Southern Swamp",
@@ -1534,41 +1549,6 @@
         "set": "ZMM",
         "rotated": false,
         "position": "213"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Great Bay",
-        "number": 183,
-        "shape": "normal",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "208"
     },
     {
         "card_name": "er"
@@ -1754,14 +1734,6 @@
         "position": "229"
     },
     {
-        "card_name": "Zubora, Bored Shopkeep",
-        "number": 95,
-        "shape": "token",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "39"
-    },
-    {
         "card_name": "Bird",
         "number": 2,
         "shape": "token",
@@ -1866,14 +1838,6 @@
         "position": "124"
     },
     {
-        "card_name": "Deranged Gibdo",
-        "number": 120,
-        "shape": "token",
-        "set": "ZMM",
-        "rotated": false,
-        "position": "47"
-    },
-    {
         "card_name": "Great Bay Temple",
         "number": 16,
         "shape": "token",
@@ -1920,15 +1884,6 @@
         "set": "ZMM",
         "rotated": false,
         "position": "96"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
     },
     {
         "card_name": "e"

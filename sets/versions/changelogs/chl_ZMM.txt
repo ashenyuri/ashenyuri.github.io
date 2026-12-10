@@ -1,4 +1,23 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+
+
+Majora's Mask
+
+Zubora, Bored Shopkeep
+
+Deranged Gibdo
+
+Great Bay
+rules_text: Great Bay enters tapped unless you control another Island.
+{T}: Add {U}
+{2}{GU}{GU}: This land becomes a 4/4 blue Turtle creature with islandwalk until end of turn. It's still a land. => Great Bay enters tapped unless you control another Island.
+{T}: Add {U}
+{2}{U}{U}: This land becomes a 4/4 blue Turtle creature with islandwalk until end of turn. It's still a land.
+
+
+VERSION 3 CHANGELOG
 ====================
 
 
