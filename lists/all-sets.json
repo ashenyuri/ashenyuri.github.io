@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "SSC",
+            "set_name": "Super Smash Commander",
+            "formats": "Custom, Standard, Modern, Commander, Limited"
+        },
+        {
             "set_code": "ZMM",
             "set_name": "The Legend of Zelda: Majora\u2019s Mask",
             "formats": "Custom, Standard, Modern, Commander, Limited"

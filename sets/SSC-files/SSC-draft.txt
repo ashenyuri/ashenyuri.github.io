@@ -1,0 +1,1181 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Zelda, Princess of Wisdom",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W/U}",
+			"type": "Legendary Creature — Elf Noble",
+			"collector_number": "76",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/0_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/0_front.jpg"
+			}
+		},
+		{
+			"name": "Young Link",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G/W}",
+			"type": "Legendary Creature — Elf",
+			"collector_number": "75",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/2_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/2_front.jpg"
+			}
+		},
+		{
+			"name": "Yoshi, Friend of Mario",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Dinosaur",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/3.jpg"
+			}
+		},
+		{
+			"name": "Wolf O'Donnell, Star Wolf",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{U/R}",
+			"type": "Legendary Creature — Wolf Pilot",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/4.jpg"
+			}
+		},
+		{
+			"name": "Wii Fit Trainer, Fitness",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G/W}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Wario, Loathsome Biker",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B/G}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Villager, Mayor of the Town",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{G/U}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Toon Link, Cartoon Hero",
+			"rarity": "mythic",
+			"mana_cost": "{W}{G/U}",
+			"type": "Legendary Creature — Elf Hero",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "The King of Red Lions",
+			"rarity": "mythic",
+			"mana_cost": "",
+			"type": "Legendary Artifact — Vehicle",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Terry, King of Fighters",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/G}",
+			"type": "Legendary Creature — Human Fighter Noble",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Super Mario, Smasher",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R/G}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Super Luigi, Timid Brother",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/G}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/12.jpg"
+			}
+		},
+		{
+			"name": "Sonic, Speedy Savior",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U/R}",
+			"type": "Legendary Creature — Hedgehog Hero",
+			"collector_number": "65",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/13_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/13_front.jpg"
+			}
+		},
+		{
+			"name": "Solid Snake, War-torn Clone",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W/B}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/15.jpg"
+			}
+		},
+		{
+			"name": "Simon Belmont, Hunter",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{B/R}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/16.jpg"
+			}
+		},
+		{
+			"name": "Shulk, Glimpsing the Future",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{G/U}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/17.jpg"
+			}
+		},
+		{
+			"name": "Samus Aran, Hunter",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U/R}",
+			"type": "Legendary Artifact Creature — Construct Mercenary",
+			"collector_number": "61",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/18_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/18_front.jpg"
+			}
+		},
+		{
+			"name": "Ryu, Wandering Warrior",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{R/W}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/19.jpg"
+			}
+		},
+		{
+			"name": "Roy, Binding Blade",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/W}",
+			"type": "Legendary Creature — Human Warrior Hero",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/20.jpg"
+			}
+		},
+		{
+			"name": "Rosalina and Luma",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{W/B}",
+			"type": "Legendary Creature — Avatar Noble",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/21.jpg"
+			}
+		},
+		{
+			"name": "Robin, Masterful Tactician",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{W/B}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/22.jpg"
+			}
+		},
+		{
+			"name": "Ridley, Space Pirate",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B}{U/R}",
+			"type": "Legendary Creature — Alien Dragon",
+			"collector_number": "56",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/23_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/23_front.jpg"
+			}
+		},
+		{
+			"name": "Richter Belmont, Magician",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{W/B}",
+			"type": "Legendary Creature — Human Wizard Warrior",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/24.jpg"
+			}
+		},
+		{
+			"name": "R.O.B., Helpful Buddy",
+			"rarity": "mythic",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact Creature — Construct",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/25.jpg"
+			}
+		},
+		{
+			"name": "Pyra, Graceful Savior",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R/W}",
+			"type": "Legendary Artifact Creature — Equipment Hero",
+			"collector_number": "54",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/26_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/26_front.jpg"
+			}
+		},
+		{
+			"name": "Pokemon Trainer, Adventurous",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{R/G}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/27.jpg"
+			}
+		},
+		{
+			"name": "Pit, Helpful Angel",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Angel",
+			"collector_number": "4",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/28_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/28_front.jpg"
+			}
+		},
+		{
+			"name": "Pirahna Plant, Annoying",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B/G}",
+			"type": "Legendary Creature — Plant Villain",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/29.jpg"
+			}
+		},
+		{
+			"name": "Pikachu, Electric Mouse",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R/W}",
+			"type": "Legendary Creature — Elemental Mouse",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/30.jpg"
+			}
+		},
+		{
+			"name": "Pichu, Electric Martyr",
+			"rarity": "mythic",
+			"mana_cost": "{R/W}",
+			"type": "Legendary Creature — Elemental Mouse",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/31.jpg"
+			}
+		},
+		{
+			"name": "Peach, Mushroom Royalty",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/W}",
+			"type": "Legendary Creature — Human Noble",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/32.jpg"
+			}
+		},
+		{
+			"name": "Palutena, Goddess",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{G/U}",
+			"type": "Legendary Enchantment Creature — God",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/33.jpg"
+			}
+		},
+		{
+			"name": "Pac-Man, Pellet Eater",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W/U}",
+			"type": "Legendary Artifact Creature — Construct",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/34.jpg"
+			}
+		},
+		{
+			"name": "Olimar, Stranded Captain",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{R/G}",
+			"type": "Legendary Creature — Alien Pilot",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/35.jpg"
+			}
+		},
+		{
+			"name": "Ness, Boy Psychic",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W/U}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/36.jpg"
+			}
+		},
+		{
+			"name": "Game & Watch, Mister",
+			"rarity": "mythic",
+			"mana_cost": "{3}",
+			"type": "Legendary Artifact Creature — Construct",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/37.jpg"
+			}
+		},
+		{
+			"name": "Steve, Blocky Adventurer",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{R/G}",
+			"type": "Legendary Creature — Human Construct",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/38.jpg"
+			}
+		},
+		{
+			"name": "Min Min, ARMS",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/W}",
+			"type": "Legendary Creature — Human Artificer",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/39.jpg"
+			}
+		},
+		{
+			"name": "Mewtwo, Experiment",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{W/B}",
+			"type": "Legendary Creature — Mutant",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/40.jpg"
+			}
+		},
+		{
+			"name": "Meta Knight, Starfallen",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{B/R}",
+			"type": "Legendary Creature — Nightmare Warrior",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/41.jpg"
+			}
+		},
+		{
+			"name": "Mega Man, Robot Hero",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}{W/U}",
+			"type": "Legendary Artifact Creature — Construct Hero",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/42.jpg"
+			}
+		},
+		{
+			"name": "Marth, Hero King",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Human Noble Hero",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/43.jpg"
+			}
+		},
+		{
+			"name": "Lucina, Time Warrior",
+			"rarity": "mythic",
+			"mana_cost": "{W}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/44.jpg"
+			}
+		},
+		{
+			"name": "Lucas, Twin Psychic",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{R/G}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/45.jpg"
+			}
+		},
+		{
+			"name": "Lucario, Aura Warrior",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G/U}",
+			"type": "Legendary Creature — Dog Beast Warrior",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/46.jpg"
+			}
+		},
+		{
+			"name": "Little Mac, Fearsome Fighter",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/G}",
+			"type": "Legendary Creature — Human Fighter",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/47.jpg"
+			}
+		},
+		{
+			"name": "Link, Hero of the Wilds",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{G/U}",
+			"type": "Legendary Creature — Elf Warrior Hero",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/48.jpg"
+			}
+		},
+		{
+			"name": "Kirby, Star Warrior",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W/U}{R/G}",
+			"type": "Legendary Creature — Nightmare Hero",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/49.jpg"
+			}
+		},
+		{
+			"name": "King K. Rool",
+			"rarity": "mythic",
+			"mana_cost": "{3}{G}{U/B}",
+			"type": "Legendary Creature — Lizard Noble",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/50.jpg"
+			}
+		},
+		{
+			"name": "King Dedede, Spoiled King",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U/B}",
+			"type": "Legendary Creature — Bird Noble",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/51.jpg"
+			}
+		},
+		{
+			"name": "Ken, Promised Rival",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/G}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/52.jpg"
+			}
+		},
+		{
+			"name": "Joker, Student by Day",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{B/R}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/53.jpg"
+			}
+		},
+		{
+			"name": "Jigglypuff, Sleeping Terror",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Beast",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/54.jpg"
+			}
+		},
+		{
+			"name": "Isabelle, Assistant Mayor",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{R/W}",
+			"type": "Legendary Creature — Dog Advisor",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/55.jpg"
+			}
+		},
+		{
+			"name": "Inkling, Squid Kid",
+			"rarity": "mythic",
+			"mana_cost": "{R}{G/U}",
+			"type": "Legendary Creature — Squid Ranger",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/56.jpg"
+			}
+		},
+		{
+			"name": "Incineroar, Fiery Wrestler",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B/R}",
+			"type": "Legendary Creature — Elemental Cat Fighter",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/57.jpg"
+			}
+		},
+		{
+			"name": "Ike, Radiant Hero",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R/G}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/58.jpg"
+			}
+		},
+		{
+			"name": "Ice Climbers, Twin Climbers",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W/U}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/59.jpg"
+			}
+		},
+		{
+			"name": "Hero, Questing",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/60.jpg"
+			}
+		},
+		{
+			"name": "Greninja, Sneaky Frog",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{U/B}",
+			"type": "Legendary Creature — Frog Ninja",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/61.jpg"
+			}
+		},
+		{
+			"name": "Ganondorf, Demon King",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B/R}",
+			"type": "Legendary Creature — Elf Demon Noble",
+			"collector_number": "25",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/62_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/62_front.jpg"
+			}
+		},
+		{
+			"name": "Fox McCloud, Starfox",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W/U}",
+			"type": "Legendary Creature — Fox Pilot",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/63.jpg"
+			}
+		},
+		{
+			"name": "Falco Lombardi, Ace Pilot",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W/U}",
+			"type": "Legendary Creature — Bird Pilot",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/64.jpg"
+			}
+		},
+		{
+			"name": "Duck Hunt, Squaded Up",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{G/U}",
+			"type": "Legendary Creature — Dog Bird",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/65.jpg"
+			}
+		},
+		{
+			"name": "Donkey Kong, Jungle Warrior",
+			"rarity": "mythic",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Legendary Creature — Monkey Hero Villain",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/66.jpg"
+			}
+		},
+		{
+			"name": "Doctor Mario, Merciful Hero",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R/W}",
+			"type": "Legendary Creature — Human Doctor",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/67.jpg"
+			}
+		},
+		{
+			"name": "Diddy Kong, Rocking Chimp",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R/G}",
+			"type": "Legendary Creature — Monkey",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/68.jpg"
+			}
+		},
+		{
+			"name": "Dark Samus, Hybrid Construct",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{U/B}",
+			"type": "Legendary Artifact Creature — Mutant Construct",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/69.jpg"
+			}
+		},
+		{
+			"name": "Daisy, Flower Princess",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G/W}",
+			"type": "Legendary Creature — Human Noble",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/70.jpg"
+			}
+		},
+		{
+			"name": "Corrin, Amnesic Dragon",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{W/B}",
+			"type": "Legendary Creature — Human Noble",
+			"collector_number": "17",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/71_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/71_front.jpg"
+			}
+		},
+		{
+			"name": "Cloud Strife, Light Seeker",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W/B}",
+			"type": "Legendary Creature — Human Mercenary",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/73.jpg"
+			}
+		},
+		{
+			"name": "Chrom, Burdened Prince",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W/U}",
+			"type": "Legendary Creature — Human Ally Hero",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/74.jpg"
+			}
+		},
+		{
+			"name": "Captain Falcon, Phoenix",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W/U}",
+			"type": "Legendary Creature — Human Pilot",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/75.jpg"
+			}
+		},
+		{
+			"name": "Byleth, Hearing Gods",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{R/G}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "13",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/76_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/76_front.jpg"
+			}
+		},
+		{
+			"name": "Bowser, King of Koopas",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R}{B/G}",
+			"type": "kkLegendary Creature — Turtle Noble Villain",
+			"collector_number": "12",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SSC-files/img/77_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/77_front.jpg"
+			}
+		},
+		{
+			"name": "Bowser Jr., Mechanized Son",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{U/R}",
+			"type": "Legendary Creature — Turtle Pilot Villain",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/78.jpg"
+			}
+		},
+		{
+			"name": "Bayonetta, Merciful Witch",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{W/U}",
+			"type": "Legendary Creature — Human Warlock",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/79.jpg"
+			}
+		},
+		{
+			"name": "Banjo and Kazooie",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{R/W}",
+			"type": "Legendary Creature — Bear Bird",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/80.jpg"
+			}
+		},
+		{
+			"name": "Arsene, Sea of thy Soul",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B/R}",
+			"type": "Legendary Creature — Spirit",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/81.jpg"
+			}
+		},
+		{
+			"name": "Construct Minion",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Construct Minion",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/88.jpg"
+			}
+		},
+		{
+			"name": "ARMS",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Artifact — Equipment",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/91.jpg"
+			}
+		},
+		{
+			"name": "Bird",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Bird",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/92.jpg"
+			}
+		},
+		{
+			"name": "Turtle Minion",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Turtle Minion",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/93.jpg"
+			}
+		},
+		{
+			"name": "Construct",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Construct",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/94.jpg"
+			}
+		},
+		{
+			"name": "Plant",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Plant",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/95.jpg"
+			}
+		},
+		{
+			"name": "Plant Villain",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Plant Villain",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SSC-files/img/96.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Zelda, Princess of Wisdom
+	1 Young Link
+	1 Yoshi, Friend of Mario
+	1 Wolf O'Donnell, Star Wolf
+	1 Wii Fit Trainer, Fitness
+	1 Wario, Loathsome Biker
+	1 Villager, Mayor of the Town
+	1 Toon Link, Cartoon Hero
+	1 Terry, King of Fighters
+	1 Super Mario, Smasher
+	1 Super Luigi, Timid Brother
+	1 Sonic, Speedy Savior
+	1 Solid Snake, War-torn Clone
+	1 Simon Belmont, Hunter
+	1 Shulk, Glimpsing the Future
+	1 Samus Aran, Hunter
+	1 Ryu, Wandering Warrior
+	1 Roy, Binding Blade
+	1 Rosalina and Luma
+	1 Robin, Masterful Tactician
+	1 Ridley, Space Pirate
+	1 Richter Belmont, Magician
+	1 R.O.B., Helpful Buddy
+	1 Pyra, Graceful Savior
+	1 Pokemon Trainer, Adventurous
+	1 Pit, Helpful Angel
+	1 Pirahna Plant, Annoying
+	1 Pikachu, Electric Mouse
+	1 Pichu, Electric Martyr
+	1 Peach, Mushroom Royalty
+	1 Palutena, Goddess
+	1 Pac-Man, Pellet Eater
+	1 Olimar, Stranded Captain
+	1 Ness, Boy Psychic
+	1 Game & Watch, Mister
+	1 Steve, Blocky Adventurer
+	1 Min Min, ARMS
+	1 Mewtwo, Experiment
+	1 Meta Knight, Starfallen
+	1 Mega Man, Robot Hero
+	1 Marth, Hero King
+	1 Lucina, Time Warrior
+	1 Lucas, Twin Psychic
+	1 Lucario, Aura Warrior
+	1 Little Mac, Fearsome Fighter
+	1 Link, Hero of the Wilds
+	1 Kirby, Star Warrior
+	1 King K. Rool
+	1 King Dedede, Spoiled King
+	1 Ken, Promised Rival
+	1 Joker, Student by Day
+	1 Jigglypuff, Sleeping Terror
+	1 Isabelle, Assistant Mayor
+	1 Inkling, Squid Kid
+	1 Incineroar, Fiery Wrestler
+	1 Ike, Radiant Hero
+	1 Ice Climbers, Twin Climbers
+	1 Hero, Questing
+	1 Greninja, Sneaky Frog
+	1 Ganondorf, Demon King
+	1 Fox McCloud, Starfox
+	1 Falco Lombardi, Ace Pilot
+	1 Duck Hunt, Squaded Up
+	1 Donkey Kong, Jungle Warrior
+	1 Doctor Mario, Merciful Hero
+	1 Diddy Kong, Rocking Chimp
+	1 Dark Samus, Hybrid Construct
+	1 Daisy, Flower Princess
+	1 Corrin, Amnesic Dragon
+	1 Cloud Strife, Light Seeker
+	1 Chrom, Burdened Prince
+	1 Captain Falcon, Phoenix
+	1 Byleth, Hearing Gods
+	1 Bowser, King of Koopas
+	1 Bowser Jr., Mechanized Son
+	1 Bayonetta, Merciful Witch
+	1 Banjo and Kazooie
+	1 Arsene, Sea of thy Soul
+[uncommon(3)]
+[common(6)]
+[common | masterpiece(1)]
+[foil(1)]
+	1 Zelda, Princess of Wisdom
+	1 Young Link
+	1 Yoshi, Friend of Mario
+	1 Wolf O'Donnell, Star Wolf
+	1 Wii Fit Trainer, Fitness
+	1 Wario, Loathsome Biker
+	1 Villager, Mayor of the Town
+	1 Toon Link, Cartoon Hero
+	1 Terry, King of Fighters
+	1 Super Mario, Smasher
+	1 Super Luigi, Timid Brother
+	1 Sonic, Speedy Savior
+	1 Solid Snake, War-torn Clone
+	1 Simon Belmont, Hunter
+	1 Shulk, Glimpsing the Future
+	1 Samus Aran, Hunter
+	1 Ryu, Wandering Warrior
+	1 Roy, Binding Blade
+	1 Rosalina and Luma
+	1 Robin, Masterful Tactician
+	1 Ridley, Space Pirate
+	1 Richter Belmont, Magician
+	1 R.O.B., Helpful Buddy
+	1 Pyra, Graceful Savior
+	1 Pokemon Trainer, Adventurous
+	1 Pit, Helpful Angel
+	1 Pirahna Plant, Annoying
+	1 Pikachu, Electric Mouse
+	1 Pichu, Electric Martyr
+	1 Peach, Mushroom Royalty
+	1 Palutena, Goddess
+	1 Pac-Man, Pellet Eater
+	1 Olimar, Stranded Captain
+	1 Ness, Boy Psychic
+	1 Game & Watch, Mister
+	1 Steve, Blocky Adventurer
+	1 Min Min, ARMS
+	1 Mewtwo, Experiment
+	1 Meta Knight, Starfallen
+	1 Mega Man, Robot Hero
+	1 Marth, Hero King
+	1 Lucina, Time Warrior
+	1 Lucas, Twin Psychic
+	1 Lucario, Aura Warrior
+	1 Little Mac, Fearsome Fighter
+	1 Link, Hero of the Wilds
+	1 Kirby, Star Warrior
+	1 King K. Rool
+	1 King Dedede, Spoiled King
+	1 Ken, Promised Rival
+	1 Joker, Student by Day
+	1 Jigglypuff, Sleeping Terror
+	1 Isabelle, Assistant Mayor
+	1 Inkling, Squid Kid
+	1 Incineroar, Fiery Wrestler
+	1 Ike, Radiant Hero
+	1 Ice Climbers, Twin Climbers
+	1 Hero, Questing
+	1 Greninja, Sneaky Frog
+	1 Ganondorf, Demon King
+	1 Fox McCloud, Starfox
+	1 Falco Lombardi, Ace Pilot
+	1 Duck Hunt, Squaded Up
+	1 Donkey Kong, Jungle Warrior
+	1 Doctor Mario, Merciful Hero
+	1 Diddy Kong, Rocking Chimp
+	1 Dark Samus, Hybrid Construct
+	1 Daisy, Flower Princess
+	1 Corrin, Amnesic Dragon
+	1 Cloud Strife, Light Seeker
+	1 Chrom, Burdened Prince
+	1 Captain Falcon, Phoenix
+	1 Byleth, Hearing Gods
+	1 Bowser, King of Koopas
+	1 Bowser Jr., Mechanized Son
+	1 Bayonetta, Merciful Witch
+	1 Banjo and Kazooie
+	1 Arsene, Sea of thy Soul
+[wildcard(1)]
+	4 Zelda, Princess of Wisdom
+	4 Young Link
+	4 Yoshi, Friend of Mario
+	4 Wolf O'Donnell, Star Wolf
+	4 Wii Fit Trainer, Fitness
+	4 Wario, Loathsome Biker
+	4 Villager, Mayor of the Town
+	4 Toon Link, Cartoon Hero
+	4 Terry, King of Fighters
+	4 Super Mario, Smasher
+	4 Super Luigi, Timid Brother
+	4 Sonic, Speedy Savior
+	4 Solid Snake, War-torn Clone
+	4 Simon Belmont, Hunter
+	4 Shulk, Glimpsing the Future
+	4 Samus Aran, Hunter
+	4 Ryu, Wandering Warrior
+	4 Roy, Binding Blade
+	4 Rosalina and Luma
+	4 Robin, Masterful Tactician
+	4 Ridley, Space Pirate
+	4 Richter Belmont, Magician
+	4 R.O.B., Helpful Buddy
+	4 Pyra, Graceful Savior
+	4 Pokemon Trainer, Adventurous
+	4 Pit, Helpful Angel
+	4 Pirahna Plant, Annoying
+	4 Pikachu, Electric Mouse
+	4 Pichu, Electric Martyr
+	4 Peach, Mushroom Royalty
+	4 Palutena, Goddess
+	4 Pac-Man, Pellet Eater
+	4 Olimar, Stranded Captain
+	4 Ness, Boy Psychic
+	4 Game & Watch, Mister
+	4 Steve, Blocky Adventurer
+	4 Min Min, ARMS
+	4 Mewtwo, Experiment
+	4 Meta Knight, Starfallen
+	4 Mega Man, Robot Hero
+	4 Marth, Hero King
+	4 Lucina, Time Warrior
+	4 Lucas, Twin Psychic
+	4 Lucario, Aura Warrior
+	4 Little Mac, Fearsome Fighter
+	4 Link, Hero of the Wilds
+	4 Kirby, Star Warrior
+	4 King K. Rool
+	4 King Dedede, Spoiled King
+	4 Ken, Promised Rival
+	4 Joker, Student by Day
+	4 Jigglypuff, Sleeping Terror
+	4 Isabelle, Assistant Mayor
+	4 Inkling, Squid Kid
+	4 Incineroar, Fiery Wrestler
+	4 Ike, Radiant Hero
+	4 Ice Climbers, Twin Climbers
+	4 Hero, Questing
+	4 Greninja, Sneaky Frog
+	4 Ganondorf, Demon King
+	4 Fox McCloud, Starfox
+	4 Falco Lombardi, Ace Pilot
+	4 Duck Hunt, Squaded Up
+	4 Donkey Kong, Jungle Warrior
+	4 Doctor Mario, Merciful Hero
+	4 Diddy Kong, Rocking Chimp
+	4 Dark Samus, Hybrid Construct
+	4 Daisy, Flower Princess
+	4 Corrin, Amnesic Dragon
+	4 Cloud Strife, Light Seeker
+	4 Chrom, Burdened Prince
+	4 Captain Falcon, Phoenix
+	4 Byleth, Hearing Gods
+	4 Bowser, King of Koopas
+	4 Bowser Jr., Mechanized Son
+	4 Bayonetta, Merciful Witch
+	4 Banjo and Kazooie
+	4 Arsene, Sea of thy Soul

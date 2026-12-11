@@ -1,0 +1,1979 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>SSC</name>
+			<longname>Super Smash Commander</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-10</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Zelda, Princess of Wisdom</name>
+			<text>Elf and noncreature spells you cast cost {1} less to cast.
+{1}{U}: Choose one —
+• Scry 3.
+• Change the target of target ability or spell with a single target.
+• Transform Zelda.
+---
+(Back): Sheik, Mysterious Figure</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/0_front.jpg" num="76a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Sheik, Mysterious Figure</related>
+		</card>
+		<card>
+			<name>Sheik, Mysterious Figure</name>
+			<text>Haste
+Elf, Equipment, and Ninja spells cost {1} less to cast.
+Whenever another creature dies, you may transform Sheik.
+---
+(Front): Zelda, Princess of Wisdom</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/0_back.jpg" num="76b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Elf Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Zelda, Princess of Wisdom</related>
+		</card>
+		<card>
+			<name>Young Link</name>
+			<text>Reach
+Whenever a nontoken artifact or enchantment you control enters, create a tapped Treasure token and you gain 1 life.
+Sacrifice three Treasures: Transform Young Link.
+---
+(Back): Adult Link, Hero of Time</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/2_front.jpg" num="75a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Treasure</related>
+			<related attach="transform">Adult Link, Hero of Time</related>
+		</card>
+		<card>
+			<name>Adult Link, Hero of Time</name>
+			<text>Vigilance, First strike
+Whenever Adult Link attacks, venture into the dungeon.
+Whenever you complete a dungeon, create a tapped Treasure token, put a +1/+1 counter on Adult Link, and you gain 4 life.
+---
+(Front): Young Link</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/2_back.jpg" num="75b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Elf Hero</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Treasure</related>
+			<related attach="transform">Young Link</related>
+		</card>
+		<card>
+			<name>Yoshi, Friend of Mario</name>
+			<text>Rulebreaker — A deck with this commander can have Dinosaur and Hero creature cards of any color identity and any basic land cards.
+Trample
+Whenever you cast a spell, you gain 1 life and Yoshi gets +1/+1 for each of that spells colors.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/3.jpg" num="7">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wolf O&apos;Donnell, Star Wolf</name>
+			<text>Wolf O&apos;Donnell enters tapped.
+Reach, first strike
+Creatures you control saddle Mounts and crew Vehicles as though their power were 1 greater.
+Whenever a Vehicle becomes crewed or attacks, each opponent loses 1 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/4.jpg" num="74">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Wolf Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>1BU/R</manacost>
+				<cmc>3</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<cipt>1</cipt>
+		</card>
+		<card>
+			<name>Wii Fit Trainer, Fitness</name>
+			<text>Reach, first strike, lifelink
+Whenever you gain life, put a +1/+1 counter on target creature you control.
+Whenever you sacrifice one or more Foods, draw a card.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/5.jpg" num="73">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wario, Loathsome Biker</name>
+			<text>Trample
+{BG}, Sacrifice another nonland permanent: For each opponent, put an odor counter on up to one target nonland permanent that player controls.
+At the beginning of your upkeep, for each opponent, that player loses life equal to the number of permanents with counters on them they control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/6.jpg" num="72">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/G</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Villager, Mayor of the Town</name>
+			<text>Haste, reach, vigilance
+Whenever Villager attacks or blocks, create a Plant token.
+Sacrifice three tokens: Choose one—
+• Destroy target creature with flying.
+• You gain 4 life.
+• Put a +1/+1 counter on each creature you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/7.jpg" num="71">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1WG/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Plant SSC</related>
+		</card>
+		<card>
+			<name>Toon Link, Cartoon Hero</name>
+			<text>Reach
+When Toon Link enters, create The King of Red Lions token.
+Whenever a creature you control crews a vehicle or is targeted by an equip ability, put a +1/+1 counter on that creature and you draw a card. This ability triggers only once each turn.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/8.jpg" num="70">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>WG/U</manacost>
+				<cmc>2</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">The King of Red Lions SSC</related>
+		</card>
+		<card>
+			<name>The King of Red Lions SSC</name>
+			<text>Whenever The King of Red Lions attacks, reveal the top card of your library. If it&apos;s a land card, put it onto the battlefield tapped.
+Crew 3</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/9.jpg" num="3">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Terry, King of Fighters</name>
+			<text>Rulebreaker — A deck with this commander can have creature cards of any color identity and any basic lands.
+Whenever Terry enters or attacks, put a fighter counter on target creature you control. It&apos;s a Fighter in addition to its other types for as long as it has a fighter counter on it.
+Other fighters you control have first strike, menace, and reach.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/10.jpg" num="69">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Fighter Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Super Mario, Smasher</name>
+			<text>Reach
+Whenever Super Mario is dealt damage, you may remove a counter from him. If you do, prevent that damage.
+Whenever you cast a noncreature spell, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/11.jpg" num="68">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Super Luigi, Timid Brother</name>
+			<text>Super Luigi enters tapped.
+Reach
+Whenever a nontoken creature dies, you may exile it from its owner&apos;s graveyard.
+Whenever one or more cards leave a graveyard, put a +1/+1 counter on target creature you control and create a tapped Treasure token.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/12.jpg" num="67">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Treasure</related>
+		</card>
+		<card>
+			<name>Sonic, Speedy Savior</name>
+			<text>Flash
+Haste
+Whenever Sonic deals combat damage or is dealt combat damage, create a tapped Treasure token.
+Whenever Sonic is dealt combat damage, you may sacrifice an untapped Treasure. If you do, regenerate him.
+Sacrifice seven Treasures: Transform Sonic.
+---
+(Back): Super Sonic</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/13_front.jpg" num="65a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Hedgehog Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Treasure</related>
+			<related attach="transform">Super Sonic</related>
+		</card>
+		<card>
+			<name>Super Sonic</name>
+			<text>Haste, flying, first strike
+Super Sonic gets +1/+0 for each Treasure you control.
+At the beginning of your upkeep, you may sacrifice a Treasure. If you don&apos;t, transform Super Sonic.
+---
+(Front): Sonic, Speedy Savior</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/13_back.jpg" num="65b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Hedgehog Hero</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Treasure</related>
+			<related attach="transform">Sonic, Speedy Savior</related>
+		</card>
+		<card>
+			<name>Solid Snake, War-torn Clone</name>
+			<text>Skulk, Deathtouch
+Sacrifice an Equipment attached to Solid Snake: Destroy target nonland permanent.
+Whenever you an Equipment you control enters or you sacrifice a permanent, you draw a card and lose 1 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/15.jpg" num="64">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Simon Belmont, Hunter</name>
+			<text>Each Demon, Human, and Vampire you control gets +1/+1 and has vigilance.
+Sacrifice up to three Demons and/or Vampires: You gain X life, destroy up to X target creatures you don&apos;t control, and put X +1/+1 counters on Simon Belmont, where X is the number of Demons and/or Vampires sacrificed this way.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/16.jpg" num="63">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB/R</manacost>
+				<cmc>3</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shulk, Glimpsing the Future</name>
+			<text>Haste, first strike
+At the beginning of your upkeep, if Shulk doesn&apos;t have a shield counter on him, put a shield counter on him.
+Remove a shield counter from Shulk: Counter target noncreature spell.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/17.jpg" num="62">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1WG/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Samus Aran, Hunter</name>
+			<text>Reach
+{3}: Put a charge counter on target artifact or creature.
+Remove three counters from Samus Aran: Samus Aran deals 4 damage to any target.
+Whenever Samus Aran is dealt combat damage, you may transform her. (She has to survive.)
+---
+(Back): Samus Aran, Zero Suit</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/18_front.jpg" num="61a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Samus Aran, Zero Suit</related>
+		</card>
+		<card>
+			<name>Samus Aran, Zero Suit</name>
+			<text>Haste
+Samus Aran gets +1/+1 for each different type of counter on her.
+Artifact and instant spells you cast cost {1} less to cast.
+Remove three counters from Samus Aran: Transform her.
+---
+(Front): Samus Aran, Hunter</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/18_back.jpg" num="61b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Mutant Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Samus Aran, Hunter</related>
+		</card>
+		<card>
+			<name>Ryu, Wandering Warrior</name>
+			<text>Modified creatures you control have double strike.
+Whenever an enchanted creature you control attacks, that creature gets +1/+1 until end of turn and you surveil 2.
+Threshold — Whenever Ryu attacks, he deals damage equal to his power to any target as long as at least seven cards are in your graveyard.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/19.jpg" num="60">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1GR/W</manacost>
+				<cmc>3</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Roy, Binding Blade</name>
+			<text>Rulebreaker — A deck with this commander can have permanent cards with activated abilities of any color identity and any basic land cards.
+Double strike
+{R}: Roy gets +1/+0 until end of turn. If this is the fourth time this ability has been activated this turn, destroy target creature.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/20.jpg" num="59">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rosalina and Luma</name>
+			<text>Flying
+When Rosalina and Luma enters, scry 1 and draw a card.
+At the beginning of each end step, you may exile a nonland permanent you control. If you do, return that card to the battlefield under your control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/21.jpg" num="58">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Avatar Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2UW/B</manacost>
+				<cmc>4</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Robin, Masterful Tactician</name>
+			<text>Prowess
+Magecraft — Whenever you cast or copy an instant or sorcery spell, the next Equip ability you activate this turn costs {1} less to activate.
+You may activate equip abilities at any time you could cast an instant.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/22.jpg" num="57">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1UW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ridley, Space Pirate</name>
+			<text>Flying, deathtouch
+Whenever you cast an artifact spell, you may pay 2 life. If you do, gain control of target artifact that player controls.
+Sacrifice two artifacts: Return Ridley from your graveyard to the battlefield tapped and transformed.
+---
+(Back): Meta Ridley, Risen</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/23_front.jpg" num="56a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3BU/R</manacost>
+				<cmc>5</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Meta Ridley, Risen</related>
+		</card>
+		<card>
+			<name>Meta Ridley, Risen</name>
+			<text>Flying
+Meta Ridley gets +1/+1 for each other artifact you control.
+Whenever Meta Ridley deals combat damage to a player, you gain control of up to two target artifacts that player controls.
+---
+(Front): Ridley, Space Pirate</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/23_back.jpg" num="56b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Artifact Creature — Alien Dragon Construct</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Ridley, Space Pirate</related>
+		</card>
+		<card>
+			<name>Richter Belmont, Magician</name>
+			<text>Demon, Human, and Vampire creatures you control get +1/+1 and have prowess.
+Whenever you cast an instant or sorcery, put a +1/+1 counter on each Demon, Human, and Vampire creature you control.
+At the beginning of your end step, if you control at least three Demon, Human, and Vampire creatures, draw two cards.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/24.jpg" num="55">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1UW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>R.O.B., Helpful Buddy</name>
+			<text>Vigilance, flying
+At the beginning of your upkeep, if you control at least three artifact tokens, create a token copy of R.O.B., except the token isn&apos;t legendary.
+{1}, {T}: Create a Clue or tapped Treasure token.
+{3}, {T}: Create a token copy of target nonlegendary artifact you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/25.jpg" num="78">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy</related>
+			<related count="1">Clue</related>
+			<related count="1">Treasure</related>
+		</card>
+		<card>
+			<name>Pyra, Graceful Savior</name>
+			<text>Trample
+Equipped creature gets +2/+2 and has trample.
+Whenever Pyra or equipped creature attacks, Pyra deals 3 damage to another target creature.
+Reconfigure {2}
+At the beginning of each end step, as long as Pyra is unattached, you may transform her.
+---
+(Back): Mythra, Pompous Blade</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/26_front.jpg" num="54a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Equipment Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>3R/W</manacost>
+				<cmc>4</cmc>
+				<colors>WR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Mythra, Pompous Blade</related>
+		</card>
+		<card>
+			<name>Mythra, Pompous Blade</name>
+			<text>Haste, first strike
+Equipped creature gets +1/+1 and has haste and first strike.
+Reconfigure {1}
+At the beginning of each upkeep, as long as Mythra is unattached, you may transform her.
+---
+(Front): Pyra, Graceful Savior</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/26_back.jpg" num="54b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Artifact Creature — Equipment Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Pyra, Graceful Savior</related>
+		</card>
+		<card>
+			<name>Pokemon Trainer, Adventurous // Capture</name>
+			<text>Rulebreaker — A deck with this commander can have Adventure, Lesson, and Trap cards of any color identity and any basic land cards.
+Whenever you cast an Adventure, Lesson, or Trap spell, draw a card.
+
+---
+
+Create a token copy of target creature card put into the graveyard from the battlefield this turn.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/27.jpg" num="53">SSC</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human // Instant</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR/G // 1U</manacost>
+				<cmc>4</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy</related>
+		</card>
+		<card>
+			<name>Pit, Helpful Angel</name>
+			<text>Flying
+Other Angel creatures you control get +1/+1.
+Whenever an Angel creature you control attacks, you may put a Lifelink counter on it. If you don&apos;t, draw a card.
+---
+(Back): Dark Pit, Chooses Fate</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/28_front.jpg" num="4a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Dark Pit, Chooses Fate</related>
+		</card>
+		<card>
+			<name>Dark Pit, Chooses Fate</name>
+			<text>Flying
+Other Angel creatures you control have Hexproof.
+Whenever an Angel creature you control attacks, you may put a Deathtouch counter on it. If you don&apos;t, surveil 2.
+---
+(Front): Pit, Helpful Angel</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/28_back.jpg" num="4b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Angel Illusion</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Pit, Helpful Angel</related>
+		</card>
+		<card>
+			<name>Pirahna Plant, Annoying</name>
+			<text>Reach, deathtouch
+Whenever this creature is blocked, create a Plant Villain token.
+Whenever you tap a forest or swamp, you may tap an untapped Plant or Villain creature you control. If you do, each opponent loses 1 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/29.jpg" num="52">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Plant Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Plant Villain SSC</related>
+		</card>
+		<card>
+			<name>Pikachu, Electric Mouse</name>
+			<text>Haste
+Whenever you cast an Instant or Sorcery spell, Pikachu deals 1 damage to each opponent.
+Whenever a creature you control with Haste enters, Pikachu deals 1 damage to each opponent.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/30.jpg" num="51">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elemental Mouse</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pichu, Electric Martyr</name>
+			<text>Haste
+Enrage — Whenever Pichu is dealt damage, put a +1/+1 counter on it.
+If a creature taking damage causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/31.jpg" num="50">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elemental Mouse</type>
+				<maintype>Creature</maintype>
+				<manacost>R/W</manacost>
+				<cmc>1</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Peach, Mushroom Royalty</name>
+			<text>Reach
+At the beginning of your upkeep, create a Food token.
+Sacrifice a token: Choose one —
+• Peach deals 2 damage to any target.
+• You gain 3 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/32.jpg" num="49">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Food</related>
+		</card>
+		<card>
+			<name>Palutena, Goddess</name>
+			<text>Hexproof, indestructible
+Whenever you cast a spell, you gain 1 life for each of that spells colors, then put a +1/+1 counter on another target creature you control.
+Whenever a creature or land you control enters, you gain 1 life and scry 1.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/33.jpg" num="48">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>2WG/U</manacost>
+				<cmc>4</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pac-Man, Pellet Eater</name>
+			<text>Haste
+Whenever a creature you control with haste attacks, you gain 1 life.
+At the beginning of each end step, if you gained at least four life this turn, put a -1/-1 counter on each creature target opponent controls.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/34.jpg" num="47">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Olimar, Stranded Captain</name>
+			<text>When Olimar enters, it becomes day.
+Whenever a land you control enters, create a Plant token. If you sacrificed an artifact this turn, create two of those tokens instead.
+At the beginning of your end step, if you control one hundred Plant creatures, you win the game.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/35.jpg" num="46">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>1UR/G</manacost>
+				<cmc>3</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Plant SSC</related>
+		</card>
+		<card>
+			<name>Ness, Boy Psychic</name>
+			<text>Flying, First strike
+{U}{R}{W}: Ness deals 3 damage to any target and you gain 3 life.
+Activated abilities of artifacts you control cost {1} less to activate. This effect can&apos;t reduce the mana in that cost to less than one mana.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/36.jpg" num="45">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Game &amp; Watch, Mister</name>
+			<text>Haste, Reach
+{2}: Choose one—
+• Game &amp; Watch deals 3 damage to target creature.
+• Game &amp; Watch deals 1 damage to each opponent.
+• Create a Food token.
+• Counter target activated or triggered ability.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/37.jpg" num="77">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Food</related>
+		</card>
+		<card>
+			<name>Steve, Blocky Adventurer</name>
+			<text>Haste
+Whenever an artifact or land you control enters, put a +1/+1 counter on Steve and create a tapped Treasure token.
+Activated abilities of artifacts and lands you control cost {1} less to activate for each untapped Treasure you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/38.jpg" num="66">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR/G</manacost>
+				<cmc>4</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Min Min, ARMS</name>
+			<text>Whenever Min Min enters, create two ARMS tokens. Attach those tokens to Min Min.
+Whenever a creature you control attacks, if it has at least two Equipment attached to it, draw a card and create a token copy of target nontoken Equipment.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/39.jpg" num="44">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>0/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="2">ARMS SSC</related>
+			<related count="1">Copy</related>
+		</card>
+		<card>
+			<name>Mewtwo, Experiment</name>
+			<text>Prowess
+{1}{W}{U}, {T}: Return target noncreature spell to its owner&apos;s hand. This ability can&apos;t be countered.
+{1}{W}{B}, {T}: Exile target permanent with mana value 4 or greater. That permanent&apos;s controller draws a card.
+{1}{U}{B}, {T}: Target player mills ten cards.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/40.jpg" num="43">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant</type>
+				<maintype>Creature</maintype>
+				<manacost>2UW/B</manacost>
+				<cmc>4</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Meta Knight, Starfallen</name>
+			<text>Flying, Double strike
+Whenever a creature you control becomes blocked, a creature you control fights another creature, or you cast a battle spell, each opponent loses 1 life and you gain 1 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/41.jpg" num="42">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Nightmare Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB/R</manacost>
+				<cmc>3</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mega Man, Robot Hero</name>
+			<text>Reach
+At the beginning of your end step, choose one—
+• Create a 0/0 colorless Construct artifact creature token with &quot;This creature gets +1/+1 for each artifact you control.&quot;
+• Create a Junk token.
+• Create a Map token.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/42.jpg" num="41">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2RW/U</manacost>
+				<cmc>4</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Construct SSC</related>
+			<related count="1">Junk</related>
+			<related count="1">Map</related>
+		</card>
+		<card>
+			<name>Marth, Hero King</name>
+			<text>Rulebreaker — A deck with this commander can have Equipment cards and Ally, Hero, Mount, Ranger, Soldier, Warrior, and Wizard creature cards of any color identity and any basic land cards.
+First strike
+{T}: Add one mana of any color. Spend this mana only to cast Ally, Equipment, Hero, Mount, Ranger, Warrior, and Wizard spells.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/43.jpg" num="3">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lucina, Time Warrior</name>
+			<text>Haste, First strike
+Whenever Lucina attacks, you may attach target Equipment you control to her.
+Whenever another creature you control with toughness 1 enters, draw a card.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/44.jpg" num="2">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lucas, Twin Psychic</name>
+			<text>Haste, prowess
+Whenever you cast an instant or sorcery, draw a card. You may put a land card from your hand onto the battlefield tapped.
+Instant and sorcery spells you cast cost {1} less for each other spell you&apos;ve cast this turn.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/45.jpg" num="40">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR/G</manacost>
+				<cmc>4</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lucario, Aura Warrior</name>
+			<text>Flash
+Whenever a creature you control is dealt damage, put a +1/+1 counter on it.
+Remove two +1/+1 counters from a creature you control: Choose one—
+• Counter target noncreature spell.
+• Regenerate target creature.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/46.jpg" num="39">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dog Beast Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Little Mac, Fearsome Fighter</name>
+			<text>Haste, trample
+Whenever a creature you control with haste attacks, put a +1/+1 counter on that creature.
+Remove three +1/+1 counters from Little Mac: He fights target creature an opponent controls.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/47.jpg" num="38">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Fighter</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Link, Hero of the Wilds</name>
+			<text>Reach, First strike
+Spells you cast have convoke and improvise.
+Whenever you cast a historic spell, draw a card and gain 2 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/48.jpg" num="37">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Warrior Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2WG/U</manacost>
+				<cmc>4</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kirby, Star Warrior</name>
+			<text>Flying
+{3}: Kirby becomes a copy of target creature or planeswalker except it has this ability. If it becomes a planeswalker this way, put two loyalty counters on it.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/49.jpg" num="36">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Nightmare Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/UR/G</manacost>
+				<cmc>3</cmc>
+				<colors>WURG</colors>
+				<coloridentity>WURG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>King K. Rool</name>
+			<text>Reach, trample
+Other Beast, Insect, and Lizard creatures you control get +1/+1, have trample, and are Minions in addition to their other types.
+Whenever a Minion you control enters, each opponent loses 1 life and you draw a card.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/50.jpg" num="35">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Lizard Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>3GU/B</manacost>
+				<cmc>5</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>King Dedede, Spoiled King</name>
+			<text>Reach, trample
+Whenever King Dedede enters or attacks, create a Food token.
+Activated abilities of artifact tokens you control cost {1} less to activate.
+Sacrifice an artifact token: King Dedede deals 3 damage to target tapped creature.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/51.jpg" num="34">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Bird Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>4U/B</manacost>
+				<cmc>5</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Food</related>
+		</card>
+		<card>
+			<name>Ken, Promised Rival</name>
+			<text>Ken enters tapped.
+Last strike
+Instant spells you cast cost {1} less to cast for each attacking creature you control.
+Whenever a creature you control fights another creature or is blocked, each opponent loses 1 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/52.jpg" num="33">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<cipt>1</cipt>
+		</card>
+		<card>
+			<name>Joker, Student by Day</name>
+			<text>Soulbond
+As long as Joker is paired with another creature, each paired creature you control gets +1/+1 and has prowess.
+Partner with Aresene, Sea of thy Soul</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/53.jpg" num="32">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB/R</manacost>
+				<cmc>3</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jigglypuff, Sleeping Terror</name>
+			<text>Flying
+At the beginning of your upkeep, put a stun counter on Jigglypuff and target nonland permanent.
+{T}: You may remove any number of counters from Jigglypuff. If you do, destroy target nonland permanent with mana value less than or equal to the number of counters removed this way.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/54.jpg" num="5">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Isabelle, Assistant Mayor</name>
+			<text>Whenever you create a token, create a token copy of that token. This ability triggers only once each turn.
+{3}: Choose one—
+• Create a Food token.
+• Create a 1/1 green Plant creature token with reach.
+• Create a token copy of target token.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/55.jpg" num="31">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dog Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1GR/W</manacost>
+				<cmc>3</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy</related>
+			<related count="1">Food</related>
+			<related count="1">Plant SSC</related>
+		</card>
+		<card>
+			<name>Inkling, Squid Kid</name>
+			<text>Haste
+Whenever an Octopus or Squid you control attacks, put a paint counter on target nonland permanent an opponent controls.
+Whenever an opponent takes damage, that player loses 1 life for each nonland permanent they control with a paint counter on it.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/56.jpg" num="30">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Squid Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>RG/U</manacost>
+				<cmc>2</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Incineroar, Fiery Wrestler</name>
+			<text>Menace
+Whenever Incineroar fights or is dealt damage, put a +1/+1 counter on it.
+Whenever a creature you control fights, draw a card.
+{T}: Incineroar fights target creature you don&apos;t control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/57.jpg" num="29">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elemental Cat Fighter</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/R</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ike, Radiant Hero</name>
+			<text>Rulebreaker — A deck with this commander can have creature cards with Flying of any color identity and any land cards.
+Reach, Trample
+Whenever a creature with Flying dies, you draw a card.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/58.jpg" num="28">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3R/G</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ice Climbers, Twin Climbers</name>
+			<text>When Ice Climbers enters, create a token copy of it, except the token isn&apos;t legendary.
+{T}: Draw a card and put a stun counter on target nonland permanent.
+Tap any number of untapped creatures you control: Copy target spell with mana value less than or equal to the number of creatures tapped this way. You may choose new targets for the copy.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/59.jpg" num="27">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy</related>
+		</card>
+		<card>
+			<name>Hero, Questing</name>
+			<text>Rulebreaker — A deck with this commander can have Hero creature cards of any color identity and any basic land cards.
+Whenever a Hero you control attacks, venture into the dungeon.
+Whenever you complete a dungeon, you may cast a spell from your hand without paying its mana cost.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/60.jpg" num="1">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Greninja, Sneaky Frog</name>
+			<text>Prowess, shadow
+Whenever a Ninja you control enters, surveil 2.
+Whenever a Ninja you control deals combat damage to a player, you may return a creature or land card from your graveyard to your hand.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/61.jpg" num="26">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Frog Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU/B</manacost>
+				<cmc>3</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ganondorf, Demon King</name>
+			<text>Prowess, Deathtouch
+Whenever you cast an Instant or Sorcery spell, Ganondorf deals 2 damage to each opponent. If this is the third time this ability has triggered this turn, you may cast a Demon or Villain creature spell from your hand without paying its mana cost.
+When Ganondorf dies, return him to the battlefield tapped and transformed.
+---
+(Back): Ganon</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/62_front.jpg" num="25a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Demon Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/R</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Ganon</related>
+		</card>
+		<card>
+			<name>Ganon</name>
+			<text>Deathtouch, Trample
+Whenever Ganon attacks, destroy target permanent an opponent controls. That permanent&apos;s controller draws a card.
+---
+(Front): Ganondorf, Demon King</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/62_back.jpg" num="25b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Demon Noble</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>7/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Ganondorf, Demon King</related>
+		</card>
+		<card>
+			<name>Fox McCloud, Starfox</name>
+			<text>Haste
+At the beginning of your upkeep, create a Pilot token.
+Instant, Spacecraft, and Vehicle spells you cast cost {1} less to cast for each Planet you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/63.jpg" num="24">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Fox Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Pilot SSC</related>
+		</card>
+		<card>
+			<name>Falco Lombardi, Ace Pilot</name>
+			<text>Haste, Flying
+Falco Lombardi saddles Mounts and crews Vehicles as though his power were 2 greater.
+Whenever you cast an Instant or Vehicle spell, draw a card.
+Whenever an artifact or creature you control with Flying enters, draw a card.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/64.jpg" num="23">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Bird Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Duck Hunt, Squaded Up</name>
+			<text>When Duck Hunt enters, create a Bird token.
+Reach
+Whenever another Bird or Dog you control enters, draw a card.
+Whenever a Bird, Dog, or Human creature you control attacks, put a +1/+1 counter on it.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/65.jpg" num="22">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dog Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2WG/U</manacost>
+				<cmc>4</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Bird SSC</related>
+		</card>
+		<card>
+			<name>Donkey Kong, Jungle Warrior</name>
+			<text>Donkey Kong enters tapped.
+Trample, Double strike
+When Donkey Kong enters, draw a card.
+Foods you control are Treasures in addition to their other types and have &quot;{T}, Sacrifice this permanent: Add one mana of any color.&quot;</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/66.jpg" num="6">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Monkey Hero Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<cipt>1</cipt>
+		</card>
+		<card>
+			<name>Doctor Mario, Merciful Hero</name>
+			<text>Menace
+Whenever Doctor Mario attacks and at the beginning of your upkeep, create a tapped Food token.
+Whenever you gain life, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/67.jpg" num="21">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Doctor</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Food</related>
+		</card>
+		<card>
+			<name>Diddy Kong, Rocking Chimp</name>
+			<text>Haste, Reach
+Whenever a nontoken Equipment you control enters, create a token copy of it.
+Whenever a land you control enters, you may attach target Equipment you control to target creature.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/68.jpg" num="20">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Monkey</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy</related>
+		</card>
+		<card>
+			<name>Dark Samus, Hybrid Construct</name>
+			<text>Flying, deathtouch
+Instant and Sorcery spells you cast have deathtouch.
+Artifact spells you cast cost {1} less for each creature that died this turn.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/69.jpg" num="19">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Mutant Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1RU/B</manacost>
+				<cmc>3</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Daisy, Flower Princess</name>
+			<text>Flying
+Whenever Daisy attacks, create a Food token.
+Sacrifice three tokens: Choose one—
+• Put two +1/+1 counters on Daisy.
+• Destroy target tapped creature.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/70.jpg" num="18">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Food</related>
+		</card>
+		<card>
+			<name>Corrin, Amnesic Dragon</name>
+			<text>First strike
+Whenever a Dragon you control enters, put a +1/+1 counter on Corrin.
+Magecraft — Whenever you cast or copy an instant or sorcery spell, put a +1/+1 counter on each creature you control.
+Remove six +1/+1 counters from Corrin: Transform them.
+---
+(Back): The Feral Dragon</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/71_front.jpg" num="17a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>1UW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">The Feral Dragon</related>
+		</card>
+		<card>
+			<name>The Feral Dragon</name>
+			<text>Flying
+Noncreature spells you cast cost {1} less to cast for each Dragon you control with a +1/+1 counter on it.
+When The Feral Dragon dies, return it to the battlefield under your control tapped and transformed at the beginning of your next upkeep.
+---
+(Front): Corrin, Amnesic Dragon</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/71_back.jpg" num="17b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Corrin, Amnesic Dragon</related>
+		</card>
+		<card>
+			<name>Cloud Strife, Light Seeker</name>
+			<text>Reach, first strike
+Equip abilities you activate cost {1} less to activate.
+Whenever you cast a noncreature spell, choose one—
+• Put a +1/+1 counter on target creature.
+• You gain 2 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/73.jpg" num="16">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/B</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chrom, Burdened Prince</name>
+			<text>Rulebreaker — A deck with this commander can have artifact, Ally creature, and enchantment cards of any color identity and any basic land cards.
+Trample
+Chrom gets +1/+1 for each Ally and Equipment you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/74.jpg" num="15">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Ally Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/U</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Captain Falcon, Phoenix</name>
+			<text>Creatures you control have Haste.
+At the beginning of your upkeep, target Vehicle you control becomes a creature in addition to its other types until end of turn.
+Whenever a creature you control deals combat damage to a player, you may destroy up to one target creature that was dealt damage this turn.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/75.jpg" num="14">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Byleth, Hearing Gods</name>
+			<text>First strike
+At the beginning of each end step, if you cast a creature spell and an Equipment spell this turn, put a +1/+1 counter on up to two target creatures.
+Remove two counters from Byleth: Transform them. Activate this ability only if Byleth is equipped.
+---
+(Back): Byleth, Enlightened One</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/76_front.jpg" num="13a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR/G</manacost>
+				<cmc>4</cmc>
+				<colors>URG</colors>
+				<coloridentity>WURG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Byleth, Enlightened One</related>
+		</card>
+		<card>
+			<name>Byleth, Enlightened One</name>
+			<text>First strike, lifelink
+Whenever a nontoken creature or Equipment you control enters, add one mana of any color and you gain 2 life.
+Sacrifice four Equipments: Put a first strike, menace, trample, and vigilance counter on each creature you control.
+---
+(Front): Byleth, Hearing Gods</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/76_back.jpg" num="13b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Human God Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WURG</colors>
+				<coloridentity>WURG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Byleth, Hearing Gods</related>
+		</card>
+		<card>
+			<name>Bowser, King of Koopas</name>
+			<text>Trample, Double strike
+At the beginning of each upkeep, create a 3/3 black and green Turtle Minion creature token with Defender.
+When Bowser dies, return him to the battlefield transformed at the beginning of the next end step.
+---
+(Back): Giga Bowser</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/77_front.jpg" num="12a">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>kkLegendary Creature — Turtle Noble Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3RB/G</manacost>
+				<cmc>5</cmc>
+				<colors>BRG</colors>
+				<coloridentity>BRG</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Turtle Minion SSC</related>
+			<related attach="transform">Giga Bowser</related>
+		</card>
+		<card>
+			<name>Giga Bowser</name>
+			<text>Reach, Menace, Trample, Double strike
+If Giga Bowser is blocked by at least two creatures, untap him and remove him from combat.
+---
+(Front): Bowser, King of Koopas</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/77_back.jpg" num="12b">SSC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Giga Turtle Villain</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>BRG</colors>
+				<coloridentity>BRG</coloridentity>
+				<pt>8/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Turtle Minion SSC</related>
+			<related attach="transform">Bowser, King of Koopas</related>
+		</card>
+		<card>
+			<name>Bowser Jr., Mechanized Son</name>
+			<text>Bowser Jr. saddles Mounts and crews Vehicles as though his power were 2 greater.
+Whenever a Vehicle is crewed, create a Construct Minion token.
+Vehicle spells you cast have improvise.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/78.jpg" num="11">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Turtle Pilot Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1BU/R</manacost>
+				<cmc>3</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Construct Minion SSC</related>
+		</card>
+		<card>
+			<name>Bayonetta, Merciful Witch</name>
+			<text>Haste, prowess, deathtouch
+Whenever you cast a noncreature spell, put a time counter on Bayonetta.
+Remove X time counters from Bayonetta: Untap X target lands you control. If X is seven or more, take an extra turn after this one. This ability can&apos;t be activated during extra turns.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/79.jpg" num="10">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>1BW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Banjo and Kazooie</name>
+			<text>Flying, trample
+Whenever another Bear you control enters, put a flying counter on it.
+Whenever another Bird you control enters, put a trample counter on it.
+Tap an untapped Bear and Bird you control: Put a +1/+1 counter on each Bear and Bird creature you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/80.jpg" num="9">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Bear Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2GR/W</manacost>
+				<cmc>4</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Arsene, Sea of thy Soul</name>
+			<text>As an additional cost to cast Arsene, tap an untapped creature you control.
+Soulbond
+As long as Arsene is paired with another creature, each paired creature you control gets +1/+1 and has deathtouch.
+Partner with Joker, Student by Day</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/81.jpg" num="8">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Construct Minion SSC</name>
+			<text>Menace</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/88.jpg" num="2">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Construct Minion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>ARMS SSC</name>
+			<text>Equipped creature gets +2/+0 and has reach.
+Equip {1}</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/91.jpg" num="7">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Bird SSC</name>
+			<text>Flying</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/92.jpg" num="1">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Turtle Minion SSC</name>
+			<text>Defender</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/93.jpg" num="6">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Turtle Minion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Construct SSC</name>
+			<text>This creature gets +1/+1 for each artifact you control.</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/94.jpg" num="8">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Plant SSC</name>
+			<text></text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/95.jpg" num="4">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Plant</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Plant Villain SSC</name>
+			<text>Reach, deathtouch</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SSC-files/img/96.jpg" num="5">SSC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Plant Villain</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
