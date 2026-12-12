@@ -1,0 +1,376 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>SLSA</name>
+			<longname>Secret Lair: Sonic Adventure 2</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-12</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Sonic, World&apos;s Fastest</name>
+			<text>Haste
+Whenever Sonic attacks or is dealt combat damage, create a Treasure token.
+Sacrifice seven Treasures: Transform Sonic.
+---
+(Back): Super Sonic, Chaos Hero</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/0_front.jpg" num="3a">SLSA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Hedgehog Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Super Sonic, Chaos Hero</related>
+		</card>
+		<card>
+			<name>Super Sonic, Chaos Hero</name>
+			<text>Haste, flying, first strike
+Whenever a creature you control attacks or is dealt combat damage, create a Treasure token.
+---
+(Front): Sonic, World&apos;s Fastest</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/0_back.jpg" num="3b">SLSA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Hedgehog Avatar Hero</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Sonic, World&apos;s Fastest</related>
+		</card>
+		<card>
+			<name>Shadow, Confused Villain</name>
+			<text>Flash
+You may cast artifact spells as though they had flash.
+Whenever a nontoken artifact enters during an opponents turn, draw a card and create a Treasure token.
+Sacrifice seven Treasures: Transform Shadow.
+---
+(Back): Hyper Shadow, Chaos Savior</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/2_front.jpg" num="10a">SLSA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Hedgehog Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Hyper Shadow, Chaos Savior</related>
+		</card>
+		<card>
+			<name>Hyper Shadow, Chaos Savior</name>
+			<text>Flying, first strike
+Hyper Shadow gets +1/+0 for each legendary artifact you control.
+Whenever a nontoken artifact enters, draw a card and create a Treasure token.
+---
+(Front): Shadow, Confused Villain</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/2_back.jpg" num="10b">SLSA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Hedgehog Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Shadow, Confused Villain</related>
+		</card>
+		<card>
+			<name>Tails, Tornado Pilot</name>
+			<text>Flying
+Tails saddles Mounts and crews Vehicles as though his power was 2 greater.
+At the beginning of combat on your turn, up to two target Vehicles you control become creatures in addition to their other types until end of turn.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/4.jpg" num="11">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Fox Pilot Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Knuckles, Treasure Hunter</name>
+			<text>First strike, trample
+Whenever Knuckles deals combat damage to a player, he explores. If you reveal a nonland card this way, create a Treasure token.
+Sacrifice three Treasures: Search your library for a land card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/5.jpg" num="8">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Echidna Warrior Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1RG</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. Eggman, Evil Scientist</name>
+			<text>Affinity for Villains (This spell costs {1} less to cast for each Villain you control.)
+Vehicle spells you cast have affinity for Villains.
+Whenever a Villain crews a Vehicle you control, each opponent loses 2 life and mills two cards.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/6.jpg" num="13">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>2UB/R</manacost>
+				<cmc>4</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rouge, Government Spy</name>
+			<text>Flying, skulk
+Whenever Rouge deals combat damage to a player, you gain control of up to two token artifacts that player controls.
+Whenever a player sacrifices a token artifact, you may surveil 2.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/7.jpg" num="9">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Bat Rogue Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tornado III</name>
+			<text>Flying, trample
+As long as Tornado III is a creature, whenever a Vehicle you control attacks, you scry 1 and draw a card.
+Crew 3</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/8.jpg" num="12">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Eggwalker</name>
+			<text>Menace, deathtouch
+As long as Eggwalker is a creature, 
+Crew 3</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/9.jpg" num="7">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2BR</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Space Colony ARK</name>
+			<text>When Space Colony ARK enters, for each opponent, destroy target nonbasic land that player controls.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+[level 7+] At the beginning of your end step, for each opponent, destroy target nonbasic land that player controls.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/10.jpg" num="15">SLSA</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>7</manacost>
+				<cmc>7</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Chao</name>
+			<text>Other creatures you control get +0/+1.</text>
+			<set rarity="common" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/11.jpg" num="1">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Chao</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hero Chao</name>
+			<text>Flying
+Other creatures you control have flying.</text>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/12.jpg" num="2">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Chao Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Chao</name>
+			<text>Menace
+Other creatures you control have menace.</text>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/13.jpg" num="4">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Chao Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dark Chao Walker</name>
+			<text>Deathtouch
+Whenever this Vehicle attacks, put a -1/-1 counter on target untapped creature you don&apos;t control.
+Crew 1</text>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/14.jpg" num="5">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Chao Walker</name>
+			<text>Lifelink
+Whenever this Vehicle attacks, put a +1/+1 counter on target tapped creature you control.
+Crew 1</text>
+			<set rarity="uncommon" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/15.jpg" num="14">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Biolizard</name>
+			<text>When The Biolizard enters, create a colorless artifact Equipment token named Life Support with &quot;Pay 2 life: Put a +1/+1 counter on equipped creature.&quot; and Equip—Pay 4 life.
+Menace, trample
+When The Biolizard dies, you may sacrifice an equipment that was attached to it. If you do, return it from your graveyard to the battlefield transformed.
+---
+(Back): The Finalhazard</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/16_front.jpg" num="6a">SLSA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Lizard Mutant</type>
+				<maintype>Creature</maintype>
+				<manacost>2BGU</manacost>
+				<cmc>5</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">The Finalhazard</related>
+		</card>
+		<card>
+			<name>The Finalhazard</name>
+			<text>Flying, menace, trample
+Whenever The Finalhazard attacks and is unblocked, destroy target nonbasic land defending player controls.
+---
+(Front): The Biolizard</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/16_back.jpg" num="6b">SLSA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Artifact Creature — Lizard Mutant</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">The Biolizard</related>
+		</card>
+		<card>
+			<name>Life Support SLSA</name>
+			<text>Pay 2 life: Put a +1/+1 counter on equipped creature.
+Equip—Pay 4 life</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/SLSA-files/img/18.jpg" num="1">SLSA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

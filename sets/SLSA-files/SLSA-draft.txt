@@ -1,0 +1,237 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Sonic, World's Fastest",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Hedgehog Hero",
+			"collector_number": "3",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SLSA-files/img/0_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/0_front.jpg"
+			}
+		},
+		{
+			"name": "Shadow, Confused Villain",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Legendary Creature — Hedgehog Villain",
+			"collector_number": "10",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SLSA-files/img/2_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/2_front.jpg"
+			}
+		},
+		{
+			"name": "Tails, Tornado Pilot",
+			"rarity": "rare",
+			"mana_cost": "{W}{U}",
+			"type": "Legendary Creature — Fox Pilot Hero",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/4.jpg"
+			}
+		},
+		{
+			"name": "Knuckles, Treasure Hunter",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Legendary Creature — Echidna Warrior Hero",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Dr. Eggman, Evil Scientist",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{B/R}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Rouge, Government Spy",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Legendary Creature — Bat Rogue Villain",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Tornado III",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Artifact — Vehicle",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "Eggwalker",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{R}",
+			"type": "Legendary Artifact — Vehicle",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Space Colony ARK",
+			"rarity": "mythic",
+			"mana_cost": "{7}",
+			"type": "Legendary Artifact — Spacecraft",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Chao",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Creature — Chao",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Hero Chao",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Chao Hero",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/12.jpg"
+			}
+		},
+		{
+			"name": "Dark Chao",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Chao Villain",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/13.jpg"
+			}
+		},
+		{
+			"name": "Dark Chao Walker",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/14.jpg"
+			}
+		},
+		{
+			"name": "Chao Walker",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/15.jpg"
+			}
+		},
+		{
+			"name": "The Biolizard",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{G}{U}",
+			"type": "Legendary Creature — Lizard Mutant",
+			"collector_number": "6",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/SLSA-files/img/16_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/16_front.jpg"
+			}
+		},
+		{
+			"name": "Life Support",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Artifact — Equipment",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/SLSA-files/img/18.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Sonic, World's Fastest
+	1 Shadow, Confused Villain
+	2 Tails, Tornado Pilot
+	2 Knuckles, Treasure Hunter
+	2 Dr. Eggman, Evil Scientist
+	2 Rouge, Government Spy
+	2 Tornado III
+	2 Eggwalker
+	1 Space Colony ARK
+	1 The Biolizard
+[uncommon(3)]
+	4 Hero Chao
+	4 Dark Chao
+	4 Dark Chao Walker
+	4 Chao Walker
+[common(6)]
+	8 Chao
+[common | masterpiece(1)]
+	8 Chao
+[foil(1)]
+	1 Sonic, World's Fastest
+	1 Shadow, Confused Villain
+	2 Tails, Tornado Pilot
+	2 Knuckles, Treasure Hunter
+	2 Dr. Eggman, Evil Scientist
+	2 Rouge, Government Spy
+	2 Tornado III
+	2 Eggwalker
+	1 Space Colony ARK
+	12 Chao
+	6 Hero Chao
+	6 Dark Chao
+	6 Dark Chao Walker
+	6 Chao Walker
+	1 The Biolizard
+[wildcard(1)]
+	4 Sonic, World's Fastest
+	4 Shadow, Confused Villain
+	7 Tails, Tornado Pilot
+	7 Knuckles, Treasure Hunter
+	7 Dr. Eggman, Evil Scientist
+	7 Rouge, Government Spy
+	7 Tornado III
+	7 Eggwalker
+	4 Space Colony ARK
+	6 Chao
+	15 Hero Chao
+	15 Dark Chao
+	15 Dark Chao Walker
+	15 Chao Walker
+	4 The Biolizard

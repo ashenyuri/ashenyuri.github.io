@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "SLSA",
+            "set_name": "Secret Lair: Sonic Adventure 2",
+            "formats": "Custom, Standard, Modern, Commander, Limited"
+        },
+        {
             "set_code": "SSC",
             "set_name": "Super Smash Commander",
             "formats": "Custom, Standard, Modern, Commander, Limited"
