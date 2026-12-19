@@ -8,7 +8,7 @@
         {
             "set_code": "SSC",
             "set_name": "Super Smash Commander",
-            "formats": "Custom, Standard, Modern, Commander, Limited"
+            "formats": "custom, standard, modern, commander, limited"
         },
         {
             "set_code": "ZMM",

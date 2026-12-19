@@ -1,4 +1,470 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Plant Army added.
+Treasure added.
+Food added.
+Copy added.
+Pilot added.
+Junk added.
+Map added.
+
+The King of Red Lions removed.
+
+Zelda, Princess of Wisdom
+
+Young Link
+
+Yoshi, Friend of Mario
+pt: 2/2 => 2/1
+
+Wii Fit Trainer, Fitness
+pt: 2/3 => 1/2
+
+Wario, Loathsome Biker
+rules_text: Trample
+{BG}, Sacrifice another nonland permanent: For each opponent, put an odor counter on up to one target nonland permanent that player controls.
+At the beginning of your upkeep, for each opponent, that player loses life equal to the number of permanents with counters on them they control. => Trample
+{BG}, Sacrifice another nonland permanent: For each opponent, put an odor counter on up to one target nonland permanent that player controls.
+At the beginning of your upkeep, for each opponent, that player loses life equal to the number of differently named counters on permanents they control.
+
+Villager, Mayor of the Town
+rules_text: Haste, reach, vigilance
+Whenever Villager attacks or blocks, create a Plant token.
+Sacrifice three tokens: Choose one—
+• Destroy target creature with flying.
+• You gain 4 life.
+• Put a +1/+1 counter on each creature you control. => Haste, reach
+Whenever Villager attacks or blocks, create a 1/1 green Plant creature token with reach.
+Sacrifice three tokens: Choose one—
+• Destroy target creature with flying.
+• Creatures you control get +1/+1 until end of turn.
+
+Toon Link, Cartoon Hero
+cost: {W}{GU} => {1}{W}{GU}
+rules_text: Reach
+When Toon Link enters, create The King of Red Lions token.
+Whenever a creature you control crews a vehicle or is targeted by an equip ability, put a +1/+1 counter on that creature and you draw a card. This ability triggers only once each turn. => Whenever a historic permanent or nonbasic land you control enters, draw a card.
+Whenever you activate your first crew ability each turn, you may put a land card from your hand onto the battlefield tapped.
+pt: 2/1 => 1/2
+
+Terry, King of Fighters
+rules_text: [i]Rulebreaker[/i] — A deck with this commander can have creature cards of any color identity and any basic lands.
+Whenever Terry enters or attacks, put a fighter counter on target creature you control. It's a Fighter in addition to its other types for as long as it has a fighter counter on it.
+Other fighters you control have first strike, menace, and reach. => [i]Rulebreaker[/i] — A deck with this commander can have creature cards of any color identity and any basic lands.
+Creatures you control get +1/+1 and have menace and reach.
+pt: 3/2 => 2/1
+
+Super Mario, Smasher
+rules_text: Reach
+Whenever Super Mario is dealt damage, you may remove a counter from him. If you do, prevent that damage.
+Whenever you cast a noncreature spell, put a +1/+1 counter on target creature you control. => Reach
+Whenever Super Mario is dealt damage, you may remove a counter from him. If you do, prevent that damage.
+Whenever Super Mario is targeted by a noncreature spell, put a +1/+1 counter on target creature you control.
+pt: 2/3 => 1/2
+
+Super Luigi, Timid Brother
+
+Sonic, Speedy Savior
+rules_text: Flash
+Haste
+Whenever Sonic deals combat damage or is dealt combat damage, create a tapped Treasure token.
+Whenever Sonic is dealt combat damage, you may sacrifice an untapped Treasure. If you do, regenerate him.
+Sacrifice seven Treasures: Transform Sonic. => Flash
+Haste
+Whenever Sonic deals combat damage or is dealt combat damage, create a tapped Treasure token.
+Sacrifice seven Treasures: Transform Sonic.
+pt: 2/2 => 2/1
+
+Solid Snake, War-torn Clone
+rules_text: Skulk, Deathtouch
+Sacrifice an Equipment attached to Solid Snake: Destroy target nonland permanent.
+Whenever you an Equipment you control enters or you sacrifice a permanent, you draw a card and lose 1 life. => Skulk
+Sacrifice an Equipment attached to Solid Snake: Destroy target nonland permanent.
+Whenever an Equipment you control enters or you sacrifice a permanent, you draw a card and lose 1 life.
+pt: 2/1 => 1/2
+
+Simon Belmont, Hunter
+rules_text: Each Demon, Human, and Vampire you control gets +1/+1 and has vigilance.
+Sacrifice up to three Demons and/or Vampires: You gain X life, destroy up to X target creatures you don't control, and put X +1/+1 counters on Simon Belmont, where X is the number of Demons and/or Vampires sacrificed this way. => Each Demon, Human, and Vampire you control gets +1/+1 and has vigilance.
+Sacrifice a Demon or Vampire: Put a +1/+1 counter on Simon Belmont and draw a card.
+
+Shulk, Glimpsing the Future
+pt: 3/2 => 2/2
+
+Samus Aran, Hunter
+
+Ryu, Wandering Warrior
+rules_text: Modified creatures you control have double strike.
+Whenever an enchanted creature you control attacks, that creature gets +1/+1 until end of turn and you surveil 2.
+[i]Threshold[/i] — Whenever Ryu attacks, he deals damage equal to his power to any target as long as at least seven cards are in your graveyard. => Modified creatures you control have double strike.
+Whenever an enchanted creature you control attacks, that creature gets +1/+1 until end of turn.
+[i]Threshold[/i] — Whenever Ryu attacks, he deals damage equal to his power to any target as long as at least seven cards are in your graveyard.
+pt: 2/2 => 2/1
+
+Rosalina and Luma
+rules_text: Flying
+When Rosalina and Luma enters, scry 1 and draw a card.
+At the beginning of each end step, you may exile a nonland permanent you control. If you do, return that card to the battlefield under your control. => Flying
+When Rosalina and Luma enters, scry 1 and draw a card.
+Whenever Rosalina and Luma attacks, you may exile a nonland permanent you control. If you do, return that card to the battlefield under your control.
+pt: 3/3 => 2/3
+
+Robin, Masterful Tactician
+pt: 2/3 => 2/2
+
+Ridley, Space Pirate
+rules_text: Flying, deathtouch
+Whenever you cast an artifact spell, you may pay 2 life. If you do, gain control of target artifact that player controls.
+Sacrifice two artifacts: Return Ridley from your graveyard to the battlefield tapped and transformed. => Flying, deathtouch
+Whenever you cast an artifact spell, you may pay 1 life. If you do, gain control of target artifact an opponent controls.
+Sacrifice two artifacts: Return Ridley from your graveyard to the battlefield tapped and transformed.
+
+Richter Belmont, Magician
+rules_text: Demon, Human, and Vampire creatures you control get +1/+1 and have prowess.
+Whenever you cast an instant or sorcery, put a +1/+1 counter on each Demon, Human, and Vampire creature you control.
+At the beginning of your end step, if you control at least three Demon, Human, and Vampire creatures, draw two cards. => Demon, Human, and Vampire creatures you control get +1/+1 and have prowess.
+Whenever you cast an instant or sorcery, reveal the top card of your library. If it's a Demon, Human, or Vampire card, draw two cards.
+
+R.O.B., Helpful Buddy
+rules_text: Vigilance, flying
+At the beginning of your upkeep, if you control at least three artifact tokens, create a token copy of R.O.B., except the token isn't legendary.
+{1}, {T}: Create a Clue or tapped Treasure token.
+{3}, {T}: Create a token copy of target nonlegendary artifact you control. => Vigilance, flying
+{1}, {T}: Create a Clue or tapped Treasure token.
+{3}, {T}: Create a token copy of target nonlegendary artifact you control.
+
+Pyra, Graceful Savior
+rules_text: Trample
+Equipped creature gets +2/+2 and has trample.
+Whenever Pyra or equipped creature attacks, Pyra deals 3 damage to another target creature.
+Reconfigure {2}
+At the beginning of each end step, as long as Pyra is unattached, you may transform her. => Trample
+Equipped creature gets +2/+2 and has trample.
+Whenever Pyra or equipped creature attacks, Pyra deals 2 damage to another target creature.
+Reconfigure {2}
+At the beginning of each end step, as long as Pyra is unattached, you may transform her.
+
+Pokemon Trainer, Adventurous
+pt: 1/1 => 1/2
+
+Pit, Helpful Angel
+rules_text: Flying
+Other Angel creatures you control get +1/+1.
+Whenever an Angel creature you control attacks, you may put a Lifelink counter on it. If you don't, draw a card. => Flying
+Other Angels you control get +1/+1.
+Whenever an Angel you control attacks, you may put a lifelink counter on it. If you don't, draw a card.
+
+Pirahna Plant, Annoying
+rules_text: Reach, deathtouch
+Whenever this creature is blocked, create a Plant Villain token.
+Whenever you tap a forest or swamp, you may tap an untapped Plant or Villain creature you control. If you do, each opponent loses 1 life. => Reach, deathtouch
+Whenever this creature is blocked, create a 1/1 black and green Plant Villain creature token with reach and deathtouch.
+Whenever you tap a forest or swamp, you may tap an untapped Plant or Villain you control. If you do, each opponent loses 1 life.
+pt: 1/2 => 1/1
+
+Pikachu, Electric Mouse
+rules_text: Haste
+Whenever you cast an Instant or Sorcery spell, Pikachu deals 1 damage to each opponent.
+Whenever a creature you control with Haste enters, Pikachu deals 1 damage to each opponent. => Haste
+Whenever you cast an instant or sorcery spell, Pikachu deals 1 damage to each opponent.
+Whenever a creature you control with haste enters, Pikachu deals 1 damage to each opponent.
+pt: 2/1 => 1/1
+
+Pichu, Electric Martyr
+rules_text: Haste
+[i]Enrage[/i] — Whenever Pichu is dealt damage, put a +1/+1 counter on it.
+If a creature taking damage causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time. => [i]Enrage[/i] — Whenever Pichu is dealt damage, put a +1/+1 counter on it.
+If a creature taking damage causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.
+pt: 1/1 => 1/2
+
+Palutena, Goddess
+rules_text: Hexproof, indestructible
+Whenever you cast a spell, you gain 1 life for each of that spells colors, then put a +1/+1 counter on another target creature you control.
+Whenever a creature or land you control enters, you gain 1 life and scry 1. => As long as you control an Angel, Palutena has hexproof and indestructible.
+Whenever you cast an Angel creature or enchantment spell, put a +1/+1 counter on another target creature you control.
+
+Pac-Man, Pellet Eater
+rules_text: Haste
+Whenever a creature you control with haste attacks, you gain 1 life.
+At the beginning of each end step, if you gained at least four life this turn, put a -1/-1 counter on each creature target opponent controls. => Haste
+Whenever a creature you control with haste attacks, you gain 1 life.
+At the beginning of each end step, if you gained at least four life this turn, put a +1/+1 counter on target creature.
+pt: 3/3 => 2/2
+
+Olimar, Stranded Captain
+rules_text: When Olimar enters, it becomes day.
+Whenever a land you control enters, create a Plant token. If you sacrificed an artifact this turn, create two of those tokens instead.
+At the beginning of your end step, if you control one hundred Plant creatures, you win the game. => When Olimar enters, it becomes day.
+Army creatures you control get +1/+1.
+Whenever it becomes day or a nonbasic land you control enters, amass Plant 1. [i](Put a +1/+1 counter on an Army you control. It's also a Plant. If you don't control an Army, create a 0/0 black Plant Army creature token first.)[/i]
+pt: 1/4 => 1/2
+
+Ness, Boy Psychic
+rules_text: Flying, First strike
+{U}{R}{W}: Ness deals 3 damage to any target and you gain 3 life.
+Activated abilities of artifacts you control cost {1} less to activate. This effect can't reduce the mana in that cost to less than one mana. => Flying, first strike
+{U}{R}{W}: Ness deals 3 damage to any target and you gain 3 life.
+Activated abilities of artifacts you control cost {1} less to activate. This effect can't reduce the mana in that cost to less than one mana.
+pt: 3/2 => 2/2
+
+Game & Watch, Mister
+rules_text: Haste, Reach
+{2}: Choose one—
+• Game & Watch deals 3 damage to target creature.
+• Game & Watch deals 1 damage to each opponent.
+• Create a Food token.
+• Counter target activated or triggered ability. => Haste, reach
+{2}: Choose one—
+• Game & Watch deals 1 damage to each opponent.
+• Create a Food token.
+• Counter target activated or triggered ability.
+
+Steve, Blocky Adventurer
+rules_text: Haste
+Whenever an artifact or land you control enters, put a +1/+1 counter on Steve and create a tapped Treasure token.
+Activated abilities of artifacts and lands you control cost {1} less to activate for each untapped Treasure you control. => Whenever a nontoken artifact or nonbasic land you control enters, put a +1/+1 counter on Steve and create a tapped Treasure token.
+Activated abilities of artifacts and lands you control cost {1} less to activate for each untapped Treasure you control.
+
+Min Min, ARMS
+cost: {2}{RW} => {3}{RW}
+rules_text: Whenever Min Min enters, create two ARMS tokens. Attach those tokens to Min Min.
+Whenever a creature you control attacks, if it has at least two Equipment attached to it, draw a card and create a token copy of target nontoken Equipment. => Whenever Min Min enters, create two colorless artifact Equipment tokens named ARMS with equip {1} and “Equipped creature gets +2/+0 ad has reach”. Attach those tokens to Min Min.
+Whenever a creature you control attacks, if it has at least two Equipment attached to it, draw a card and create a token copy of target nontoken Equipment.
+
+Mewtwo, Experiment
+cost: {2}{U}{WB} => {2}{B}{WU}
+
+Meta Knight, Starfallen
+rules_text: Flying, Double strike
+Whenever a creature you control becomes blocked, a creature you control fights another creature, or you cast a battle spell, each opponent loses 1 life and you gain 1 life. => Flying, double strike
+Whenever a creature you control becomes blocked, a creature you control fights another creature, or you cast a battle spell, each opponent loses 1 life and you gain 1 life.
+
+Mega Man, Robot Hero
+pt: 3/3 => 3/2
+
+Marth, Hero King
+pt: 3/1 => 2/1
+
+Lucina, Time Warrior
+rules_text: Haste, First strike
+Whenever Lucina attacks, you may attach target Equipment you control to her.
+Whenever another creature you control with toughness 1 enters, draw a card. => Haste, first strike
+Whenever Lucina attacks, you may attach target Equipment you control to her.
+Whenever another creature you control with toughness 1 enters, draw a card.
+
+Lucas, Twin Psychic
+pt: 3/2 => 2/2
+
+Lucario, Aura Warrior
+pt: 3/2 => 1/2
+
+Little Mac, Fearsome Fighter
+pt: 4/2 => 3/2
+
+Link, Hero of the Wilds
+rules_text: Reach, First strike
+Spells you cast have convoke and improvise.
+Whenever you cast a historic spell, draw a card and gain 2 life. => Reach, first strike
+Spells you cast have convoke and improvise.
+Whenever you cast a historic spell, draw a card.
+
+Kirby, Star Warrior
+rules_text: Flying
+{3}: Kirby becomes a copy of target creature or planeswalker except it has this ability. If it becomes a planeswalker this way, put two loyalty counters on it. => Flying
+{3}: Kirby becomes a copy of target creature or planeswalker, except it has this ability. If it becomes a planeswalker this way, put two loyalty counters on it.
+pt: 2/2 => 1/2
+
+King K. Rool
+rules_text: Reach, trample
+Other Beast, Insect, and Lizard creatures you control get +1/+1, have trample, and are Minions in addition to their other types.
+Whenever a Minion you control enters, each opponent loses 1 life and you draw a card. => Reach, trample
+Other nontoken Beast, Insect, and Lizard creatures you control get +1/+1, have trample, and are Minions in addition to their other types.
+Whenever a Minion you control enters, each opponent loses 1 life.
+
+King Dedede, Spoiled King
+pt: 4/5 => 4/4
+
+Ken, Promised Rival
+rules_text: Ken enters tapped.
+Last strike
+Instant spells you cast cost {1} less to cast for each attacking creature you control.
+Whenever a creature you control fights another creature or is blocked, each opponent loses 1 life. => Ken enters tapped.
+Last strike
+Instant spells you cast cost {1} less to cast for each attacking creature you control.
+Whenever a creature you control fights another creature is blocked, each opponent loses 1 life.
+
+Joker, Student by Day
+rules_text: Soulbond
+As long as Joker is paired with another creature, each paired creature you control gets +1/+1 and has prowess.
+Partner with Aresene, Sea of thy Soul => Soulbond
+As long as Joker is paired with another creature, each paired creature you control has prowess.
+Partner with Aresene, Sea of thy Soul
+
+Jigglypuff, Sleeping Terror
+rules_text: Flying
+At the beginning of your upkeep, put a stun counter on Jigglypuff and target nonland permanent.
+{T}: You may remove any number of counters from Jigglypuff. If you do, destroy target nonland permanent with mana value less than or equal to the number of counters removed this way. => Flying, vigilance
+At the beginning of your upkeep or whenever Jigglypuff attacks, put a stun counter on it and target nonland permanent.
+{T}: You may remove any number of counters from Jigglypuff. If you do, destroy target nonland permanent with mana value less than or equal to the number of counters removed this way.
+pt: 2/1 => 1/1
+
+Isabelle, Assistant Mayor
+rules_text: Whenever you create a token, create a token copy of that token. This ability triggers only once each turn.
+{3}: Choose one—
+• Create a Food token.
+• Create a 1/1 green Plant creature token with reach.
+• Create a token copy of target token. => Whenever you create a token, create a token copy of that token. This ability triggers only once each turn.
+{3}: Choose one—
+• Create a Food token.
+• Create a 1/1 green Plant creature token with reach.
+• Create a token that's a copy of target token.
+
+Inkling, Squid Kid
+rules_text: Haste
+Whenever an Octopus or Squid you control attacks, put a paint counter on target nonland permanent an opponent controls.
+Whenever an opponent takes damage, that player loses 1 life for each nonland permanent they control with a paint counter on it. => Haste
+Whenever an Octopus or Squid you control attacks, put a paint counter on target nonland permanent an opponent controls.
+Whenever an opponent is dealt damage, that player loses 1 life for each nonland permanent they control with a paint counter on it.
+
+Incineroar, Fiery Wrestler
+rules_text: Menace
+Whenever Incineroar fights or is dealt damage, put a +1/+1 counter on it.
+Whenever a creature you control fights, draw a card.
+{T}: Incineroar fights target creature you don't control. => Menace
+Whenever Incineroar is dealt damage, put a +1/+1 counter on it.
+Whenever a creature you control fights, draw a card.
+{T}: Incineroar fights target creature you don't control.
+pt: 2/3 => 1/3
+
+Ike, Radiant Hero
+rules_text: [i]Rulebreaker[/i] — A deck with this commander can have creature cards with Flying of any color identity and any land cards.
+Reach, Trample
+Whenever a creature with Flying dies, you draw a card. => Creatures you control have reach.
+Whenever a creature with flying dies, put a +1/+1 counter on target creature you control.
+Remove five counters from among creatures you control: Destroy target creature with flying an opponent controls.
+pt: 5/4 => 3/2
+
+Ice Climbers, Twin Climbers
+rules_text: When Ice Climbers enters, create a token copy of it, except the token isn't legendary.
+{T}: Draw a card and put a stun counter on target nonland permanent.
+Tap any number of untapped creatures you control: Copy target spell with mana value less than or equal to the number of creatures tapped this way. You may choose new targets for the copy. => {2}, {T}: Draw a card and put a stun counter on target creature.
+{4}, {T}: Create a token that's a copy of target legendary creature you control, except the token isn't legendary.
+pt: 1/2 => 2/2
+
+Greninja, Sneaky Frog
+rules_text: Prowess, shadow
+Whenever a Ninja you control enters, surveil 2.
+Whenever a Ninja you control deals combat damage to a player, you may return a creature or land card from your graveyard to your hand. => Prowess, shadow
+Whenever a Frog or Ninja you control enters, surveil 2.
+Whenever a Frog or Ninja you control deals combat damage to a player, you may return a creature or land card from your graveyard to your hand.
+
+Ganondorf, Demon King
+rules_text: Prowess, Deathtouch
+Whenever you cast an Instant or Sorcery spell, Ganondorf deals 2 damage to each opponent. If this is the third time this ability has triggered this turn, you may cast a Demon or Villain creature spell from your hand without paying its mana cost.
+When Ganondorf dies, return him to the battlefield tapped and transformed. => Prowess, deathtouch
+Whenever you cast an instant or sorcery spell, Ganondorf deals 2 damage to each opponent. If this is the third time this ability has triggered this turn, you may cast a Demon or Villain creature spell from your hand without paying its mana cost.
+When Ganondorf dies, return him to the battlefield tapped and transformed.
+
+Fox McCloud, Starfox
+rules_text: Haste
+At the beginning of your upkeep, create a Pilot token.
+Instant, Spacecraft, and Vehicle spells you cast cost {1} less to cast for each Planet you control. => At the beginning of your upkeep, create a 1/1 colorless Pilot creature token with “This token crews, saddles, and stations permanents as though its power were 2 greater.”
+Instant, Spacecraft, and Vehicle spells you cast cost {1} less to cast for each Planet you control.
+
+Falco Lombardi, Ace Pilot
+rules_text: Haste, Flying
+Falco Lombardi saddles Mounts and crews Vehicles as though his power were 2 greater.
+Whenever you cast an Instant or Vehicle spell, draw a card.
+Whenever an artifact or creature you control with Flying enters, draw a card. => Haste, flying
+Falco Lombardi saddles Mounts and crews Vehicles as though his power were 2 greater.
+Whenever you cast an Instant or Vehicle spell, draw a card.
+Whenever an artifact or creature you control with Flying enters, draw a card.
+
+Duck Hunt, Squaded Up
+rules_text: When Duck Hunt enters, create a Bird token.
+Reach
+Whenever another Bird or Dog you control enters, draw a card.
+Whenever a Bird, Dog, or Human creature you control attacks, put a +1/+1 counter on it. => When Duck Hunt enters, create a 1/1 white Bird creature token with flying.
+Whenever another Bird or Dog you control enters, draw a card.
+Whenever a Bird, Dog, or Human creature you control attacks, put a +1/+1 counter on it.
+
+Donkey Kong, Jungle Warrior
+rules_text: Donkey Kong enters tapped.
+Trample, Double strike
+When Donkey Kong enters, draw a card.
+Foods you control are Treasures in addition to their other types and have “{T}, Sacrifice this permanent: Add one mana of any color.” => Donkey Kong enters tapped.
+Trample, Double strike
+Foods you control are Golds in addition to their other types and have “{T}, Sacrifice this permanent: Add one mana of any color.”
+pt: 5/4 => 4/3
+
+Doctor Mario, Merciful Hero
+pt: 2/3 => 2/2
+
+Diddy Kong, Rocking Chimp
+rules_text: Haste, Reach
+Whenever a nontoken Equipment you control enters, create a token copy of it.
+Whenever a land you control enters, you may attach target Equipment you control to target creature. => Haste, Reach
+Whenever a nontoken Equipment you control enters, create a token copy of it.
+Whenever a Food you control enters, you may attach target Equipment you control to target creature.
+pt: 3/1 => 2/1
+
+Dark Samus, Hybrid Construct
+rules_text: Flying, deathtouch
+Instant and Sorcery spells you cast have deathtouch.
+Artifact spells you cast cost {1} less for each creature that died this turn. => Flying, deathtouch
+Artifact spells you cast cost {1} less for each Mutant you control.
+Whenever an artifact Mutant creature you control attacks, each opponent loses 2 life.
+pt: 3/3 => 2/1
+
+Daisy, Flower Princess
+
+Corrin, Amnesic Dragon
+
+Cloud Strife, Light Seeker
+cost: {3}{WB} => {2}{WB}
+pt: 3/3 => 2/2
+
+Chrom, Burdened Prince
+rules_text: [i]Rulebreaker[/i] — A deck with this commander can have artifact, Ally creature, and enchantment cards of any color identity and any basic land cards.
+Trample
+Chrom gets +1/+1 for each Ally and Equipment you control. => [i]Rulebreaker[/i] — A deck with this commander can have Ally creature, Equipment, and sorcery cards of any color identity and any basic land cards.
+Trample
+Chrom gets +1/+1 for each Ally and Equipment you control.
+
+Captain Falcon, Phoenix
+rules_text: Creatures you control have Haste.
+At the beginning of your upkeep, target Vehicle you control becomes a creature in addition to its other types until end of turn.
+Whenever a creature you control deals combat damage to a player, you may destroy up to one target creature that was dealt damage this turn. => Creatures you control have haste.
+At the beginning of your upkeep, target Vehicle you control becomes a creature in addition to its other types until end of turn.
+Whenever a creature you control deals combat damage to a player, you may destroy up to one target creature that was dealt damage this turn.
+
+Byleth, Hearing Gods
+
+Bowser, King of Koopas
+type: kkLegendary Creature — Turtle Noble Villain => Legendary Creature — Turtle Noble Villain
+cost: {3}{R}{BG} => {4}{R}{BG}
+rules_text: Trample, Double strike
+At the beginning of each upkeep, create a 3/3 black and green Turtle Minion creature token with Defender.
+When Bowser dies, return him to the battlefield transformed at the beginning of the next end step. => Trample, double strike
+At the beginning of each upkeep, create a 2//2 black and green Turtle Minion creature token with defender.
+When Bowser dies, return him to the battlefield transformed at the beginning of the next end step.
+
+Bowser Jr., Mechanized Son
+type: Legendary Creature — Turtle Pilot Villain => Legendary Creature — Turtle Villain
+rules_text: Bowser Jr. saddles Mounts and crews Vehicles as though his power were 2 greater.
+Whenever a Vehicle is crewed, create a Construct Minion token.
+Vehicle spells you cast have improvise. => Whenever a Vehicle is crewed, create a 1/1 black Construct Minion artifact creature token with Menace.
+Vehicle spells you cast have improvise.
+
+Turtle Minion
+pt:  => 2/2
+
+Plant
+rules_text:  => Reach
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
