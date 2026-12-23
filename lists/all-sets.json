@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "MHC",
+            "set_name": "My Hero Commander",
+            "formats": "custom, standard, modern, commander, limited"
+        },
+        {
             "set_code": "SLSA",
             "set_name": "Secret Lair: Sonic Adventure 2",
             "formats": "Custom, Standard, Modern, Commander, Limited"

@@ -1,0 +1,531 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>MHC</name>
+			<longname>My Hero Commander</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-23</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Deku, World&apos;s Greatest Hero</name>
+			<text>Haste, first strike
+Heroes you control with counters on them get +1/+1.
+Whenever a Hero you control enters or you cast a spell that targets a Hero you control, draw a card and put a +1/+1 counter on target creature you control.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/0.jpg" num="15">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2GR/W</manacost>
+				<cmc>4</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tomura, Destroyer</name>
+			<text>Whenever Tomura deals combat damage to a permanent, destroy that permanent.
+Whenever Tomura deals combat damage to a player, destroy target nonbasic land that player controls.
+Whenever a permanent gets destroyed, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/1.jpg" num="9">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>All Might, Symbol</name>
+			<text>Double strike, trample
+When All Might enters, you get an emblem with &quot;Heroes you control get +1/+1.&quot;
+Whenever a Hero enters or attacks, you lose 2 life.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/2.jpg" num="3">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>3URW</manacost>
+				<cmc>6</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">All Might, Symbol MHC</related>
+		</card>
+		<card>
+			<name>Eraser Head, Stealth Mode</name>
+			<text>Skulk (This creature can&apos;t be blocked by creatures with greater power.)
+Whenever a spell or ability you control counters a spell, draw a card, then you may transform Eraser Head.
+---
+(Back): Eraser Head, Erasure</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/3_front.jpg" num="17a">MHC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Eraser Head, Erasure</related>
+		</card>
+		<card>
+			<name>Eraser Head, Erasure</name>
+			<text>First strike
+Your opponents can&apos;t cast enchantment, instant, and sorcery spells.
+At the beginning of your end step, transform Eraser Head.
+---
+(Front): Eraser Head, Stealth Mode</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/3_back.jpg" num="17b">MHC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Eraser Head, Stealth Mode</related>
+		</card>
+		<card>
+			<name>Dynamight, Great Explosion</name>
+			<text>First strike, deathtouch
+As long as Dynamight has a counter on him he gets +1/+1.
+Whenever Dynamight attacks, put a charge counter on him.
+Remove X counters from Dynamight: He deals X damage to any target.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/5.jpg" num="16">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2WB/R</manacost>
+				<cmc>4</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Uravity, Zero G</name>
+			<text>Reach
+Whenever Uravity attacks, exile target nonland permanent you control, then return it to the battlefield under its owner&apos;s control.
+Whenever a permanent enters from exile, each opponent loses 1 life.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/6.jpg" num="12">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Red Riot, Unbreakable</name>
+			<text>Defender
+As long as Red Riot has a counter on him he gets +0/+2.
+Red Riot can block an additional creature each combat.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/7.jpg" num="2">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Earphone Jack, Music Hero</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Reach
+Whenever you cast an enchantment, instant, or sorcery spell, scry 2, then draw a card.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/8.jpg" num="4">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Froppy, Likes Rain</name>
+			<text>Reach
+Whenever a Frog enters or attacks, gain control of target nonland permanent until end of turn. Untap that permanent.
+Whenever you gain control of a permanent you don&apos;t own, you may put a land card from your hand onto the battlefield.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/9.jpg" num="18">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Frog Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Creati, Infinite Possibility</name>
+			<text>Lifelink
+Whenever an artifact or enchantment you don&apos;t control enters, you may pay 3 life. If you do, create a token that&apos;s a copy of that permanent and scry 1.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/10.jpg" num="13">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2WG/U</manacost>
+				<cmc>4</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy MHC</related>
+		</card>
+		<card>
+			<name>Tsukuyomi and Dark Shadow</name>
+			<text>Flying
+Shades you control get +1/+0 and have skulk. (This creature can&apos;t be blocked by creatures with greater power.)
+Shade spells you cast have convoke. (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature&apos;s color.)</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/11.jpg" num="10">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Bird Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2WB</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ingenium, Carry the Torch</name>
+			<text>Flash (You may cast this spell any time you could cast an instant.)
+Haste, vigilance
+As long as Ingenium has a counter on him, other creatures you control have haste and vigilance.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/12.jpg" num="6">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shoto, Risen Above</name>
+			<text>Prowess
+Whenever you cast an instant or sorcery, Shoto deals 1 damage to each opponent.
+Whenever a stun counter is put on a permanent, you draw a card.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/13.jpg" num="22">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>All for One</name>
+			<text>You may only cast All for One if a Hero has died this turn.
+Whenever All for One attacks, put a -1/-1 counter on another target creature.
+All for One has all abilities of each other creature with a counter on it.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/14.jpg" num="1">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>0</manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Endeavor, Hellfire</name>
+			<text>Vigilance, menace
+Enrage — Whenever Endeavor is dealt damage, put a +1/+1 counter on him.
+{1}{R}: Endeavor deals 1 damage to each creature.
+{1}{R}: Endeavor gains flying until end of turn.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/15.jpg" num="5">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>3RW</manacost>
+				<cmc>5</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>NightHide, Hypnotic</name>
+			<text>Whenever a creature an opponent controls with mana value 3 or less becomes the target of a spell or ability you control, you gain control of that creature.
+Equipment spells you cast cost {1} less to cast for each creature you control but don&apos;t own.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/16.jpg" num="20">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1BW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>One for All</name>
+			<text>Enchant creature
+Enchanted creature gets +5/+5, has haste, flying, vigilance, prowess, trample, and first strike, and is a Hero in addition to its other types.
+You may cast One for All from your graveyard.</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/17.jpg" num="7">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>WUBRG</manacost>
+				<cmc>5</cmc>
+				<colors>WUBRG</colors>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Phantom Thief, Copycat</name>
+			<text>Prowess
+Whenever you copy a spell or ability, scry 1 or surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+Whenever a nonland permanent you control enters, if it has the same name as another permanent you control, draw a card.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/18.jpg" num="21">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1BW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WUB</colors>
+				<coloridentity>WUB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Twice, Cloning Villains</name>
+			<text>When Twice enters, create a X tokens that are copies of Twice, except they are 1/1s and aren&apos;t legendary.
+Whenever another nontoken creature enters, create a token that&apos;s a copy of that creature, except it&apos;s a 1/1 and isn&apos;t legendary.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/19.jpg" num="11">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>XUUBB</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related count="1">Copy MHC</related>
+		</card>
+		<card>
+			<name>Toga, Bloodsucker</name>
+			<text>Lifelink
+Whenever you gain life, each opponent loses 1 life.
+At the beginning of combat on your turn, if an opponent has lost life this turn, you may have Toga becomes a copy of target creature an opponent controls until end of turn.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/20.jpg" num="23">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB/R</manacost>
+				<cmc>3</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hawks, Fierce</name>
+			<text>Haste, flying
+Bird creatures you control have haste and prowess.
+Bird creature and instant spells you cast cost {1} less to cast.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/21.jpg" num="19">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2RW/U</manacost>
+				<cmc>4</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Star and Stripe</name>
+			<text>At the beginning of your upkeep, choose two:
+• Creatures you control gain flying and vigilance until end of turn.
+• Spells you cast cost {1} less to cast this turn.
+• Each opponent loses 1 life and you gain 3 life.
+• Creatures your opponents control get -1/-0 until end of turn.
+• Draw a card.</text>
+			<set rarity="rare" picurl="https://ashenyuri.github.io/sets/MHC-files/img/22.jpg" num="8">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2URW</manacost>
+				<cmc>5</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dabi, Lost and Forgotten</name>
+			<text>Menace
+Whenever you cast an instant or sorcery spell or Dabi attacks, he gets +1/+0 until end of turn.
+At the beginning of each end step, if Dabi&apos;s power is at least 6, transform him.
+---
+(Back): Dabi, Meltdown</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/23_front.jpg" num="14a">MHC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>2UB/R</manacost>
+				<cmc>4</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Dabi, Meltdown</related>
+		</card>
+		<card>
+			<name>Dabi, Meltdown</name>
+			<text>Menace
+At the beginning of each upkeep and whenever Dabi attacks, put a +1/+1 counter on him. Then if Dabi&apos;s power is at least 10, destroy all nonland permanents.
+---
+(Front): Dabi, Lost and Forgotten</text>
+			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/MHC-files/img/23_back.jpg" num="14b">MHC</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UBR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Dabi, Lost and Forgotten</related>
+		</card>
+		<card>
+			<name>All Might, Symbol MHC</name>
+			<text>Heroes you control get +1/+1.</text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/MHC-files/img/25.jpg" num="2">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem</type>
+				<maintype>Emblem</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Copy MHC</name>
+			<text></text>
+			<set rarity="special" picurl="https://ashenyuri.github.io/sets/MHC-files/img/26.jpg" num="1">MHC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token</type>
+				<maintype>Token</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

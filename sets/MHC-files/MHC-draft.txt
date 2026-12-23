@@ -1,0 +1,343 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Deku, World's Greatest Hero",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{R/W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/0.jpg"
+			}
+		},
+		{
+			"name": "Tomura, Destroyer",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/1.jpg"
+			}
+		},
+		{
+			"name": "All Might, Symbol",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{R}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/2.jpg"
+			}
+		},
+		{
+			"name": "Eraser Head, Stealth Mode",
+			"rarity": "rare",
+			"mana_cost": "{1}{U/B}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "17",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/MHC-files/img/3_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/3_front.jpg"
+			}
+		},
+		{
+			"name": "Dynamight, Great Explosion",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{B/R}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Uravity, Zero G",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Red Riot, Unbreakable",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Earphone Jack, Music Hero",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "Froppy, Likes Rain",
+			"rarity": "rare",
+			"mana_cost": "{2}{G/U}",
+			"type": "Legendary Creature — Human Frog Hero",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Creati, Infinite Possibility",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{G/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Tsukuyomi and Dark Shadow",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Legendary Creature — Human Bird Hero",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Ingenium, Carry the Torch",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Legendary Artifact Creature — Human Hero",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/12.jpg"
+			}
+		},
+		{
+			"name": "Shoto, Risen Above",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/13.jpg"
+			}
+		},
+		{
+			"name": "All for One",
+			"rarity": "mythic",
+			"mana_cost": "{0}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/14.jpg"
+			}
+		},
+		{
+			"name": "Endeavor, Hellfire",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/15.jpg"
+			}
+		},
+		{
+			"name": "NightHide, Hypnotic",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{W/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/16.jpg"
+			}
+		},
+		{
+			"name": "One for All",
+			"rarity": "mythic",
+			"mana_cost": "{W}{U}{B}{R}{G}",
+			"type": "Legendary Enchantment — Aura",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/17.jpg"
+			}
+		},
+		{
+			"name": "Phantom Thief, Copycat",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{W/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/18.jpg"
+			}
+		},
+		{
+			"name": "Twice, Cloning Villains",
+			"rarity": "rare",
+			"mana_cost": "{X}{U}{U}{B}{B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/19.jpg"
+			}
+		},
+		{
+			"name": "Toga, Bloodsucker",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{B/R}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/20.jpg"
+			}
+		},
+		{
+			"name": "Hawks, Fierce",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{W/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/21.jpg"
+			}
+		},
+		{
+			"name": "Star and Stripe",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{R}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/22.jpg"
+			}
+		},
+		{
+			"name": "Dabi, Lost and Forgotten",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{B/R}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "14",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://ashenyuri.github.io/sets/MHC-files/img/23_back.jpg"
+				}
+			},
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/23_front.jpg"
+			}
+		},
+		{
+			"name": "All Might, Symbol",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Emblem",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/25.jpg"
+			}
+		},
+		{
+			"name": "Copy",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/26.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Deku, World's Greatest Hero
+	1 Tomura, Destroyer
+	1 All Might, Symbol
+	2 Eraser Head, Stealth Mode
+	1 Dynamight, Great Explosion
+	2 Uravity, Zero G
+	2 Red Riot, Unbreakable
+	2 Earphone Jack, Music Hero
+	2 Froppy, Likes Rain
+	2 Creati, Infinite Possibility
+	2 Tsukuyomi and Dark Shadow
+	2 Ingenium, Carry the Torch
+	1 Shoto, Risen Above
+	1 All for One
+	2 Endeavor, Hellfire
+	2 NightHide, Hypnotic
+	1 One for All
+	2 Phantom Thief, Copycat
+	2 Twice, Cloning Villains
+	2 Toga, Bloodsucker
+	2 Hawks, Fierce
+	2 Star and Stripe
+	1 Dabi, Lost and Forgotten
+[uncommon(3)]
+[common(6)]
+[common | masterpiece(1)]
+[foil(1)]
+	1 Deku, World's Greatest Hero
+	1 Tomura, Destroyer
+	1 All Might, Symbol
+	2 Eraser Head, Stealth Mode
+	1 Dynamight, Great Explosion
+	2 Uravity, Zero G
+	2 Red Riot, Unbreakable
+	2 Earphone Jack, Music Hero
+	2 Froppy, Likes Rain
+	2 Creati, Infinite Possibility
+	2 Tsukuyomi and Dark Shadow
+	2 Ingenium, Carry the Torch
+	1 Shoto, Risen Above
+	1 All for One
+	2 Endeavor, Hellfire
+	2 NightHide, Hypnotic
+	1 One for All
+	2 Phantom Thief, Copycat
+	2 Twice, Cloning Villains
+	2 Toga, Bloodsucker
+	2 Hawks, Fierce
+	2 Star and Stripe
+	1 Dabi, Lost and Forgotten
+[wildcard(1)]
+	4 Deku, World's Greatest Hero
+	4 Tomura, Destroyer
+	4 All Might, Symbol
+	7 Eraser Head, Stealth Mode
+	4 Dynamight, Great Explosion
+	7 Uravity, Zero G
+	7 Red Riot, Unbreakable
+	7 Earphone Jack, Music Hero
+	7 Froppy, Likes Rain
+	7 Creati, Infinite Possibility
+	7 Tsukuyomi and Dark Shadow
+	7 Ingenium, Carry the Torch
+	4 Shoto, Risen Above
+	4 All for One
+	7 Endeavor, Hellfire
+	7 NightHide, Hypnotic
+	4 One for All
+	7 Phantom Thief, Copycat
+	7 Twice, Cloning Villains
+	7 Toga, Bloodsucker
+	7 Hawks, Fierce
+	7 Star and Stripe
+	4 Dabi, Lost and Forgotten

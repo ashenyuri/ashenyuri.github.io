@@ -1,0 +1,408 @@
+﻿[
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "All for One",
+        "number": 1,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "Red Riot, Unbreakable",
+        "number": 2,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "Ingenium, Carry the Torch",
+        "number": 6,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "Twice, Cloning Villains",
+        "number": 11,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "Tomura, Destroyer",
+        "number": 9,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Uravity, Zero G",
+        "number": 12,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "Eraser Head, Stealth Mode",
+        "number": 17,
+        "shape": "transform double faced",
+        "set": "MHC",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Tsukuyomi and Dark Shadow",
+        "number": 10,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "Earphone Jack, Music Hero",
+        "number": 4,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Endeavor, Hellfire",
+        "number": 5,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "Froppy, Likes Rain",
+        "number": 18,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "NightHide, Hypnotic",
+        "number": 20,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "Dabi, Lost and Forgotten",
+        "number": 14,
+        "shape": "transform double faced",
+        "set": "MHC",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Deku, World's Greatest Hero",
+        "number": 15,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "Creati, Infinite Possibility",
+        "number": 13,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "Phantom Thief, Copycat",
+        "number": 21,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Dynamight, Great Explosion",
+        "number": 16,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "All Might, Symbol",
+        "number": 3,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Toga, Bloodsucker",
+        "number": 23,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Shoto, Risen Above",
+        "number": 22,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Star and Stripe",
+        "number": 8,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Hawks, Fierce",
+        "number": 19,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "One for All",
+        "number": 7,
+        "shape": "normal",
+        "set": "MHC",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->token",
+    {
+        "card_name": "Copy",
+        "number": 1,
+        "shape": "token",
+        "set": "MHC",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "All Might, Symbol",
+        "number": 2,
+        "shape": "token",
+        "set": "MHC",
+        "rotated": false,
+        "position": "25"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]
