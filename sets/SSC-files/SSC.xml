@@ -549,7 +549,7 @@ Whenever Meta Ridley attacks, you may cast artifact cards from among graveyards 
 			<name>Richter Belmont, Magician</name>
 			<text>Prowess
 Other Demons, Humans, and Vampires you control have prowess.
-Whenever you cast an instant or sorcery spell, draw a card. If you control a Demon or Vampire, scry 2 and draw a card instead.</text>
+Whenever you cast an instant or sorcery spell, scry 1, then reveal the top card of your library. If it&apos;s a Demon or Vampire card, draw a card.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/23.jpg" num="55">SSC</set>
 			<prop>
 				<layout>normal</layout>

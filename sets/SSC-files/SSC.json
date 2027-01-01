@@ -516,7 +516,7 @@
             "number": 55,
             "color_identity": "WUB",
             "cost": "{1}{U}{WB}",
-            "rules_text": "Prowess\nOther Demons, Humans, and Vampires you control have prowess.\nWhenever you cast an instant or sorcery spell, draw a card. If you control a Demon or Vampire, scry 2 and draw a card instead.",
+            "rules_text": "Prowess\nOther Demons, Humans, and Vampires you control have prowess.\nWhenever you cast an instant or sorcery spell, scry 1, then reveal the top card of your library. If it's a Demon or Vampire card, draw a card.",
             "flavor_text": "[i][/i]",
             "pt": "1/1",
             "special_text": "",
@@ -2084,5 +2084,5 @@
             "notes": ""
         }
     ],
-    "version": 6
+    "version": 7
 }

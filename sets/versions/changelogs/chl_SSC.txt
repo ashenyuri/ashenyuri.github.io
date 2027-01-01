@@ -1,4 +1,17 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+
+
+Richter Belmont, Magician
+rules_text: Prowess
+Other Demons, Humans, and Vampires you control have prowess.
+Whenever you cast an instant or sorcery spell, draw a card. If you control a Demon or Vampire, scry 2 and draw a card instead. => Prowess
+Other Demons, Humans, and Vampires you control have prowess.
+Whenever you cast an instant or sorcery spell, scry 1, then reveal the top card of your library. If it's a Demon or Vampire card, draw a card.
+
+
+VERSION 6 CHANGELOG
 ====================
 
 No changes.
