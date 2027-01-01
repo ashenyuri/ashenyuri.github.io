@@ -5,7 +5,7 @@
 			<name>SSC</name>
 			<longname>Super Smash Commander</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-18</releasedate>
+			<releasedate>2027-01-01</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -13,7 +13,6 @@
 			<name>Zelda, Princess of Wisdom</name>
 			<text>Elf and noncreature spells you cast cost {1} less to cast.
 {1}{U}: Choose one —
-• Scry 3.
 • Change the target of target ability or spell with a single target.
 • Transform Zelda.
 ---
@@ -28,7 +27,7 @@
 				<cmc>3</cmc>
 				<colors>WU</colors>
 				<coloridentity>WUB</coloridentity>
-				<pt>2/3</pt>
+				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related attach="transform">Sheik, Mysterious Figure</related>
@@ -36,7 +35,7 @@
 		<card>
 			<name>Sheik, Mysterious Figure</name>
 			<text>Haste
-Elf, Equipment, and Ninja spells cost {1} less to cast.
+Elf and Ninja spells cost {1} less to cast.
 Whenever another creature dies, you may transform Sheik.
 ---
 (Front): Zelda, Princess of Wisdom</text>
@@ -126,7 +125,6 @@ Whenever you cast a spell, you gain 1 life and Yoshi gets +1/+1 for each of that
 			<name>Wolf O&apos;Donnell, Star Wolf</name>
 			<text>Wolf O&apos;Donnell enters tapped.
 Reach, first strike
-Creatures you control saddle Mounts and crew Vehicles as though their power were 1 greater.
 Whenever a Vehicle becomes crewed or attacks, each opponent loses 1 life.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/4.jpg" num="74">SSC</set>
 			<prop>
@@ -164,9 +162,8 @@ Whenever you sacrifice one or more Foods, draw a card.</text>
 		</card>
 		<card>
 			<name>Wario, Loathsome Biker</name>
-			<text>Trample
-{BG}, Sacrifice another nonland permanent: For each opponent, put an odor counter on up to one target nonland permanent that player controls.
-At the beginning of your upkeep, for each opponent, that player loses life equal to the number of differently named counters on permanents they control.</text>
+			<text>{BG}, Sacrifice another nonland permanent: For each opponent, put an odor counter on up to one target nonland permanent that player controls.
+At the beginning of your upkeep, each opponent loses life equal to the number of differently named counters on permanents that player controls.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/6.jpg" num="72">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -205,7 +202,7 @@ Sacrifice three tokens: Choose one—
 		</card>
 		<card>
 			<name>Toon Link, Cartoon Hero</name>
-			<text>Whenever a historic permanent or nonbasic land you control enters, draw a card.
+			<text>Whenever a historic permanent or nonbasic land you control enters, target creature explores.
 Whenever you activate your first crew ability each turn, you may put a land card from your hand onto the battlefield tapped.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/8.jpg" num="70">SSC</set>
 			<prop>
@@ -217,14 +214,15 @@ Whenever you activate your first crew ability each turn, you may put a land card
 				<cmc>3</cmc>
 				<colors>WUG</colors>
 				<coloridentity>WUG</coloridentity>
-				<pt>1/2</pt>
+				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Terry, King of Fighters</name>
 			<text>Rulebreaker — A deck with this commander can have creature cards of any color identity and any basic lands.
-Creatures you control get +1/+1 and have menace and reach.</text>
+Reach, menace
+Other creatures you control get +1/+1 and have reach and menace.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/9.jpg" num="69">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -235,7 +233,7 @@ Creatures you control get +1/+1 and have menace and reach.</text>
 				<cmc>3</cmc>
 				<colors>RG</colors>
 				<coloridentity>RG</coloridentity>
-				<pt>2/1</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -260,8 +258,7 @@ Whenever Super Mario is targeted by a noncreature spell, put a +1/+1 counter on 
 		</card>
 		<card>
 			<name>Super Luigi, Timid Brother</name>
-			<text>Super Luigi enters tapped.
-Reach
+			<text>Reach
 Whenever a nontoken creature dies, you may exile it from its owner&apos;s graveyard.
 Whenever one or more cards leave a graveyard, put a +1/+1 counter on target creature you control and create a tapped Treasure token.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/11.jpg" num="67">SSC</set>
@@ -347,8 +344,9 @@ Whenever an Equipment you control enters or you sacrifice a permanent, you draw 
 		</card>
 		<card>
 			<name>Simon Belmont, Hunter</name>
-			<text>Each Demon, Human, and Vampire you control gets +1/+1 and has vigilance.
-Sacrifice a Demon or Vampire: Put a +1/+1 counter on Simon Belmont and draw a card.</text>
+			<text>Vigilance
+Other Demons, Humans, and Vampires you control get +1/+1 and have vigilance.
+Whenever you cast a Demon or Vampire spell, each opponent loses 1 life and you gain 1 life.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/15.jpg" num="63">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -359,7 +357,7 @@ Sacrifice a Demon or Vampire: Put a +1/+1 counter on Simon Belmont and draw a ca
 				<cmc>3</cmc>
 				<colors>WBR</colors>
 				<coloridentity>WBR</coloridentity>
-				<pt>1/1</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -385,7 +383,7 @@ Remove a shield counter from Shulk: Counter target noncreature spell.</text>
 		<card>
 			<name>Samus Aran, Hunter</name>
 			<text>Reach
-{3}: Put a charge counter on target artifact or creature.
+{3}: Put a charge counter on target artifact.
 Remove three counters from Samus Aran: Samus Aran deals 4 damage to any target.
 Whenever Samus Aran is dealt combat damage, you may transform her. (She has to survive.)
 ---
@@ -400,7 +398,7 @@ Whenever Samus Aran is dealt combat damage, you may transform her. (She has to s
 				<cmc>4</cmc>
 				<colors>UR</colors>
 				<coloridentity>UR</coloridentity>
-				<pt>4/3</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related attach="transform">Samus Aran, Zero Suit</related>
@@ -409,7 +407,6 @@ Whenever Samus Aran is dealt combat damage, you may transform her. (She has to s
 			<name>Samus Aran, Zero Suit</name>
 			<text>Haste
 Samus Aran gets +1/+1 for each different type of counter on her.
-Artifact and instant spells you cast cost {1} less to cast.
 Remove three counters from Samus Aran: Transform her.
 ---
 (Front): Samus Aran, Hunter</text>
@@ -481,7 +478,7 @@ Whenever Rosalina and Luma attacks, you may exile a nonland permanent you contro
 				<cmc>4</cmc>
 				<colors>WUB</colors>
 				<coloridentity>WUB</coloridentity>
-				<pt>2/3</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -507,7 +504,7 @@ You may activate equip abilities at any time you could cast an instant.</text>
 		<card>
 			<name>Ridley, Space Pirate</name>
 			<text>Flying, deathtouch
-Whenever you cast an artifact spell, you may pay 1 life. If you do, gain control of target artifact an opponent controls.
+Whenever Ridley attacks, gain control of target artifact an opponent controls.
 Sacrifice two artifacts: Return Ridley from your graveyard to the battlefield tapped and transformed.
 ---
 (Back): Meta Ridley, Risen</text>
@@ -530,7 +527,7 @@ Sacrifice two artifacts: Return Ridley from your graveyard to the battlefield ta
 			<name>Meta Ridley, Risen</name>
 			<text>Flying
 Meta Ridley gets +1/+1 for each other differently named artifact you control.
-Whenever Meta Ridley deals combat damage to a player, you gain control of up to two target artifacts that player controls.
+Whenever Meta Ridley attacks, you may cast artifact cards from among graveyards this turn.
 ---
 (Front): Ridley, Space Pirate</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/22_back.jpg" num="56b">SSC</set>
@@ -550,8 +547,9 @@ Whenever Meta Ridley deals combat damage to a player, you gain control of up to 
 		</card>
 		<card>
 			<name>Richter Belmont, Magician</name>
-			<text>Demon, Human, and Vampire creatures you control get +1/+1 and have prowess.
-Whenever you cast an instant or sorcery, reveal the top card of your library. If it&apos;s a Demon, Human, or Vampire card, draw two cards.</text>
+			<text>Prowess
+Other Demons, Humans, and Vampires you control have prowess.
+Whenever you cast a Demon or Vampire spell, draw a card.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/23.jpg" num="55">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -660,7 +658,7 @@ Create a token copy of target creature card put into the graveyard from the batt
 			<name>Pit, Helpful Angel</name>
 			<text>Flying
 Other Angels you control get +1/+1.
-Whenever an Angel you control attacks, you may put a lifelink counter on it. If you don&apos;t, draw a card.
+Whenever an Angel you control attacks, you may put a first strike counter on it. If you don&apos;t, draw a card.
 ---
 (Back): Dark Pit, Chooses Fate</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/27_front.jpg" num="4a">SSC</set>
@@ -916,8 +914,7 @@ Whenever a creature you control attacks, if it has at least two Equipment attach
 		</card>
 		<card>
 			<name>Mewtwo, Experiment</name>
-			<text>Prowess
-{1}{W}{U}, {T}: Return target noncreature spell to its owner&apos;s hand. This ability can&apos;t be countered.
+			<text>{1}{W}{U}, {T}: Return target noncreature spell to its owner&apos;s hand. This ability can&apos;t be countered.
 {1}{W}{B}, {T}: Exile target permanent with mana value 4 or greater. That permanent&apos;s controller draws a card.
 {1}{U}{B}, {T}: Target player mills ten cards.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/39.jpg" num="43">SSC</set>
@@ -930,7 +927,7 @@ Whenever a creature you control attacks, if it has at least two Equipment attach
 				<cmc>4</cmc>
 				<colors>WUB</colors>
 				<coloridentity>WUB</coloridentity>
-				<pt>2/3</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1076,8 +1073,8 @@ Remove three +1/+1 counters from Little Mac: He fights target creature an oppone
 		<card>
 			<name>Link, Hero of the Wilds</name>
 			<text>Reach, first strike
-Spells you cast have convoke and improvise.
-Whenever you cast a historic spell, draw a card.</text>
+Historic spells you cast have convoke and improvise. (Artifacts, legendaries, and Sagas are historic.)
+Whenever you cast a spell, you may pay tap an untapped historic permanent you control. If you do, draw a card.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/47.jpg" num="37">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1088,7 +1085,7 @@ Whenever you cast a historic spell, draw a card.</text>
 				<cmc>4</cmc>
 				<colors>WUG</colors>
 				<coloridentity>WUG</coloridentity>
-				<pt>3/3</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1193,8 +1190,8 @@ Partner with Aresene, Sea of thy Soul</text>
 		<card>
 			<name>Jigglypuff, Sleeping Terror</name>
 			<text>Flying, vigilance
-At the beginning of your upkeep or whenever Jigglypuff attacks, put a stun counter on it and target nonland permanent.
-{T}: You may remove any number of counters from Jigglypuff. If you do, destroy target nonland permanent with mana value less than or equal to the number of counters removed this way.</text>
+Whenever Jigglypuff attacks, put a stun counter on up to two target creatures.
+{2}{R}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/53.jpg" num="5">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1333,7 +1330,7 @@ Whenever you complete a dungeon, you may cast a spell from your hand without pay
 			<name>Greninja, Sneaky Frog</name>
 			<text>Prowess, shadow
 Whenever a Frog or Ninja you control enters, surveil 2.
-Whenever a Frog or Ninja you control deals combat damage to a player, you may return a creature or land card from your graveyard to your hand.</text>
+Whenever one or more Frogs or Ninjas you control deals combat damage to a player, you may return a card from your graveyard to your hand.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/60.jpg" num="26">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1373,7 +1370,7 @@ When Ganondorf dies, return him to the battlefield tapped and transformed.
 		<card>
 			<name>Ganon</name>
 			<text>Deathtouch, trample
-Whenever Ganon attacks, destroy target nonland permanent an opponent controls. That permanent&apos;s controller draws a card.
+Annihilator 1 (Whenever this creature attacks, defending player sacrifices a permanent.)
 ---
 (Front): Ganondorf, Demon King</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/61_back.jpg" num="25b">SSC</set>
@@ -1393,7 +1390,7 @@ Whenever Ganon attacks, destroy target nonland permanent an opponent controls. T
 		</card>
 		<card>
 			<name>Fox McCloud, Starfox</name>
-			<text>At the beginning of your upkeep, create a 1/1 colorless Pilot creature token with &quot;This token crews, saddles, and stations permanents as though its power were 2 greater.&quot;
+			<text>At the beginning of your upkeep, you may pay {1}. If you do, create a 1/1 colorless Pilot creature token with &quot;This token crews, saddles, and stations permanents as though its power were 2 greater.&quot;
 Instant, Spacecraft, and Vehicle spells you cast cost {1} less to cast for each Planet you control.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/62.jpg" num="24">SSC</set>
 			<prop>
@@ -1413,9 +1410,8 @@ Instant, Spacecraft, and Vehicle spells you cast cost {1} less to cast for each 
 		<card>
 			<name>Falco Lombardi, Ace Pilot</name>
 			<text>Haste, flying
-Falco Lombardi saddles Mounts and crews Vehicles as though his power were 2 greater.
-Whenever you cast an Instant or Vehicle spell, draw a card.
-Whenever an artifact or creature you control with Flying enters, draw a card.</text>
+Creatures with flying you control saddle Mounts and crew Vehicles as though their power were 2 greater.
+Whenever you cast an instant or Vehicle spell, draw a card.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/63.jpg" num="23">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1473,7 +1469,7 @@ Foods you control are Golds in addition to their other types and have &quot;{T},
 		<card>
 			<name>Doctor Mario, Merciful Hero</name>
 			<text>Menace
-Whenever Doctor Mario attacks and at the beginning of your upkeep, create a tapped Food token.
+Whenever Doctor Mario attacks and at the beginning of your upkeep, create a Food token.
 Whenever you gain life, put a +1/+1 counter on target creature you control.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/66.jpg" num="21">SSC</set>
 			<prop>
@@ -1492,7 +1488,7 @@ Whenever you gain life, put a +1/+1 counter on target creature you control.</tex
 		</card>
 		<card>
 			<name>Diddy Kong, Rocking Chimp</name>
-			<text>Haste, Reach
+			<text>Haste, reach
 Whenever a nontoken Equipment you control enters, create a token copy of it.
 Whenever a Food you control enters, you may attach target Equipment you control to target creature.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/67.jpg" num="20">SSC</set>
@@ -1514,7 +1510,7 @@ Whenever a Food you control enters, you may attach target Equipment you control 
 			<name>Dark Samus, Hybrid Construct</name>
 			<text>Flying, deathtouch
 Artifact spells you cast cost {1} less for each Mutant you control.
-Whenever an artifact Mutant creature you control attacks, each opponent loses 2 life.</text>
+Whenever an artifact Mutant creature you control attacks, each opponent loses 1 life.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/68.jpg" num="19">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1532,7 +1528,7 @@ Whenever an artifact Mutant creature you control attacks, each opponent loses 2 
 		<card>
 			<name>Daisy, Flower Princess</name>
 			<text>Flying
-Whenever Daisy attacks, create a Food token.
+Whenever Daisy attacks, create two Food tokens.
 Sacrifice three tokens: Choose one—
 • Put two +1/+1 counters on Daisy.
 • Destroy target tapped creature.</text>
@@ -1546,7 +1542,7 @@ Sacrifice three tokens: Choose one—
 				<cmc>3</cmc>
 				<colors>WG</colors>
 				<coloridentity>WG</coloridentity>
-				<pt>3/2</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Food SSC</related>
@@ -1640,7 +1636,7 @@ Chrom gets +1/+1 for each Ally and Equipment you control.</text>
 			<name>Captain Falcon, Phoenix</name>
 			<text>Creatures you control have haste.
 At the beginning of your upkeep, target Vehicle you control becomes a creature in addition to its other types until end of turn.
-Whenever a creature you control deals combat damage to a player, you may destroy up to one target creature that was dealt damage this turn.</text>
+Whenever one or more creatures you control deal combat damage to a player, you may destroy up to one target creature that player controls.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/74.jpg" num="14">SSC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1651,7 +1647,7 @@ Whenever a creature you control deals combat damage to a player, you may destroy
 				<cmc>3</cmc>
 				<colors>WUR</colors>
 				<coloridentity>WUR</coloridentity>
-				<pt>3/2</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1680,8 +1676,7 @@ Remove two counters from Byleth: Transform them. Activate this ability only if B
 		<card>
 			<name>Byleth, Enlightened One</name>
 			<text>First strike, lifelink
-Whenever a nontoken creature or Equipment you control enters, add one mana of any color. Spend this mana only to activate equip abilities.
-Sacrifice four Equipments: Put a first strike, menace, trample, and vigilance counter on each creature you control.
+Whenever a nontoken creature or Equipment you control enters, add one mana of any color.
 ---
 (Front): Byleth, Hearing Gods</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/75_back.jpg" num="13b">SSC</set>
@@ -1716,7 +1711,7 @@ When Bowser dies, return him to the battlefield transformed at the beginning of 
 				<cmc>6</cmc>
 				<colors>BRG</colors>
 				<coloridentity>BRG</coloridentity>
-				<pt>4/3</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Turtle Minion SSC</related>
@@ -1746,7 +1741,7 @@ If Giga Bowser is blocked by at least two creatures, untap him and remove him fr
 		</card>
 		<card>
 			<name>Bowser Jr., Mechanized Son</name>
-			<text>Whenever a Vehicle is crewed, create a 1/1 black Construct Minion artifact creature token with Menace.
+			<text>Whenever a Vehicle is crewed, create a 1/1 black Construct Minion artifact creature token with menace.
 Vehicle spells you cast have improvise.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/77.jpg" num="11">SSC</set>
 			<prop>
@@ -1758,16 +1753,15 @@ Vehicle spells you cast have improvise.</text>
 				<cmc>3</cmc>
 				<colors>UBR</colors>
 				<coloridentity>UBR</coloridentity>
-				<pt>3/2</pt>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related count="1">Construct Minion SSC</related>
 		</card>
 		<card>
 			<name>Bayonetta, Merciful Witch</name>
-			<text>Haste, prowess, deathtouch
-Whenever you cast a noncreature spell, put a time counter on Bayonetta.
-Remove X time counters from Bayonetta: Untap X target lands you control. If X is seven or more, take an extra turn after this one. This ability can&apos;t be activated during extra turns.</text>
+			<text>Whenever you cast a noncreature spell, put a time counter on Bayonetta.
+Remove X time counters from Bayonetta: Untap X target lands you control. If X is seven or more, take an extra turn after this one. This ability can&apos;t be activated during extra turns and can only be activated once per turn.</text>
 			<set rarity="mythic" picurl="https://ashenyuri.github.io/sets/SSC-files/img/78.jpg" num="10">SSC</set>
 			<prop>
 				<layout>normal</layout>
