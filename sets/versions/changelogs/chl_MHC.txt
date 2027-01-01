@@ -1,4 +1,92 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Armored All Might added.
+Eri, Rewinding added.
+Present Mic, Loudspeaker added.
+Cementoss, Constructing added.
+Wall added.
+Mudman, Softening added.
+Suneater, Omnivorous added.
+Lemillion, Comedic added.
+Mei Hatsume, Support added.
+Best Jeanist, Fibers of Society added.
+Gale Force, Whirlwind added.
+Illus-o-Camie, Glamorous added.
+Illusion added.
+Mirko, Lunatic Rabbit added.
+Sir Nighteye, Clairvoyant added.
+Stain, Hero Killer added.
+Gentle Criminal, Famous added.
+La Brava, In Love added.
+Muscular, Overwhelming added.
+Kurogiri, Intelligent Nomu added.
+Nomu added.
+High End Nomu added.
+
+
+Tomura, Destroyer
+rules_text: Whenever Tomura deals combat damage to a permanent, destroy that permanent.
+Whenever Tomura deals combat damage to a player, destroy target nonbasic land that player controls.
+Whenever a permanent gets destroyed, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i] => Whenever Tomura deals combat damage to a permanent, destroy that permanent.
+Whenever Tomura deals combat damage to a player, destroy target nonbasic land that player controls.
+Whenever a permanent gets destroyed, put a +1/+1 counter on Tomura.
+
+Dynamight, Great Explosion
+rules_text: First strike, deathtouch
+As long as Dynamight has a counter on him he gets +1/+1.
+Whenever Dynamight attacks, put a charge counter on him.
+Remove X counters from Dynamight: He deals X damage to any target. => First strike
+As long as Dynamight has a counter on him he gets +1/+1.
+Whenever Dynamight attacks, put a charge counter on him.
+Remove X counters from Dynamight: He deals X damage to any target.
+pt: 3/3 => 3/2
+
+Earphone Jack, Music Hero
+rules_text: Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+Reach
+Whenever you cast an enchantment, instant, or sorcery spell, scry 2, then draw a card. => Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+Reach
+Whenever you cast an enchantment, instant, or sorcery spell, scry 1, then draw a card.
+pt: 1/3 => 1/2
+
+Creati, Infinite Possibility
+rules_text: Lifelink
+Whenever an artifact or enchantment you don't control enters, you may pay 3 life. If you do, create a token that's a copy of that permanent and scry 1. => Lifelink
+Whenever an artifact or enchantment you don't control enters, you may pay 2 life. If you do, create a token that's a copy of that permanent.
+
+Tsukuyomi and Dark Shadow
+rules_text: Flying
+Shades you control get +1/+0 and have skulk. [i](This creature can't be blocked by creatures with greater power.)[/i]
+Shade spells you cast have convoke. [i](Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)[/i] => Flying
+Shades you control have skulk. [i](This creature can't be blocked by creatures with greater power.)[/i]
+Shade spells you cast have convoke. [i](Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)[/i]
+
+All for One
+rules_text: You may only cast All for One if a Hero has died this turn.
+Whenever All for One attacks, put a -1/-1 counter on another target creature.
+All for One has all abilities of each other creature with a counter on it. => You may only cast All for One if a Hero has died this turn.
+Whenever All for One attacks, put a -1/-1 counter on target creature.
+All for One has all abilities of each other creature with a counter on it.
+pt: 1/2 => 1/1
+
+Endeavor, Hellfire
+rules_text: Vigilance, menace
+[i]Enrage[/i] — Whenever Endeavor is dealt damage, put a +1/+1 counter on him.
+{1}{R}: Endeavor deals 1 damage to each creature.
+{1}{R}: Endeavor gains flying until end of turn. => Vigilance, menace
+[i]Enrage[/i] — Whenever Endeavor is dealt damage, put a +1/+1 counter on him.
+{1}{R}: Endeavor deals 1 damage to up to two target creatures.
+{1}{R}: Endeavor gains flying until end of turn.
+
+Twice, Cloning Villains
+cost: {X}{U}{U}{B}{B} => {X}{X}{U}{U}{B}{B}
+rules_text: When Twice enters, create a X tokens that are copies of Twice, except they are 1/1s and aren't legendary.
+Whenever another nontoken creature enters, create a token that's a copy of that creature, except it's a 1/1 and isn't legendary. => When Twice enters, create X tokens that are copies of Twice, except they are 1/1s and aren't legendary.
+Whenever another nontoken creature enters, create a token that's a copy of that creature, except it's a 1/1 and isn't legendary.
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

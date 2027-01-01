@@ -5,7 +5,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{G}{R/W}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "15",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/0.jpg"
 			}
@@ -15,7 +15,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{B}{R}",
 			"type": "Legendary Creature — Human Villain",
-			"collector_number": "9",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/1.jpg"
 			}
@@ -35,7 +35,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{U/B}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "17",
+			"collector_number": "33",
 			"back": {
 				"name": "",
 				"type": "",
@@ -52,7 +52,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{W}{B/R}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "16",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/5.jpg"
 			}
@@ -62,7 +62,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "12",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/6.jpg"
 			}
@@ -82,7 +82,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "4",
+			"collector_number": "7",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/8.jpg"
 			}
@@ -92,7 +92,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G/U}",
 			"type": "Legendary Creature — Human Frog Hero",
-			"collector_number": "18",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/9.jpg"
 			}
@@ -102,7 +102,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}{G/U}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "13",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/10.jpg"
 			}
@@ -112,7 +112,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}{B}",
 			"type": "Legendary Creature — Human Bird Hero",
-			"collector_number": "10",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/11.jpg"
 			}
@@ -122,7 +122,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Legendary Artifact Creature — Human Hero",
-			"collector_number": "6",
+			"collector_number": "12",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/12.jpg"
 			}
@@ -132,7 +132,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{R}{W/U}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "22",
+			"collector_number": "41",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/13.jpg"
 			}
@@ -152,7 +152,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{W}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "5",
+			"collector_number": "8",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/15.jpg"
 			}
@@ -162,7 +162,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{B}{W/U}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "20",
+			"collector_number": "39",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/16.jpg"
 			}
@@ -172,7 +172,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{W}{U}{B}{R}{G}",
 			"type": "Legendary Enchantment — Aura",
-			"collector_number": "7",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/17.jpg"
 			}
@@ -182,7 +182,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{B}{W/U}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "21",
+			"collector_number": "40",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/18.jpg"
 			}
@@ -190,9 +190,9 @@
 		{
 			"name": "Twice, Cloning Villains",
 			"rarity": "rare",
-			"mana_cost": "{X}{U}{U}{B}{B}",
+			"mana_cost": "{X}{X}{U}{U}{B}{B}",
 			"type": "Legendary Creature — Human Villain",
-			"collector_number": "11",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/19.jpg"
 			}
@@ -202,7 +202,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}{B/R}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "23",
+			"collector_number": "43",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/20.jpg"
 			}
@@ -212,7 +212,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{W/U}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "19",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/21.jpg"
 			}
@@ -222,7 +222,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{R}{W}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "8",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/22.jpg"
 			}
@@ -232,7 +232,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{U}{B/R}",
 			"type": "Legendary Creature — Human Villain",
-			"collector_number": "14",
+			"collector_number": "30",
 			"back": {
 				"name": "",
 				"type": "",
@@ -249,7 +249,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Emblem",
-			"collector_number": "2",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/25.jpg"
 			}
@@ -262,6 +262,226 @@
 			"collector_number": "1",
 			"image_uris": {
 				"en": "https://ashenyuri.github.io/sets/MHC-files/img/26.jpg"
+			}
+		},
+		{
+			"name": "Armored All Might",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Legendary Artifact Creature — Construct Hero",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/27.jpg"
+			}
+		},
+		{
+			"name": "Eri, Rewinding",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/U}",
+			"type": "Legendary Creature — Human Mutant",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/28.jpg"
+			}
+		},
+		{
+			"name": "Present Mic, Loudspeaker",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/29.jpg"
+			}
+		},
+		{
+			"name": "Cementoss, Constructing",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/30.jpg"
+			}
+		},
+		{
+			"name": "Wall",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Wall",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/31.jpg"
+			}
+		},
+		{
+			"name": "Mudman, Softening",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/32.jpg"
+			}
+		},
+		{
+			"name": "Suneater, Omnivorous",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{W/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/33.jpg"
+			}
+		},
+		{
+			"name": "Lemillion, Comedic",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/34.jpg"
+			}
+		},
+		{
+			"name": "Mei Hatsume, Support",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Human Artificer",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/35.jpg"
+			}
+		},
+		{
+			"name": "Best Jeanist, Fibers of Society",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/36.jpg"
+			}
+		},
+		{
+			"name": "Gale Force, Whirlwind",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/37.jpg"
+			}
+		},
+		{
+			"name": "Illus-o-Camie, Glamorous",
+			"rarity": "rare",
+			"mana_cost": "{2}{W/U}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/38.jpg"
+			}
+		},
+		{
+			"name": "Illusion",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Creature — Illusion",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/39.jpg"
+			}
+		},
+		{
+			"name": "Mirko, Lunatic Rabbit",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/40.jpg"
+			}
+		},
+		{
+			"name": "Sir Nighteye, Clairvoyant",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/41.jpg"
+			}
+		},
+		{
+			"name": "Stain, Hero Killer",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/42.jpg"
+			}
+		},
+		{
+			"name": "Gentle Criminal, Famous",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/43.jpg"
+			}
+		},
+		{
+			"name": "La Brava, In Love",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/44.jpg"
+			}
+		},
+		{
+			"name": "Muscular, Overwhelming",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B}{R}{G}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/45.jpg"
+			}
+		},
+		{
+			"name": "Kurogiri, Intelligent Nomu",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Legendary Creature — Mutant Villain",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/46.jpg"
+			}
+		},
+		{
+			"name": "Nomu",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Creature — Mutant Villain",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/47.jpg"
+			}
+		},
+		{
+			"name": "High End Nomu",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Creature — Mutant Villain",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://ashenyuri.github.io/sets/MHC-files/img/48.jpg"
 			}
 		}
 	]
@@ -290,6 +510,26 @@
 	2 Hawks, Fierce
 	2 Star and Stripe
 	1 Dabi, Lost and Forgotten
+	2 Armored All Might
+	2 Eri, Rewinding
+	2 Present Mic, Loudspeaker
+	2 Cementoss, Constructing
+	2 Mudman, Softening
+	1 Suneater, Omnivorous
+	1 Lemillion, Comedic
+	2 Mei Hatsume, Support
+	2 Best Jeanist, Fibers of Society
+	2 Gale Force, Whirlwind
+	2 Illus-o-Camie, Glamorous
+	2 Mirko, Lunatic Rabbit
+	1 Sir Nighteye, Clairvoyant
+	1 Stain, Hero Killer
+	1 Gentle Criminal, Famous
+	2 La Brava, In Love
+	1 Muscular, Overwhelming
+	1 Kurogiri, Intelligent Nomu
+	1 Nomu
+	1 High End Nomu
 [uncommon(3)]
 [common(6)]
 [common | masterpiece(1)]
@@ -317,6 +557,26 @@
 	2 Hawks, Fierce
 	2 Star and Stripe
 	1 Dabi, Lost and Forgotten
+	2 Armored All Might
+	2 Eri, Rewinding
+	2 Present Mic, Loudspeaker
+	2 Cementoss, Constructing
+	2 Mudman, Softening
+	1 Suneater, Omnivorous
+	1 Lemillion, Comedic
+	2 Mei Hatsume, Support
+	2 Best Jeanist, Fibers of Society
+	2 Gale Force, Whirlwind
+	2 Illus-o-Camie, Glamorous
+	2 Mirko, Lunatic Rabbit
+	1 Sir Nighteye, Clairvoyant
+	1 Stain, Hero Killer
+	1 Gentle Criminal, Famous
+	2 La Brava, In Love
+	1 Muscular, Overwhelming
+	1 Kurogiri, Intelligent Nomu
+	1 Nomu
+	1 High End Nomu
 [wildcard(1)]
 	4 Deku, World's Greatest Hero
 	4 Tomura, Destroyer
@@ -341,3 +601,23 @@
 	7 Hawks, Fierce
 	7 Star and Stripe
 	4 Dabi, Lost and Forgotten
+	7 Armored All Might
+	7 Eri, Rewinding
+	7 Present Mic, Loudspeaker
+	7 Cementoss, Constructing
+	7 Mudman, Softening
+	4 Suneater, Omnivorous
+	4 Lemillion, Comedic
+	7 Mei Hatsume, Support
+	7 Best Jeanist, Fibers of Society
+	7 Gale Force, Whirlwind
+	7 Illus-o-Camie, Glamorous
+	7 Mirko, Lunatic Rabbit
+	4 Sir Nighteye, Clairvoyant
+	4 Stain, Hero Killer
+	4 Gentle Criminal, Famous
+	7 La Brava, In Love
+	4 Muscular, Overwhelming
+	4 Kurogiri, Intelligent Nomu
+	4 Nomu
+	4 High End Nomu
